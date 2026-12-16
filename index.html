@@ -878,18 +878,9 @@
     .qa-peek-main span { color: var(--accent-gold); }
     .qa-peek-syns { font-size: 11px; color: #94a3b8; margin-top: 2px; font-weight: 600; }
 
-    /* HOST DASHBOARD BASE STYLES */
-    .host-dashboard {
-      display: none;
-      width: 100%;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .host-dashboard.show { display: flex; }
-
+    /* HOST CONTROLS (TUCKED UNDER GAME BOARD IN HOST MODE) */
     .host-console {
-      display: flex;
+      display: none;
       flex-direction: column;
       width: 100%;
       background: var(--glass-bg-strong);
@@ -898,8 +889,12 @@
       border: 1.5px solid var(--neon-white);
       box-shadow: var(--neon-white-glow);
       border-radius: 12px;
-      padding: 10px 12px;
+      padding: 9px 12px;
       gap: 8px;
+    }
+
+    body.host-layout:not(.tv-mode) .host-console {
+      display: flex;
     }
 
     .panel-section-title {
@@ -949,18 +944,19 @@
       box-shadow: 0 0 10px rgba(0, 167, 74, 0.4);
     }
 
+    /* COMPACT 2-ROW HOST CONTROL BUTTON GRID (3 TOP, 2 BOTTOM) */
     .host-btn-group {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 8px;
       width: 100%;
     }
 
     .host-btn {
       width: 100%;
-      padding: 8px 10px;
+      padding: 9px 10px;
       font-family: 'Montserrat', sans-serif;
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
@@ -969,17 +965,30 @@
       cursor: pointer;
       transition: transform 0.15s, filter 0.2s, opacity 0.2s;
       text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
     }
 
     .host-btn:hover { transform: scale(1.02); filter: brightness(1.1); }
     .host-btn:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
-    .host-btn.strike { background: var(--strike-red); color: #fff; border-color: #ff6b81; }
-    .host-btn.clear-x { background: rgba(255, 255, 255, 0.12); color: #fff; }
-    .host-btn.award { background: var(--accent-gold); color: #000; border-color: #fff; }
-    .host-btn.reveal { background: #1d4ed8; color: #fff; }
-    .host-btn.next { background: var(--emerald); color: #fff; }
+    .host-btn.strike { grid-column: span 2; background: var(--strike-red); color: #fff; border-color: #ff6b81; }
+    .host-btn.clear-x { grid-column: span 2; background: rgba(255, 255, 255, 0.12); color: #fff; }
+    .host-btn.reveal { grid-column: span 2; background: #1d4ed8; color: #fff; }
+    .host-btn.award { grid-column: span 3; background: var(--accent-gold); color: #000; border-color: #fff; }
+    .host-btn.next { grid-column: span 3; background: var(--emerald); color: #fff; }
 
-    /* HOST PRIVATE ANSWER CHEAT SHEET (COLUMN 2) */
+    /* HOST DASHBOARD RIGHT COLUMN (ANSWER KEY + MANUAL OVERRIDE) */
+    .host-dashboard {
+      display: none;
+      width: 100%;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .host-dashboard.show { display: flex; }
+
     .host-cheatsheet {
       background: rgba(4, 9, 20, 0.92);
       border: 1.5px solid rgba(254, 209, 65, 0.7);
@@ -1073,7 +1082,7 @@
       flex-shrink: 0;
     }
 
-    /* MANUAL OVERRIDE INSIDE COLUMN 2 WITH THICK LIGHT BLUE DIVIDER & LIGHT ORANGE LABEL */
+    /* MANUAL OVERRIDE INSIDE ANSWER KEY COLUMN */
     .manual-answer-bar {
       display: flex;
       flex-direction: column;
@@ -1146,56 +1155,21 @@
     .manual-flip-btn:hover { background: #fff; transform: scale(1.02); }
 
     /* ======================================================= */
-    /* 3-COLUMN HOST LAYOUT (HOST SCREEN ONLY — TV UNTOUCHED)  */
+    /* 2-COLUMN HOST LAYOUT (BOARD+CONTROLS LEFT, KEY RIGHT)   */
     /* ======================================================= */
-    @media (min-width: 1180px) {
+    @media (min-width: 860px) {
       body.host-layout:not(.tv-mode) .game-container {
-        max-width: 1560px;
+        max-width: 1520px;
         display: grid;
-        grid-template-columns: minmax(0, 1.78fr) minmax(225px, 0.72fr) minmax(300px, 1.04fr);
-        gap: 14px;
-        align-items: stretch;
+        grid-template-columns: minmax(0, 1.38fr) minmax(350px, 1fr);
+        gap: 16px;
+        align-items: start;
         align-content: start;
         padding-top: 10px;
       }
 
       body.host-layout:not(.tv-mode) .board-column {
         align-self: start;
-      }
-
-      body.host-layout:not(.tv-mode) .host-dashboard.show {
-        display: contents;
-      }
-
-      body.host-layout:not(.tv-mode) .host-console .host-btn-group {
-        flex: 1;
-        gap: 7px;
-      }
-
-      body.host-layout:not(.tv-mode) .host-console .host-btn {
-        flex: 1;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        padding: 7px 10px;
-      }
-    }
-
-    /* 2-COLUMN SIDEBAR FALLBACK ON MEDIUM LAPTOPS (860px - 1179px) */
-    @media (min-width: 860px) and (max-width: 1179px) {
-      body.host-layout:not(.tv-mode) .game-container {
-        max-width: 1160px;
-        display: grid;
-        grid-template-columns: minmax(0, 1.6fr) minmax(290px, 1fr);
-        gap: 12px;
-        align-items: start;
-        align-content: start;
-      }
-
-      body.host-layout:not(.tv-mode) .host-dashboard.show {
-        display: flex;
-        flex-direction: column;
-        gap: 10px;
       }
     }
 
@@ -1843,6 +1817,7 @@
     body.tv-mode .save-status-pill,
     body.tv-mode .audio-controls,
     body.tv-mode .player-console,
+    body.tv-mode .host-console,
     body.tv-mode .host-dashboard,
     body.tv-mode .next-btn,
     body.tv-mode .game-over-actions,
@@ -1860,6 +1835,13 @@
       }
       .roster-list { grid-template-columns: 1fr; }
       .category-dropdown-wrap { width: 100%; min-width: 0; }
+      .host-btn.strike,
+      .host-btn.clear-x,
+      .host-btn.reveal,
+      .host-btn.award,
+      .host-btn.next {
+        grid-column: span 6;
+      }
     }
   </style>
 </head>
@@ -2014,9 +1996,9 @@
     <div class="player-scorecards" id="playerScorecardsRight"></div>
   </div>
 
-  <!-- Main Game Area (Centered in Solo/AI/TV, 3-Column Grid in Host Mode) -->
+  <!-- Main Game Area (Centered in Solo/AI/TV, 2-Column Grid in Host Mode) -->
   <div class="game-container">
-    <!-- Left Column: Category + Question + 8-Slot Board -->
+    <!-- Left Column: Category + Question + 8-Slot Board + Host Controls (Host Mode) -->
     <div class="board-column">
       <div class="question-display">
         <button class="swap-question-btn" onclick="swapCurrentQuestion()" title="Swap for a different unused question">&#8635;</button>
@@ -2026,6 +2008,21 @@
       
       <div class="board-frame">
         <div class="board" id="board"></div>
+      </div>
+
+      <!-- Host Controls: Compact 2-Row Grid Tucked Under Board -->
+      <div class="host-console" id="hostConsole">
+        <div class="panel-section-title">
+          <span>Host Controls</span>
+          <button id="tvStatusBtn" class="tv-status-pill offline" onclick="launchTVScreen()" title="Click to Launch Contestant TV Screen">📺 TV: OFFLINE</button>
+        </div>
+        <div class="host-btn-group">
+          <button class="host-btn strike" onclick="triggerHostStrike()">STRIKE ✕</button>
+          <button class="host-btn clear-x" onclick="clearHostStrikes()">Clear X</button>
+          <button class="host-btn reveal" onclick="revealAllHost()">Reveal All</button>
+          <button class="host-btn award" id="awardBankBtn" onclick="awardRoundBank()" disabled>Award Bank (0) &rarr; Team 1</button>
+          <button class="host-btn next" onclick="nextQuestion()">Next Round &#9654;</button>
+        </div>
       </div>
 
       <!-- Solo vs AI Podium & Play/Pass Bar -->
@@ -2061,24 +2058,8 @@
       </div>
     </div>
 
-    <!-- Host Dashboard: Column 1 (Controls) & Column 2 (Answer Key w/ Inline Synonyms + Manual Override) -->
+    <!-- Right Column (Host Mode Only): Private Host Answer Key + Manual Override -->
     <div class="host-dashboard" id="hostDashboard">
-      <!-- Column 1: Host Controls + Embedded Launch TV Status Pill -->
-      <div class="host-console">
-        <div class="panel-section-title">
-          <span>Host Controls</span>
-          <button id="tvStatusBtn" class="tv-status-pill offline" onclick="launchTVScreen()" title="Click to Launch Contestant TV Screen">📺 TV: OFFLINE</button>
-        </div>
-        <div class="host-btn-group">
-          <button class="host-btn strike" onclick="triggerHostStrike()">STRIKE ❌</button>
-          <button class="host-btn clear-x" onclick="clearHostStrikes()">Clear X</button>
-          <button class="host-btn reveal" onclick="revealAllHost()">Reveal All</button>
-          <button class="host-btn award" id="awardBankBtn" onclick="awardRoundBank()" disabled>Award Bank (0) &rarr; Team 1</button>
-          <button class="host-btn next" onclick="nextQuestion()">Next Round &#9654;</button>
-        </div>
-      </div>
-
-      <!-- Column 2: Private Host Answer Key (with inline synonyms) + Manual Override -->
       <div class="host-cheatsheet">
         <div class="cheatsheet-header">
           <span>Host Answer Key</span>
