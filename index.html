@@ -949,65 +949,6 @@
       box-shadow: 0 0 10px rgba(0, 167, 74, 0.4);
     }
 
-    /* HOST SEARCH INSIDE COLUMN 2 WITH THICK WHITE DIVIDER */
-    .host-search-wrap {
-      position: relative;
-      width: 100%;
-      padding-bottom: 10px;
-      margin-bottom: 2px;
-      border-bottom: 3px solid rgba(255, 255, 255, 0.92);
-    }
-
-    .host-search-wrap input {
-      width: 100%;
-      padding: 8px 10px;
-      font-family: 'Montserrat', sans-serif;
-      font-size: 12.5px;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      border: 1.5px solid var(--neon-white);
-      border-radius: 6px;
-      background: rgba(0, 0, 0, 0.72);
-      color: #fff;
-      outline: none;
-    }
-
-    .host-search-wrap input:focus { border-color: var(--accent-gold); }
-
-    .host-dropdown {
-      position: absolute;
-      top: calc(100% - 8px);
-      left: 0;
-      width: 100%;
-      background: rgba(8, 16, 34, 0.98);
-      border: 1.5px solid var(--accent-gold);
-      border-top: none;
-      border-radius: 0 0 8px 8px;
-      max-height: 200px;
-      overflow-y: auto;
-      display: none;
-      z-index: 1600;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.8);
-    }
-
-    .host-dropdown.active { display: block; }
-
-    .host-dropdown-item {
-      padding: 9px 12px;
-      cursor: pointer;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 12.5px;
-      font-weight: 600;
-    }
-
-    .host-dropdown-item:hover {
-      background: rgba(254, 209, 65, 0.16);
-      color: var(--accent-gold);
-    }
-
     .host-btn-group {
       display: flex;
       flex-direction: column;
@@ -1076,15 +1017,13 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 10px;
       padding: 7px 10px;
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(255, 255, 255, 0.25);
       border-radius: 6px;
       color: #fff;
       font-family: 'Montserrat', sans-serif;
-      font-size: 14px;
-      font-weight: 700;
-      line-height: 1.2;
       cursor: pointer;
       text-align: left;
       transition: all 0.15s;
@@ -1097,16 +1036,40 @@
 
     .cheat-btn.revealed {
       opacity: 0.4;
-      text-decoration: line-through;
       border-color: #00A74A;
       cursor: default;
+    }
+
+    .cheat-btn.revealed .cheat-text {
+      text-decoration: line-through;
+    }
+
+    .cheat-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+      min-width: 0;
+    }
+
+    .cheat-text {
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: #fff;
+    }
+
+    .cheat-syns {
+      font-size: 10.5px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: #94a3b8;
+      letter-spacing: 0.03em;
     }
 
     .cheat-pts {
       color: var(--accent-gold);
       font-size: 15px;
       font-weight: 900;
-      margin-left: 10px;
       flex-shrink: 0;
     }
 
@@ -2098,7 +2061,7 @@
       </div>
     </div>
 
-    <!-- Host Dashboard: Column 1 (Controls) & Column 2 (Search + Answer Key + Manual Override) -->
+    <!-- Host Dashboard: Column 1 (Controls) & Column 2 (Answer Key w/ Inline Synonyms + Manual Override) -->
     <div class="host-dashboard" id="hostDashboard">
       <!-- Column 1: Host Controls + Embedded Launch TV Status Pill -->
       <div class="host-console">
@@ -2115,16 +2078,11 @@
         </div>
       </div>
 
-      <!-- Column 2: Search + Private Host Answer Key + Manual Override -->
+      <!-- Column 2: Private Host Answer Key (with inline synonyms) + Manual Override -->
       <div class="host-cheatsheet">
         <div class="cheatsheet-header">
           <span>Host Answer Key</span>
           <span style="color: #94a3b8; font-size: 10px;">Click to Flip</span>
-        </div>
-
-        <div class="host-search-wrap">
-          <input type="text" id="hostSearchInput" placeholder="Search answer or synonym..." oninput="handleHostSearch()" autocomplete="off">
-          <div id="hostDropdown" class="host-dropdown"></div>
         </div>
 
         <div class="cheatsheet-grid" id="cheatsheetGrid"></div>
@@ -2711,8 +2669,6 @@
       if (gameMode === 'host') {
         renderScorecards();
         renderHostCheatsheet();
-        document.getElementById('hostSearchInput').value = '';
-        document.getElementById('hostDropdown').classList.remove('active');
         document.getElementById('manualAnswerInput').value = '';
         document.getElementById('manualPointsInput').value = '10';
       } else if (gameMode === 'solo_ai') {
@@ -3448,7 +3404,14 @@
         const btn = document.createElement('button');
         btn.className = `cheat-btn ${ans.revealed ? 'revealed' : ''}`;
         btn.disabled = !!ans.revealed;
-        btn.innerHTML = `<span>#${idx + 1} ${ans.text}</span><span class="cheat-pts">${ans.points}</span>`;
+        const syns = (ans.synonyms || ans.keywords || []).join(', ');
+        btn.innerHTML = `
+          <span class="cheat-info">
+            <span class="cheat-text">#${idx + 1} ${ans.text}</span>
+            ${syns ? `<span class="cheat-syns">${syns}</span>` : ''}
+          </span>
+          <span class="cheat-pts">${ans.points}</span>
+        `;
         btn.onclick = () => {
           if (!ans.revealed) {
             revealTile(idx, ans.points, true);
@@ -3619,13 +3582,9 @@
         input.value = '';
         input.focus();
       } else {
-        const hostInput = document.getElementById('hostSearchInput');
-        hostInput.value = '';
-        document.getElementById('hostDropdown').classList.remove('active');
         document.getElementById('manualAnswerInput').value = '';
         document.getElementById('manualPointsInput').value = '10';
         renderHostCheatsheet();
-        hostInput.focus();
       }
 
       startTimer(false);
@@ -4102,47 +4061,7 @@
       }
     }
 
-    // --- HOST SEARCH & CONTROLS ---
-    function handleHostSearch() {
-      const query = document.getElementById('hostSearchInput').value.trim().toLowerCase();
-      const dropdown = document.getElementById('hostDropdown');
-      dropdown.innerHTML = '';
-
-      if (query.length < 1) {
-        dropdown.classList.remove('active');
-        return;
-      }
-
-      const matches = currentAnswers
-        .map((ans, idx) => ({ ans, idx }))
-        .filter(item => {
-          if (item.ans.revealed) return false;
-          const textMatch = item.ans.text.toLowerCase().includes(query);
-          const altWords = item.ans.synonyms || item.ans.keywords || [];
-          const synMatch = altWords.some(s => s.toLowerCase().includes(query) || query.includes(s.toLowerCase()));
-          return textMatch || synMatch;
-        });
-
-      if (matches.length > 0) {
-        dropdown.classList.add('active');
-        matches.forEach(match => {
-          const item = document.createElement('div');
-          item.className = 'host-dropdown-item';
-          item.innerHTML = `<span>#${match.idx + 1} ${match.ans.text}</span><strong>${match.ans.points} pts</strong>`;
-          item.onclick = () => {
-            revealTile(match.idx, match.ans.points, true);
-            playCorrectSound();
-            document.getElementById('hostSearchInput').value = '';
-            dropdown.classList.remove('active');
-            document.getElementById('hostSearchInput').focus();
-          };
-          dropdown.appendChild(item);
-        });
-      } else {
-        dropdown.classList.remove('active');
-      }
-    }
-
+    // --- HOST CONTROLS ---
     function triggerHostStrike() {
       if (isAnimatingStrike) return;
       isAnimatingStrike = true;
