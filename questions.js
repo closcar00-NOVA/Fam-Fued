@@ -597,39 +597,44 @@ const questionBank = [
       {"text": "Out somewhere you shouldn't be", "points": 10, "synonyms": ["cheating", "sneaking out", "bar", "partying", "hiding", "location", "trouble"]}
     ]
   },
- // === 51-100: Everyday Classics ===
+// === 51-100: Everyday Classics ===
   {
     "question": "Name something people always forget to pack for a trip.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Toothbrush/Toothpaste", "points": 32, "synonyms": ["toothbrush", "toothpaste", "dental", "floss"]},
-      {"text": "Phone charger", "points": 26, "synonyms": ["phone charger", "charger", "cord", "cable", "power bank", "plug"]},
-      {"text": "Underwear/Socks", "points": 16, "synonyms": ["underwear", "socks", "panties", "boxers", "undies"]},
-      {"text": "Deodorant/Toiletries", "points": 12, "synonyms": ["deodorant", "shampoo", "razor", "lotion", "soap", "toiletries"]},
+      {"text": "Toothbrush", "points": 24, "synonyms": ["toothbrush", "toothpaste", "dental", "floss"]},
+      {"text": "Phone charger", "points": 22, "synonyms": ["phone charger", "charger", "cord", "cable", "power bank", "plug"]},
+      {"text": "Underwear", "points": 14, "synonyms": ["underwear", "panties", "boxers", "undies"]},
+      {"text": "Socks", "points": 12, "synonyms": ["socks", "ankle socks"]},
+      {"text": "Deodorant", "points": 10, "synonyms": ["deodorant", "shampoo", "razor", "lotion", "soap", "toiletries"]},
       {"text": "Medications", "points": 8, "synonyms": ["meds", "pills", "prescriptions", "vitamins", "medicine"]},
-      {"text": "Sunglasses/Sunscreen", "points": 6, "synonyms": ["sunglasses", "sunscreen", "hat", "glasses", "swimsuit"]}
+      {"text": "Sunglasses", "points": 6, "synonyms": ["sunglasses", "glasses", "shades"]},
+      {"text": "Sunscreen", "points": 4, "synonyms": ["sunscreen", "sunblock", "spf", "hat", "swimsuit"]}
     ]
   },
   {
     "question": "Name a food that tastes just as good—or better—as leftovers.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Pizza", "points": 38, "synonyms": ["pizza", "cold pizza", "slice"]},
-      {"text": "Pasta/Lasagna", "points": 24, "synonyms": ["pasta", "lasagna", "spaghetti", "mac and cheese", "noodles", "ziti"]},
-      {"text": "Chili/Soup", "points": 16, "synonyms": ["chili", "soup", "stew", "gumbo", "curry"]},
+      {"text": "Pizza", "points": 34, "synonyms": ["pizza", "cold pizza", "slice"]},
+      {"text": "Pasta", "points": 18, "synonyms": ["pasta", "spaghetti", "mac and cheese", "noodles", "ziti"]},
+      {"text": "Lasagna", "points": 14, "synonyms": ["lasagna", "baked ziti"]},
+      {"text": "Chili", "points": 10, "synonyms": ["chili", "stew", "gumbo", "curry"]},
       {"text": "Chinese takeout", "points": 10, "synonyms": ["chinese", "takeout", "fried rice", "lo mein", "asian food"]},
-      {"text": "Thanksgiving turkey/Ham", "points": 7, "synonyms": ["turkey", "ham", "thanksgiving", "stuffing", "roast"]},
-      {"text": "Meatloaf/Casserole", "points": 5, "synonyms": ["meatloaf", "casserole", "pot roast", "bbq", "pulled pork"]}
+      {"text": "Soup", "points": 6, "synonyms": ["soup", "chicken noodle", "broth"]},
+      {"text": "Thanksgiving turkey", "points": 4, "synonyms": ["turkey", "ham", "thanksgiving", "stuffing", "roast"]},
+      {"text": "Meatloaf", "points": 4, "synonyms": ["meatloaf", "casserole", "pot roast", "bbq", "pulled pork"]}
     ]
   },
   {
     "question": "Name a chore people put off for as long as possible.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Folding/Putting away laundry", "points": 35, "synonyms": ["laundry", "folding clothes", "washing clothes", "ironing"]},
-      {"text": "Washing dishes", "points": 25, "synonyms": ["dishes", "dishwasher", "pots and pans", "washing dishes"]},
-      {"text": "Cleaning the bathroom", "points": 18, "synonyms": ["bathroom", "toilet", "shower", "tub", "scrubbing"]},
-      {"text": "Vacuuming/Mopping", "points": 10, "synonyms": ["vacuum", "mop", "sweep", "floors", "dusting"]},
+      {"text": "Laundry", "points": 32, "synonyms": ["laundry", "folding clothes", "washing clothes", "ironing"]},
+      {"text": "Washing dishes", "points": 22, "synonyms": ["dishes", "dishwasher", "pots and pans", "washing dishes"]},
+      {"text": "Cleaning the bathroom", "points": 16, "synonyms": ["bathroom", "toilet", "shower", "tub", "scrubbing"]},
+      {"text": "Vacuuming", "points": 10, "synonyms": ["vacuum", "vacuuming", "carpet", "dusting"]},
+      {"text": "Mopping", "points": 8, "synonyms": ["mop", "mopping", "sweep", "sweeping", "floors"]},
       {"text": "Taking out the trash", "points": 7, "synonyms": ["trash", "garbage", "recycling", "bins"]},
       {"text": "Mowing the lawn", "points": 5, "synonyms": ["lawn", "grass", "yard work", "weeding", "raking"]}
     ]
@@ -638,60 +643,64 @@ const questionBank = [
     "question": "Name something you might lose in your house every single week.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Keys", "points": 36, "synonyms": ["keys", "car keys", "house keys", "keychain"]},
-      {"text": "Phone", "points": 26, "synonyms": ["phone", "cell phone", "iphone", "smartphone"]},
-      {"text": "TV remote", "points": 18, "synonyms": ["remote", "clicker", "controller", "tv remote"]},
-      {"text": "Glasses/Sunglasses", "points": 10, "synonyms": ["glasses", "reading glasses", "sunglasses", "specs"]},
-      {"text": "Wallet/Purse", "points": 6, "synonyms": ["wallet", "purse", "bag", "credit card", "id"]},
-      {"text": "Lip balm/Chapstick", "points": 4, "synonyms": ["chapstick", "lip balm", "lip gloss"]}
+      {"text": "Keys", "points": 32, "synonyms": ["keys", "car keys", "house keys", "keychain"]},
+      {"text": "Phone", "points": 24, "synonyms": ["phone", "cell phone", "iphone", "smartphone"]},
+      {"text": "TV remote", "points": 16, "synonyms": ["remote", "clicker", "controller", "tv remote"]},
+      {"text": "Glasses", "points": 10, "synonyms": ["glasses", "reading glasses", "specs"]},
+      {"text": "Wallet", "points": 8, "synonyms": ["wallet", "purse", "bag", "credit card", "id"]},
+      {"text": "Sunglasses", "points": 6, "synonyms": ["sunglasses", "shades"]},
+      {"text": "Chapstick", "points": 4, "synonyms": ["chapstick", "lip balm", "lip gloss"]}
     ]
   },
   {
     "question": "Name a reason someone might be late for work.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Heavy traffic", "points": 38, "synonyms": ["traffic", "accident", "traffic jam", "construction", "commute"]},
-      {"text": "Overslept/Alarm didn't go off", "points": 28, "synonyms": ["overslept", "alarm", "slept in", "snooze", "woke up late"]},
+      {"text": "Heavy traffic", "points": 36, "synonyms": ["traffic", "accident", "traffic jam", "construction", "commute"]},
+      {"text": "Overslept", "points": 26, "synonyms": ["overslept", "alarm", "slept in", "snooze", "woke up late"]},
       {"text": "Car trouble", "points": 14, "synonyms": ["car trouble", "flat tire", "dead battery", "out of gas", "breakdown"]},
-      {"text": "Getting kids ready", "points": 9, "synonyms": ["kids", "school", "daycare", "drop off", "children"]},
-      {"text": "Bad weather", "points": 6, "synonyms": ["weather", "snow", "rain", "ice", "storm"]},
-      {"text": "Stopped for coffee/breakfast", "points": 5, "synonyms": ["coffee", "starbucks", "dunkin", "breakfast", "drive thru"]}
+      {"text": "Getting kids ready", "points": 10, "synonyms": ["kids", "school", "daycare", "drop off", "children"]},
+      {"text": "Bad weather", "points": 8, "synonyms": ["weather", "snow", "rain", "ice", "storm"]},
+      {"text": "Stopped for coffee", "points": 6, "synonyms": ["coffee", "starbucks", "dunkin", "breakfast", "drive thru"]}
     ]
   },
   {
     "question": "Name something people do in an elevator to avoid making eye contact.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Look at their phone", "points": 46, "synonyms": ["phone", "text", "scroll", "check phone", "email"]},
-      {"text": "Stare at the floor numbers", "points": 28, "synonyms": ["numbers", "buttons", "light", "ceiling", "watch numbers"]},
-      {"text": "Look at the floor/Shoes", "points": 12, "synonyms": ["floor", "shoes", "look down", "feet", "ground"]},
+      {"text": "Look at their phone", "points": 44, "synonyms": ["phone", "text", "scroll", "check phone", "email"]},
+      {"text": "Stare at the floor numbers", "points": 26, "synonyms": ["numbers", "buttons", "light", "ceiling", "watch numbers"]},
+      {"text": "Look at the floor", "points": 12, "synonyms": ["floor", "shoes", "look down", "feet", "ground"]},
       {"text": "Face the doors silently", "points": 8, "synonyms": ["stare at door", "look straight", "doors", "wall"]},
-      {"text": "Check their watch", "points": 4, "synonyms": ["watch", "check time", "wrist"]},
-      {"text": "Look in the mirror", "points": 2, "synonyms": ["mirror", "fix hair", "check reflection"]}
+      {"text": "Check their watch", "points": 6, "synonyms": ["watch", "check time", "wrist"]},
+      {"text": "Look in the mirror", "points": 4, "synonyms": ["mirror", "fix hair", "check reflection"]}
     ]
   },
   {
     "question": "Name a classic pizza topping.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Pepperoni", "points": 45, "synonyms": ["pepperoni", "pep"]},
-      {"text": "Extra cheese", "points": 20, "synonyms": ["cheese", "mozzarella", "parmesan"]},
+      {"text": "Pepperoni", "points": 40, "synonyms": ["pepperoni", "pep"]},
+      {"text": "Extra cheese", "points": 18, "synonyms": ["cheese", "mozzarella", "parmesan"]},
       {"text": "Sausage", "points": 14, "synonyms": ["sausage", "italian sausage"]},
       {"text": "Mushrooms", "points": 10, "synonyms": ["mushrooms", "shrooms"]},
-      {"text": "Onions/Peppers", "points": 6, "synonyms": ["onions", "peppers", "green peppers", "bell peppers", "veggies"]},
-      {"text": "Bacon/Ham", "points": 5, "synonyms": ["bacon", "ham", "canadian bacon", "pineapple"]}
+      {"text": "Onions", "points": 6, "synonyms": ["onions", "red onion"]},
+      {"text": "Peppers", "points": 5, "synonyms": ["peppers", "green peppers", "bell peppers", "veggies"]},
+      {"text": "Bacon", "points": 4, "synonyms": ["bacon"]},
+      {"text": "Ham", "points": 3, "synonyms": ["ham", "canadian bacon", "pineapple"]}
     ]
   },
   {
     "question": "Name something you buy at the grocery store that almost always goes bad before you finish it.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Salad/Spinach", "points": 34, "synonyms": ["salad", "lettuce", "spinach", "greens", "bagged salad", "spring mix"]},
-      {"text": "Bananas", "points": 22, "synonyms": ["bananas", "banana"]},
-      {"text": "Bread", "points": 16, "synonyms": ["bread", "bagels", "buns", "rolls", "loaf"]},
+      {"text": "Salad", "points": 28, "synonyms": ["salad", "lettuce", "bagged salad", "spring mix"]},
+      {"text": "Bananas", "points": 20, "synonyms": ["bananas", "banana"]},
+      {"text": "Bread", "points": 14, "synonyms": ["bread", "bagels", "buns", "rolls", "loaf"]},
       {"text": "Milk", "points": 12, "synonyms": ["milk", "dairy", "cream", "yogurt"]},
-      {"text": "Berries/Fruit", "points": 10, "synonyms": ["strawberries", "berries", "blueberries", "raspberries", "fruit"]},
-      {"text": "Fresh herbs/Cilantro", "points": 6, "synonyms": ["cilantro", "herbs", "parsley", "basil", "avocados"]}
+      {"text": "Spinach", "points": 10, "synonyms": ["spinach", "greens", "kale", "arugula"]},
+      {"text": "Berries", "points": 10, "synonyms": ["strawberries", "berries", "blueberries", "raspberries", "fruit"]},
+      {"text": "Fresh herbs", "points": 6, "synonyms": ["cilantro", "herbs", "parsley", "basil", "avocados"]}
     ]
   },
   {
@@ -700,9 +709,9 @@ const questionBank = [
     "answers": [
       {"text": "Library", "points": 42, "synonyms": ["library", "study room"]},
       {"text": "Movie theater", "points": 24, "synonyms": ["movie", "theater", "cinema", "movies"]},
-      {"text": "Church/Place of worship", "points": 16, "synonyms": ["church", "mosque", "temple", "synagogue", "funeral"]},
-      {"text": "Hospital/Doctor's office", "points": 9, "synonyms": ["hospital", "clinic", "waiting room", "icu"]},
-      {"text": "Museum/Art gallery", "points": 5, "synonyms": ["museum", "gallery", "courtroom", "court"]},
+      {"text": "Church", "points": 16, "synonyms": ["church", "mosque", "temple", "synagogue", "funeral"]},
+      {"text": "Hospital", "points": 9, "synonyms": ["hospital", "clinic", "doctor", "waiting room", "icu"]},
+      {"text": "Museum", "points": 5, "synonyms": ["museum", "gallery", "art gallery", "courtroom", "court"]},
       {"text": "Golf course", "points": 4, "synonyms": ["golf", "tennis", "spa", "classroom", "exam"]}
     ]
   },
@@ -710,23 +719,25 @@ const questionBank = [
     "question": "Name something people do when they can't fall asleep at night.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Scroll on their phone", "points": 38, "synonyms": ["phone", "social media", "tiktok", "instagram", "read phone", "youtube"]},
+      {"text": "Scroll on their phone", "points": 36, "synonyms": ["phone", "social media", "tiktok", "instagram", "read phone", "youtube"]},
       {"text": "Watch TV", "points": 22, "synonyms": ["tv", "netflix", "movie", "show", "television"]},
-      {"text": "Toss and turn", "points": 15, "synonyms": ["toss and turn", "flip pillow", "overthink", "stare at ceiling", "count sheep"]},
+      {"text": "Toss and turn", "points": 14, "synonyms": ["toss and turn", "flip pillow", "overthink", "stare at ceiling", "count sheep"]},
       {"text": "Read a book", "points": 10, "synonyms": ["read", "book", "kindle", "magazine"]},
-      {"text": "Get a snack/Drink", "points": 8, "synonyms": ["snack", "water", "tea", "warm milk", "kitchen"]},
-      {"text": "Take melatonin/Sleep aid", "points": 7, "synonyms": ["melatonin", "medicine", "nyquil", "zzzquil", "pills", "sleep aid"]}
+      {"text": "Get a snack", "points": 8, "synonyms": ["snack", "eat", "kitchen", "midnight snack"]},
+      {"text": "Take melatonin", "points": 6, "synonyms": ["melatonin", "medicine", "nyquil", "zzzquil", "pills", "sleep aid"]},
+      {"text": "Drink water", "points": 4, "synonyms": ["water", "tea", "warm milk", "drink"]}
     ]
   },
   {
     "question": "Name a type of weather that makes people want to stay inside.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Heavy rain/Thunderstorm", "points": 38, "synonyms": ["rain", "storm", "thunderstorm", "pouring", "downpour", "lightning"]},
-      {"text": "Snowstorm/Blizzard", "points": 30, "synonyms": ["snow", "blizzard", "snowstorm", "ice", "sleet"]},
-      {"text": "Extreme heat/Humidity", "points": 14, "synonyms": ["hot", "heat", "heatwave", "humid", "humidity", "scorching"]},
-      {"text": "Hurricane/Tornado", "points": 10, "synonyms": ["hurricane", "tornado", "cyclone", "typhoon", "high winds"]},
-      {"text": "Freezing cold", "points": 5, "synonyms": ["cold", "freezing", "chilly", "wind chill", "frost"]},
+      {"text": "Heavy rain", "points": 34, "synonyms": ["rain", "storm", "thunderstorm", "pouring", "downpour", "lightning"]},
+      {"text": "Snowstorm", "points": 28, "synonyms": ["snow", "blizzard", "snowstorm", "ice", "sleet"]},
+      {"text": "Extreme heat", "points": 14, "synonyms": ["hot", "heat", "heatwave", "humid", "humidity", "scorching"]},
+      {"text": "Hurricane", "points": 10, "synonyms": ["hurricane", "cyclone", "typhoon", "high winds"]},
+      {"text": "Freezing cold", "points": 6, "synonyms": ["cold", "freezing", "chilly", "wind chill", "frost"]},
+      {"text": "Tornado", "points": 5, "synonyms": ["tornado", "twister"]},
       {"text": "Hail", "points": 3, "synonyms": ["hail", "fog", "windy"]}
     ]
   },
@@ -734,71 +745,78 @@ const questionBank = [
     "question": "Name something you might find at the bottom of a purse or backpack.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Loose change/Coins", "points": 30, "synonyms": ["coins", "change", "pennies", "quarters", "loose change"]},
-      {"text": "Old receipts", "points": 24, "synonyms": ["receipts", "paper", "trash", "wrappers", "tissues"]},
-      {"text": "Gum/Mints", "points": 16, "synonyms": ["gum", "mints", "candy", "crumbs", "snacks"]},
-      {"text": "Pens/Pencils", "points": 12, "synonyms": ["pen", "pencil", "marker", "chapstick", "lip gloss"]},
-      {"text": "Hair ties/Bobby pins", "points": 10, "synonyms": ["hair tie", "scrunchie", "bobby pin", "comb", "brush"]},
-      {"text": "Keys/Earbuds", "points": 8, "synonyms": ["keys", "airpods", "headphones", "earbuds", "charger", "sunglasses"]}
+      {"text": "Loose change", "points": 26, "synonyms": ["coins", "change", "pennies", "quarters", "loose change"]},
+      {"text": "Old receipts", "points": 22, "synonyms": ["receipts", "paper", "trash", "wrappers", "tissues"]},
+      {"text": "Gum", "points": 12, "synonyms": ["gum", "chewing gum", "crumbs", "snacks"]},
+      {"text": "Pens", "points": 12, "synonyms": ["pen", "pens", "pencil", "marker", "chapstick", "lip gloss"]},
+      {"text": "Hair ties", "points": 10, "synonyms": ["hair tie", "scrunchie", "bobby pin", "comb", "brush"]},
+      {"text": "Keys", "points": 8, "synonyms": ["keys", "keychain"]},
+      {"text": "Earbuds", "points": 6, "synonyms": ["airpods", "headphones", "earbuds", "charger", "sunglasses"]},
+      {"text": "Mints", "points": 4, "synonyms": ["mints", "tic tacs", "candy"]}
     ]
   },
   {
     "question": "Name a reason a dog might bark at nothing.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Delivery driver/Mailman", "points": 34, "synonyms": ["mailman", "amazon", "ups", "fedex", "delivery", "doorbell", "knock"]},
-      {"text": "Squirrel/Animal outside", "points": 26, "synonyms": ["squirrel", "bird", "cat", "deer", "rabbit", "animal", "other dog"]},
-      {"text": "Heard a noise/Car door", "points": 18, "synonyms": ["noise", "sound", "car door", "neighbor", "wind", "thunder"]},
-      {"text": "Ghosts/Spirits", "points": 10, "synonyms": ["ghost", "ghosts", "spirit", "haunted", "shadow"]},
-      {"text": "Wants attention/Food", "points": 7, "synonyms": ["attention", "hungry", "treat", "play", "bored"]},
-      {"text": "Saw their own reflection", "points": 5, "synonyms": ["reflection", "mirror", "window", "leaf", "bug"]}
+      {"text": "Delivery driver", "points": 32, "synonyms": ["mailman", "amazon", "ups", "fedex", "delivery", "doorbell", "knock"]},
+      {"text": "Squirrel", "points": 24, "synonyms": ["squirrel", "bird", "cat", "deer", "rabbit", "animal"]},
+      {"text": "Heard a noise", "points": 18, "synonyms": ["noise", "sound", "car door", "neighbor", "wind", "thunder"]},
+      {"text": "Ghosts", "points": 10, "synonyms": ["ghost", "ghosts", "spirit", "haunted", "shadow"]},
+      {"text": "Wants attention", "points": 8, "synonyms": ["attention", "hungry", "treat", "play", "bored"]},
+      {"text": "Saw their own reflection", "points": 5, "synonyms": ["reflection", "mirror", "window", "leaf", "bug"]},
+      {"text": "Another dog", "points": 3, "synonyms": ["other dog", "neighbor dog", "dog outside"]}
     ]
   },
   {
     "question": "Name something people do right after waking up in the morning.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Check their phone", "points": 36, "synonyms": ["phone", "texts", "social media", "alarm", "scroll", "check time"]},
-      {"text": "Use the bathroom", "points": 26, "synonyms": ["pee", "bathroom", "toilet", "restroom"]},
-      {"text": "Make/Drink coffee", "points": 16, "synonyms": ["coffee", "tea", "caffeine", "water"]},
-      {"text": "Brush their teeth", "points": 10, "synonyms": ["brush teeth", "wash face", "shower"]},
-      {"text": "Hit snooze", "points": 7, "synonyms": ["snooze", "go back to sleep", "stretch", "yawn"]},
-      {"text": "Let the dog out/Feed pets", "points": 5, "synonyms": ["dog", "pet", "cat", "feed pets", "make bed"]}
+      {"text": "Check their phone", "points": 34, "synonyms": ["phone", "texts", "social media", "alarm", "scroll", "check time"]},
+      {"text": "Use the bathroom", "points": 24, "synonyms": ["pee", "bathroom", "toilet", "restroom"]},
+      {"text": "Drink coffee", "points": 16, "synonyms": ["coffee", "tea", "caffeine", "water"]},
+      {"text": "Brush their teeth", "points": 10, "synonyms": ["brush teeth", "wash face"]},
+      {"text": "Hit snooze", "points": 8, "synonyms": ["snooze", "go back to sleep", "stretch", "yawn"]},
+      {"text": "Let the dog out", "points": 5, "synonyms": ["dog", "pet", "cat", "feed pets", "make bed"]},
+      {"text": "Take a shower", "points": 3, "synonyms": ["shower", "get dressed"]}
     ]
   },
   {
     "question": "Name a movie snack besides popcorn.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Candy/M&Ms", "points": 40, "synonyms": ["candy", "mms", "skittles", "sour patch", "raisinets", "junior mints", "chocolate", "twizzlers"]},
-      {"text": "Nachos", "points": 22, "synonyms": ["nachos", "chips and cheese"]},
+      {"text": "Candy", "points": 36, "synonyms": ["candy", "mms", "skittles", "sour patch", "raisinets", "junior mints", "chocolate", "twizzlers"]},
+      {"text": "Nachos", "points": 20, "synonyms": ["nachos", "chips and cheese"]},
       {"text": "Soft pretzel", "points": 14, "synonyms": ["pretzel", "pretzel bites"]},
       {"text": "Hot dog", "points": 10, "synonyms": ["hot dog", "corndog", "pizza"]},
-      {"text": "Soda/ICEE", "points": 8, "synonyms": ["soda", "slushie", "icee", "coke"]},
-      {"text": "Ice cream/Dippin' Dots", "points": 6, "synonyms": ["ice cream", "dippin dots", "chicken tenders", "fries"]}
+      {"text": "Soda", "points": 8, "synonyms": ["soda", "coke", "sprite", "drink"]},
+      {"text": "ICEE", "points": 6, "synonyms": ["icee", "slushie", "frozen drink"]},
+      {"text": "Ice cream", "points": 6, "synonyms": ["ice cream", "dippin dots", "chicken tenders", "fries"]}
     ]
   },
   {
     "question": "Name something that always seems to break right when you need it most.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Car", "points": 32, "synonyms": ["car", "vehicle", "truck", "car battery", "tire"]},
-      {"text": "Phone/Charger", "points": 24, "synonyms": ["phone", "charger", "screen", "laptop", "computer"]},
-      {"text": "Printer", "points": 18, "synonyms": ["printer", "ink", "copier", "wifi", "internet"]},
-      {"text": "Air conditioning/Heater", "points": 12, "synonyms": ["ac", "air conditioner", "heat", "furnace", "hvac"]},
-      {"text": "Zipper/Shoelace", "points": 8, "synonyms": ["zipper", "shoelace", "button", "heel"]},
-      {"text": "Coffee maker/Appliance", "points": 6, "synonyms": ["coffee maker", "fridge", "washer", "dishwasher", "microwave"]}
+      {"text": "Car", "points": 30, "synonyms": ["car", "vehicle", "truck", "car battery", "tire"]},
+      {"text": "Phone", "points": 20, "synonyms": ["phone", "screen", "laptop", "computer"]},
+      {"text": "Printer", "points": 16, "synonyms": ["printer", "ink", "copier", "wifi", "internet"]},
+      {"text": "Air conditioning", "points": 12, "synonyms": ["ac", "air conditioner", "heat", "furnace", "hvac"]},
+      {"text": "Phone charger", "points": 10, "synonyms": ["charger", "cord", "cable"]},
+      {"text": "Zipper", "points": 6, "synonyms": ["zipper", "shoelace", "button", "heel"]},
+      {"text": "Coffee maker", "points": 6, "synonyms": ["coffee maker", "fridge", "washer", "dishwasher", "microwave"]}
     ]
   },
   {
     "question": "Name a reason you might honk your car horn.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Green light/Not moving", "points": 42, "synonyms": ["green light", "texting", "not going", "stopped", "pay attention"]},
-      {"text": "Someone cut you off", "points": 28, "synonyms": ["cut off", "merging", "swerving", "bad driver", "almost hit"]},
-      {"text": "Saying hello/Goodbye", "points": 12, "synonyms": ["hi", "hello", "goodbye", "wave", "friend", "arrived", "outside"]},
-      {"text": "Pedestrian/Animal in road", "points": 8, "synonyms": ["deer", "animal", "person", "pedestrian", "crossing"]},
+      {"text": "Green light", "points": 40, "synonyms": ["green light", "texting", "not going", "stopped", "pay attention"]},
+      {"text": "Someone cut you off", "points": 26, "synonyms": ["cut off", "merging", "swerving", "bad driver", "almost hit"]},
+      {"text": "Saying hello", "points": 12, "synonyms": ["hi", "hello", "goodbye", "wave", "friend", "arrived", "outside"]},
+      {"text": "Pedestrian in road", "points": 8, "synonyms": ["person", "pedestrian", "jaywalking", "crossing"]},
       {"text": "Going too slow", "points": 6, "synonyms": ["slow", "speed up", "left lane", "blocking"]},
+      {"text": "Animal in road", "points": 4, "synonyms": ["deer", "animal", "dog", "squirrel"]},
       {"text": "Accidentally hit it", "points": 4, "synonyms": ["accident", "mistake", "leaning", "celebrating"]}
     ]
   },
@@ -806,95 +824,103 @@ const questionBank = [
     "question": "Name something people collect.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Coins/Currency", "points": 28, "synonyms": ["coins", "quarters", "pennies", "bills", "currency"]},
-      {"text": "Trading cards/Sports cards", "points": 24, "synonyms": ["cards", "baseball cards", "pokemon", "sports cards", "trading cards"]},
-      {"text": "Shoes/Sneakers", "points": 18, "synonyms": ["shoes", "sneakers", "jordans", "kicks"]},
+      {"text": "Coins", "points": 24, "synonyms": ["coins", "quarters", "pennies", "bills", "currency"]},
+      {"text": "Trading cards", "points": 22, "synonyms": ["cards", "baseball cards", "pokemon", "sports cards", "trading cards"]},
+      {"text": "Sneakers", "points": 16, "synonyms": ["shoes", "sneakers", "jordans", "kicks"]},
       {"text": "Stamps", "points": 12, "synonyms": ["stamps", "postage"]},
-      {"text": "Vinyl records/Books", "points": 10, "synonyms": ["records", "vinyl", "books", "comics", "comic books"]},
-      {"text": "Magnets/Souvenirs", "points": 8, "synonyms": ["magnets", "shot glasses", "souvenirs", "funko pops", "watches"]}
+      {"text": "Vinyl records", "points": 10, "synonyms": ["records", "vinyl", "albums"]},
+      {"text": "Books", "points": 8, "synonyms": ["books", "comics", "comic books"]},
+      {"text": "Magnets", "points": 8, "synonyms": ["magnets", "shot glasses", "souvenirs", "funko pops", "watches"]}
     ]
   },
   {
     "question": "Name a household item people borrow and never give back.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Tools", "points": 32, "synonyms": ["tools", "hammer", "drill", "screwdriver", "wrench", "ladder"]},
-      {"text": "Tupperware/Food containers", "points": 26, "synonyms": ["tupperware", "containers", "bowls", "dishes", "pans"]},
+      {"text": "Tools", "points": 30, "synonyms": ["tools", "hammer", "drill", "screwdriver", "wrench", "ladder"]},
+      {"text": "Tupperware", "points": 24, "synonyms": ["tupperware", "containers", "bowls", "dishes", "pans"]},
       {"text": "Phone charger", "points": 16, "synonyms": ["charger", "cord", "cable"]},
-      {"text": "Pens/Lighters", "points": 12, "synonyms": ["pen", "lighter", "scissors", "tape"]},
-      {"text": "Clothes/Hoodies", "points": 8, "synonyms": ["clothes", "hoodie", "jacket", "shirt", "umbrella"]},
-      {"text": "Books/Movies", "points": 6, "synonyms": ["book", "dvd", "video game", "sugar", "eggs"]}
+      {"text": "Pens", "points": 10, "synonyms": ["pen", "pens", "scissors", "tape"]},
+      {"text": "Lighters", "points": 8, "synonyms": ["lighter", "lighters", "bic"]},
+      {"text": "Hoodies", "points": 6, "synonyms": ["clothes", "hoodie", "jacket", "shirt", "umbrella"]},
+      {"text": "Books", "points": 6, "synonyms": ["book", "dvd", "video game", "sugar", "eggs"]}
     ]
   },
   {
     "question": "Name something you might do while waiting in a long line.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Look at your phone", "points": 50, "synonyms": ["phone", "text", "scroll", "games", "social media", "tiktok"]},
+      {"text": "Look at your phone", "points": 48, "synonyms": ["phone", "text", "scroll", "games", "social media", "tiktok"]},
       {"text": "People watch", "points": 16, "synonyms": ["people watch", "look around", "stare", "eavesdrop"]},
-      {"text": "Listen to music/Podcast", "points": 12, "synonyms": ["music", "podcast", "headphones", "airpods"]},
-      {"text": "Sigh/Complain", "points": 10, "synonyms": ["complain", "sigh", "tap foot", "check watch", "annoyed"]},
-      {"text": "Chat with someone", "points": 7, "synonyms": ["talk", "chat", "small talk", "call someone"]},
-      {"text": "Read/Browse impulse items", "points": 5, "synonyms": ["read", "magazines", "shop", "candy", "stretch"]}
+      {"text": "Listen to music", "points": 12, "synonyms": ["music", "podcast", "headphones", "airpods"]},
+      {"text": "Complain", "points": 10, "synonyms": ["complain", "sigh", "tap foot", "check watch", "annoyed"]},
+      {"text": "Chat with someone", "points": 8, "synonyms": ["talk", "chat", "small talk", "call someone"]},
+      {"text": "Read", "points": 6, "synonyms": ["read", "magazines", "shop", "candy", "stretch"]}
     ]
   },
   {
     "question": "Name a food people love to dip in ranch dressing.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Chicken wings/Tenders", "points": 36, "synonyms": ["wings", "chicken", "tenders", "nuggets", "buffalo wings"]},
-      {"text": "Pizza", "points": 24, "synonyms": ["pizza", "crust"]},
-      {"text": "Carrots/Celery", "points": 18, "synonyms": ["carrots", "celery", "veggies", "vegetables", "broccoli", "cucumbers"]},
+      {"text": "Chicken wings", "points": 34, "synonyms": ["wings", "chicken", "tenders", "nuggets", "buffalo wings"]},
+      {"text": "Pizza", "points": 22, "synonyms": ["pizza", "crust"]},
+      {"text": "Carrots", "points": 14, "synonyms": ["carrots", "baby carrots"]},
       {"text": "French fries", "points": 12, "synonyms": ["fries", "french fries", "tater tots", "onion rings"]},
+      {"text": "Celery", "points": 8, "synonyms": ["celery", "veggies", "vegetables", "broccoli", "cucumbers"]},
       {"text": "Mozzarella sticks", "points": 6, "synonyms": ["mozzarella sticks", "cheese sticks", "jalapeno poppers", "fried pickles"]},
-      {"text": "Chips/Pretzels", "points": 4, "synonyms": ["chips", "pretzels", "breadsticks", "salad"]}
+      {"text": "Chips", "points": 4, "synonyms": ["chips", "pretzels", "breadsticks", "salad"]}
     ]
   },
   {
     "question": "Name something people check before leaving the house.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Keys/Wallet/Phone", "points": 38, "synonyms": ["keys", "wallet", "phone", "pockets", "purse"]},
-      {"text": "Doors are locked", "points": 22, "synonyms": ["locks", "door", "locked", "garage", "windows"]},
-      {"text": "Stove/Oven is off", "points": 16, "synonyms": ["stove", "oven", "appliances", "iron", "curling iron"]},
-      {"text": "Lights are off", "points": 10, "synonyms": ["lights", "tv", "thermostat", "ac"]},
-      {"text": "The weather", "points": 8, "synonyms": ["weather", "forecast", "rain", "temperature"]},
-      {"text": "Their reflection/Outfit", "points": 6, "synonyms": ["mirror", "hair", "outfit", "teeth", "zipper"]}
+      {"text": "Keys", "points": 24, "synonyms": ["keys", "car keys", "house keys"]},
+      {"text": "Doors are locked", "points": 20, "synonyms": ["locks", "door", "locked", "garage", "windows"]},
+      {"text": "Phone", "points": 16, "synonyms": ["phone", "cell phone"]},
+      {"text": "Stove is off", "points": 14, "synonyms": ["stove", "oven", "appliances", "iron", "curling iron"]},
+      {"text": "Wallet", "points": 10, "synonyms": ["wallet", "purse", "pockets", "id"]},
+      {"text": "Lights are off", "points": 6, "synonyms": ["lights", "tv", "thermostat", "ac"]},
+      {"text": "The weather", "points": 5, "synonyms": ["weather", "forecast", "rain", "temperature"]},
+      {"text": "Their reflection", "points": 5, "synonyms": ["mirror", "hair", "outfit", "teeth", "zipper"]}
     ]
   },
   {
     "question": "Name a classic board game that can start a family argument.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Monopoly", "points": 52, "synonyms": ["monopoly"]},
+      {"text": "Monopoly", "points": 50, "synonyms": ["monopoly"]},
       {"text": "Uno", "points": 18, "synonyms": ["uno", "card game"]},
       {"text": "Scrabble", "points": 10, "synonyms": ["scrabble", "words"]},
-      {"text": "Sorry!/Trouble", "points": 8, "synonyms": ["sorry", "trouble", "parcheesi"]},
-      {"text": "Risk", "points": 7, "synonyms": ["risk", "catan", "settlers of catan"]},
-      {"text": "Clue/Life", "points": 5, "synonyms": ["clue", "life", "pictionary", "taboo"]}
+      {"text": "Sorry!", "points": 8, "synonyms": ["sorry", "trouble", "parcheesi"]},
+      {"text": "Risk", "points": 6, "synonyms": ["risk", "catan", "settlers of catan"]},
+      {"text": "Clue", "points": 4, "synonyms": ["clue", "pictionary", "taboo"]},
+      {"text": "Life", "points": 4, "synonyms": ["life", "game of life"]}
     ]
   },
   {
     "question": "Name something you might see at a backyard barbecue.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Grill/Smoker", "points": 34, "synonyms": ["grill", "bbq", "smoker", "charcoal", "propane"]},
-      {"text": "Burgers/Hot dogs", "points": 26, "synonyms": ["burgers", "hot dogs", "ribs", "chicken", "steaks"]},
-      {"text": "Cooler of drinks/Beer", "points": 16, "synonyms": ["cooler", "beer", "drinks", "ice", "soda", "alcohol"]},
-      {"text": "Lawn chairs/Picnic table", "points": 10, "synonyms": ["chairs", "table", "patio", "tent", "umbrella"]},
-      {"text": "Cornhole/Lawn games", "points": 8, "synonyms": ["cornhole", "lawn games", "horseshoes", "pool", "speaker"]},
-      {"text": "Bugs/Mosquitoes", "points": 6, "synonyms": ["bugs", "flies", "mosquitoes", "citronella", "smoke"]}
+      {"text": "Grill", "points": 30, "synonyms": ["grill", "bbq", "smoker", "charcoal", "propane"]},
+      {"text": "Burgers", "points": 20, "synonyms": ["burgers", "hamburgers", "cheeseburgers", "ribs", "steaks"]},
+      {"text": "Cooler of drinks", "points": 14, "synonyms": ["cooler", "beer", "drinks", "ice", "soda", "alcohol"]},
+      {"text": "Hot dogs", "points": 12, "synonyms": ["hot dogs", "brats", "sausage", "chicken"]},
+      {"text": "Lawn chairs", "points": 10, "synonyms": ["chairs", "table", "picnic table", "patio", "tent", "umbrella"]},
+      {"text": "Cornhole", "points": 8, "synonyms": ["cornhole", "lawn games", "horseshoes", "pool", "speaker"]},
+      {"text": "Mosquitoes", "points": 6, "synonyms": ["bugs", "flies", "mosquitoes", "citronella", "smoke"]}
     ]
   },
   {
     "question": "Name a reason someone might return an item to a store.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Wrong size/Doesn't fit", "points": 40, "synonyms": ["size", "doesnt fit", "too small", "too big", "tight", "loose"]},
-      {"text": "Broken/Defective", "points": 26, "synonyms": ["broken", "damaged", "defective", "doesnt work", "ripped", "stained"]},
+      {"text": "Wrong size", "points": 38, "synonyms": ["size", "doesnt fit", "too small", "too big", "tight", "loose"]},
+      {"text": "Broken", "points": 24, "synonyms": ["broken", "damaged", "defective", "doesnt work", "ripped", "stained"]},
       {"text": "Changed their mind", "points": 14, "synonyms": ["changed mind", "didnt like it", "regret", "impulsive", "buyers remorse"]},
-      {"text": "Unwanted gift/Duplicate", "points": 10, "synonyms": ["gift", "duplicate", "already have it", "ugly"]},
+      {"text": "Unwanted gift", "points": 10, "synonyms": ["gift", "ugly", "didnt want it"]},
       {"text": "Found it cheaper elsewhere", "points": 6, "synonyms": ["cheaper", "price", "too expensive", "sale"]},
+      {"text": "Duplicate", "points": 4, "synonyms": ["duplicate", "already have it", "got two"]},
       {"text": "Missing parts", "points": 4, "synonyms": ["missing", "wrong color", "wrong item", "expired"]}
     ]
   },
@@ -902,83 +928,90 @@ const questionBank = [
     "question": "Name something you might keep in the glove compartment of your car.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Registration/Insurance", "points": 40, "synonyms": ["registration", "insurance", "papers", "documents", "manual", "owners manual"]},
-      {"text": "Napkins/Tissues", "points": 22, "synonyms": ["napkins", "tissues", "kleenex", "fast food napkins", "wipes"]},
-      {"text": "Flashlight/Tools", "points": 14, "synonyms": ["flashlight", "tire gauge", "tools", "knife", "first aid"]},
+      {"text": "Registration", "points": 28, "synonyms": ["registration", "papers", "documents", "manual", "owners manual"]},
+      {"text": "Napkins", "points": 20, "synonyms": ["napkins", "tissues", "kleenex", "fast food napkins", "wipes"]},
+      {"text": "Insurance card", "points": 16, "synonyms": ["insurance", "insurance card", "proof of insurance"]},
+      {"text": "Flashlight", "points": 12, "synonyms": ["flashlight", "tire gauge", "tools", "knife", "first aid"]},
       {"text": "Sunglasses", "points": 10, "synonyms": ["sunglasses", "glasses", "shades"]},
-      {"text": "Pen/Notepad", "points": 8, "synonyms": ["pen", "pencil", "paper", "receipts"]},
-      {"text": "Phone charger/Cords", "points": 6, "synonyms": ["charger", "cord", "cable", "gum", "mints", "change"]}
+      {"text": "Pen", "points": 8, "synonyms": ["pen", "pencil", "paper", "notepad", "receipts"]},
+      {"text": "Phone charger", "points": 6, "synonyms": ["charger", "cord", "cable", "gum", "mints", "change"]}
     ]
   },
   {
     "question": "Name a popular ice cream flavor.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Chocolate", "points": 32, "synonyms": ["chocolate", "fudge", "brownie"]},
-      {"text": "Vanilla", "points": 28, "synonyms": ["vanilla", "french vanilla"]},
+      {"text": "Chocolate", "points": 30, "synonyms": ["chocolate", "fudge", "brownie"]},
+      {"text": "Vanilla", "points": 26, "synonyms": ["vanilla", "french vanilla"]},
       {"text": "Strawberry", "points": 14, "synonyms": ["strawberry", "berry"]},
       {"text": "Mint chocolate chip", "points": 11, "synonyms": ["mint", "mint chip", "mint chocolate"]},
       {"text": "Cookies and cream", "points": 9, "synonyms": ["oreo", "cookies and cream", "cookie dough"]},
-      {"text": "Butter pecan/Rocky road", "points": 6, "synonyms": ["butter pecan", "rocky road", "pistachio", "neapolitan", "coffee"]}
+      {"text": "Butter pecan", "points": 5, "synonyms": ["butter pecan", "pecan", "pistachio"]},
+      {"text": "Rocky road", "points": 5, "synonyms": ["rocky road", "neapolitan", "coffee"]}
     ]
   },
   {
     "question": "Name something people do on a rainy Sunday afternoon.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Watch movies/Netflix", "points": 40, "synonyms": ["movies", "tv", "netflix", "binge watch", "couch", "shows"]},
-      {"text": "Take a nap/Sleep", "points": 24, "synonyms": ["nap", "sleep", "stay in bed", "relax", "rest"]},
+      {"text": "Watch movies", "points": 38, "synonyms": ["movies", "tv", "netflix", "binge watch", "couch", "shows"]},
+      {"text": "Take a nap", "points": 24, "synonyms": ["nap", "sleep", "stay in bed", "relax", "rest"]},
       {"text": "Read a book", "points": 12, "synonyms": ["read", "book", "magazine"]},
-      {"text": "Play video games/Board games", "points": 10, "synonyms": ["video games", "gaming", "board games", "puzzles", "cards"]},
-      {"text": "Cook/Bake", "points": 8, "synonyms": ["cook", "bake", "soup", "meal prep"]},
-      {"text": "Clean/Do laundry", "points": 6, "synonyms": ["clean", "laundry", "chores", "organize"]}
+      {"text": "Play video games", "points": 10, "synonyms": ["video games", "gaming", "xbox", "playstation"]},
+      {"text": "Cook", "points": 8, "synonyms": ["cook", "bake", "soup", "meal prep"]},
+      {"text": "Clean", "points": 4, "synonyms": ["clean", "laundry", "chores", "organize"]},
+      {"text": "Play board games", "points": 4, "synonyms": ["board games", "puzzles", "cards"]}
     ]
   },
   {
     "question": "Name a famous superhero.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Superman", "points": 30, "synonyms": ["superman", "clark kent"]},
-      {"text": "Batman", "points": 28, "synonyms": ["batman", "bruce wayne"]},
+      {"text": "Superman", "points": 28, "synonyms": ["superman", "clark kent"]},
+      {"text": "Batman", "points": 26, "synonyms": ["batman", "bruce wayne"]},
       {"text": "Spider-Man", "points": 20, "synonyms": ["spiderman", "spider-man", "peter parker"]},
       {"text": "Iron Man", "points": 10, "synonyms": ["iron man", "ironman", "tony stark"]},
       {"text": "Wonder Woman", "points": 7, "synonyms": ["wonder woman", "diana"]},
-      {"text": "Captain America/Hulk", "points": 5, "synonyms": ["captain america", "hulk", "thor", "flash", "wolverine"]}
+      {"text": "Captain America", "points": 5, "synonyms": ["captain america", "steve rogers", "thor", "flash"]},
+      {"text": "Hulk", "points": 4, "synonyms": ["hulk", "incredible hulk", "wolverine"]}
     ]
   },
   {
     "question": "Name something you might see in a dentist's waiting room.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Old magazines", "points": 38, "synonyms": ["magazines", "books", "newspapers", "reading"]},
+      {"text": "Old magazines", "points": 36, "synonyms": ["magazines", "books", "newspapers", "reading"]},
       {"text": "TV", "points": 22, "synonyms": ["tv", "television", "screen"]},
-      {"text": "Fish tank/Aquarium", "points": 16, "synonyms": ["fish tank", "aquarium", "fish"]},
-      {"text": "Kids' toys/Play area", "points": 10, "synonyms": ["toys", "kids area", "blocks", "bead maze"]},
+      {"text": "Fish tank", "points": 16, "synonyms": ["fish tank", "aquarium", "fish"]},
+      {"text": "Kids' toys", "points": 10, "synonyms": ["toys", "kids area", "blocks", "bead maze"]},
       {"text": "Posters of teeth", "points": 8, "synonyms": ["posters", "teeth", "diagrams", "brochures", "flyers"]},
-      {"text": "Receptionist/Clipboards", "points": 6, "synonyms": ["receptionist", "front desk", "clipboard", "forms", "chairs"]}
+      {"text": "Receptionist", "points": 4, "synonyms": ["receptionist", "front desk", "chairs"]},
+      {"text": "Clipboards", "points": 4, "synonyms": ["clipboard", "clipboards", "forms", "paperwork"]}
     ]
   },
   {
     "question": "Name a common New Year's resolution.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Lose weight/Exercise", "points": 44, "synonyms": ["lose weight", "gym", "work out", "exercise", "diet", "get in shape", "fitness"]},
-      {"text": "Save money/Budget", "points": 22, "synonyms": ["save money", "budget", "pay off debt", "finances"]},
-      {"text": "Eat healthier", "points": 14, "synonyms": ["eat healthy", "healthy", "cook more", "cut sugar", "drink water"]},
-      {"text": "Quit smoking/Drinking", "points": 10, "synonyms": ["quit smoking", "stop drinking", "dry january", "vaping", "less alcohol"]},
-      {"text": "Travel more", "points": 5, "synonyms": ["travel", "vacation", "trips"]},
-      {"text": "Read more/Learn a skill", "points": 5, "synonyms": ["read", "books", "learn", "hobby", "new skill"]}
+      {"text": "Lose weight", "points": 32, "synonyms": ["lose weight", "diet", "get in shape"]},
+      {"text": "Exercise more", "points": 18, "synonyms": ["gym", "work out", "exercise", "fitness", "run"]},
+      {"text": "Save money", "points": 18, "synonyms": ["save money", "budget", "pay off debt", "finances"]},
+      {"text": "Eat healthier", "points": 12, "synonyms": ["eat healthy", "healthy", "cook more", "cut sugar", "drink water"]},
+      {"text": "Quit smoking", "points": 8, "synonyms": ["quit smoking", "vaping", "cigarettes"]},
+      {"text": "Drink less alcohol", "points": 6, "synonyms": ["stop drinking", "dry january", "less alcohol"]},
+      {"text": "Travel more", "points": 6, "synonyms": ["travel", "vacation", "trips", "read", "learn"]}
     ]
   },
   {
     "question": "Name something people put on a hot dog.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Mustard", "points": 36, "synonyms": ["mustard", "yellow mustard", "spicy mustard"]},
-      {"text": "Ketchup", "points": 30, "synonyms": ["ketchup", "catsup"]},
+      {"text": "Mustard", "points": 34, "synonyms": ["mustard", "yellow mustard", "spicy mustard"]},
+      {"text": "Ketchup", "points": 28, "synonyms": ["ketchup", "catsup"]},
       {"text": "Relish", "points": 14, "synonyms": ["relish", "pickles"]},
       {"text": "Onions", "points": 9, "synonyms": ["onions", "chopped onions"]},
-      {"text": "Chili/Cheese", "points": 7, "synonyms": ["chili", "cheese", "chili cheese"]},
+      {"text": "Chili", "points": 6, "synonyms": ["chili", "chili dog"]},
+      {"text": "Cheese", "points": 5, "synonyms": ["cheese", "cheddar", "nacho cheese"]},
       {"text": "Sauerkraut", "points": 4, "synonyms": ["sauerkraut", "kraut", "jalapenos", "bacon", "mayo"]}
     ]
   },
@@ -986,204 +1019,220 @@ const questionBank = [
     "question": "Name a sound that is guaranteed to wake you up from a deep sleep.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Alarm clock/Phone", "points": 36, "synonyms": ["alarm", "phone", "ringtone", "text", "call"]},
-      {"text": "Dog barking/Pet throwing up", "points": 22, "synonyms": ["dog", "barking", "cat", "pet", "throwing up", "puking"]},
-      {"text": "Smoke detector/Siren", "points": 16, "synonyms": ["smoke alarm", "fire alarm", "siren", "beep", "chirp"]},
-      {"text": "Baby/Kid crying", "points": 12, "synonyms": ["baby", "crying", "kid", "child"]},
-      {"text": "Thunder/Storm", "points": 8, "synonyms": ["thunder", "lightning", "storm", "rain"]},
-      {"text": "Glass breaking/Loud bang", "points": 6, "synonyms": ["glass", "bang", "crash", "doorbell", "knocking", "snoring"]}
+      {"text": "Alarm clock", "points": 34, "synonyms": ["alarm", "phone", "ringtone", "text", "call"]},
+      {"text": "Dog barking", "points": 20, "synonyms": ["dog", "barking", "cat", "pet"]},
+      {"text": "Smoke detector", "points": 14, "synonyms": ["smoke alarm", "fire alarm", "siren", "beep", "chirp"]},
+      {"text": "Baby crying", "points": 12, "synonyms": ["baby", "crying", "kid", "child"]},
+      {"text": "Thunder", "points": 8, "synonyms": ["thunder", "lightning", "storm", "rain"]},
+      {"text": "Glass breaking", "points": 6, "synonyms": ["glass", "bang", "crash", "doorbell", "knocking", "snoring"]},
+      {"text": "Pet throwing up", "points": 6, "synonyms": ["throwing up", "puking", "retching", "dog puking"]}
     ]
   },
   {
     "question": "Name something you might bring to the beach.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Towel", "points": 32, "synonyms": ["towel", "beach towel", "blanket"]},
-      {"text": "Sunscreen", "points": 26, "synonyms": ["sunscreen", "sunblock", "lotion", "spf"]},
-      {"text": "Umbrella/Tent", "points": 14, "synonyms": ["umbrella", "tent", "shade", "canopy"]},
-      {"text": "Cooler/Drinks", "points": 12, "synonyms": ["cooler", "drinks", "water", "snacks", "beer"]},
+      {"text": "Towel", "points": 30, "synonyms": ["towel", "beach towel", "blanket"]},
+      {"text": "Sunscreen", "points": 24, "synonyms": ["sunscreen", "sunblock", "lotion", "spf"]},
+      {"text": "Umbrella", "points": 14, "synonyms": ["umbrella", "tent", "shade", "canopy"]},
+      {"text": "Cooler", "points": 12, "synonyms": ["cooler", "drinks", "water", "snacks", "beer"]},
       {"text": "Beach chair", "points": 10, "synonyms": ["chair", "chairs", "lounge chair"]},
-      {"text": "Sunglasses/Hat", "points": 6, "synonyms": ["sunglasses", "hat", "flip flops", "sandals"]}
+      {"text": "Sunglasses", "points": 6, "synonyms": ["sunglasses", "shades"]},
+      {"text": "Hat", "points": 4, "synonyms": ["hat", "flip flops", "sandals"]}
     ]
   },
   {
     "question": "Name a reason someone might get a speeding ticket.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Running late", "points": 42, "synonyms": ["late", "late for work", "rushing", "in a hurry", "overslept"]},
+      {"text": "Running late", "points": 40, "synonyms": ["late", "late for work", "rushing", "in a hurry", "overslept"]},
       {"text": "Not paying attention", "points": 20, "synonyms": ["not paying attention", "distracted", "missed sign", "speed trap"]},
       {"text": "Bathroom emergency", "points": 16, "synonyms": ["bathroom", "pee", "poop", "stomach", "restroom"]},
-      {"text": "Medical/Family emergency", "points": 12, "synonyms": ["emergency", "hospital", "baby", "labor", "sick"]},
-      {"text": "Showing off/New car", "points": 6, "synonyms": ["showing off", "fast car", "racing", "sports car"]},
-      {"text": "Going with the flow of traffic", "points": 4, "synonyms": ["traffic", "passing", "highway", "downhill"]}
+      {"text": "Medical emergency", "points": 12, "synonyms": ["emergency", "hospital", "baby", "labor", "sick", "family emergency"]},
+      {"text": "Showing off", "points": 6, "synonyms": ["showing off", "fast car", "racing", "sports car", "new car"]},
+      {"text": "Going with the flow of traffic", "points": 6, "synonyms": ["traffic", "passing", "highway", "downhill"]}
     ]
   },
   {
     "question": "Name something people do at a wedding reception.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Dance", "points": 38, "synonyms": ["dance", "dancing", "cha cha slide", "first dance"]},
-      {"text": "Drink/Hit the open bar", "points": 26, "synonyms": ["open bar", "alcohol", "champagne", "toast", "get drunk"]},
-      {"text": "Eat dinner/Cake", "points": 18, "synonyms": ["dinner", "cake", "buffet", "eat"]},
+      {"text": "Dance", "points": 36, "synonyms": ["dance", "dancing", "cha cha slide", "first dance"]},
+      {"text": "Hit the open bar", "points": 24, "synonyms": ["open bar", "alcohol", "champagne", "toast", "get drunk", "drink"]},
+      {"text": "Eat dinner", "points": 14, "synonyms": ["dinner", "buffet", "eat", "food"]},
       {"text": "Take photos", "points": 8, "synonyms": ["photos", "pictures", "photo booth", "selfies"]},
-      {"text": "Give speeches/Toasts", "points": 6, "synonyms": ["speech", "toast", "best man", "cry"]},
-      {"text": "Catch the bouquet/Garter", "points": 4, "synonyms": ["bouquet", "garter", "mingle", "chat"]}
+      {"text": "Eat cake", "points": 8, "synonyms": ["cake", "wedding cake", "dessert"]},
+      {"text": "Give speeches", "points": 6, "synonyms": ["speech", "toast", "best man", "cry"]},
+      {"text": "Catch the bouquet", "points": 4, "synonyms": ["bouquet", "garter", "mingle", "chat"]}
     ]
   },
   {
     "question": "Name a common phobia or fear.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Spiders/Bugs", "points": 32, "synonyms": ["spiders", "bugs", "insects", "arachnophobia", "roaches"]},
-      {"text": "Heights", "points": 26, "synonyms": ["heights", "falling", "high places"]},
+      {"text": "Spiders", "points": 30, "synonyms": ["spiders", "bugs", "insects", "arachnophobia", "roaches"]},
+      {"text": "Heights", "points": 24, "synonyms": ["heights", "falling", "high places"]},
       {"text": "Snakes", "points": 16, "synonyms": ["snakes", "reptiles"]},
       {"text": "Public speaking", "points": 10, "synonyms": ["public speaking", "crowds", "stage fright", "speeches"]},
-      {"text": "Tight spaces/Claustrophobia", "points": 9, "synonyms": ["claustrophobia", "tight spaces", "small spaces", "elevators"]},
-      {"text": "Flying/Needles", "points": 7, "synonyms": ["flying", "airplanes", "needles", "shots"]}
+      {"text": "Tight spaces", "points": 9, "synonyms": ["claustrophobia", "tight spaces", "small spaces", "elevators"]},
+      {"text": "Flying", "points": 6, "synonyms": ["flying", "airplanes", "planes"]},
+      {"text": "Needles", "points": 5, "synonyms": ["needles", "shots", "injections"]}
     ]
   },
   {
     "question": "Name something you might find in a junk drawer.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Batteries", "points": 30, "synonyms": ["batteries", "aa", "aaa"]},
-      {"text": "Pens/Markers", "points": 22, "synonyms": ["pens", "pencils", "markers", "sharpie"]},
-      {"text": "Tape/Rubber bands", "points": 18, "synonyms": ["tape", "rubber bands", "paperclips", "glue", "super glue"]},
+      {"text": "Batteries", "points": 28, "synonyms": ["batteries", "aa", "aaa"]},
+      {"text": "Pens", "points": 20, "synonyms": ["pens", "pencils", "markers", "sharpie"]},
+      {"text": "Tape", "points": 14, "synonyms": ["tape", "scotch tape", "glue", "super glue"]},
       {"text": "Random keys", "points": 12, "synonyms": ["keys", "spare keys"]},
-      {"text": "Scissors/Screwdriver", "points": 10, "synonyms": ["scissors", "tools", "screwdriver", "allen wrench", "measuring tape"]},
-      {"text": "Takeout menus/Coupons", "points": 8, "synonyms": ["menus", "coupons", "receipts", "sauce packets", "cords", "matches"]}
+      {"text": "Scissors", "points": 10, "synonyms": ["scissors", "tools", "screwdriver", "allen wrench", "measuring tape"]},
+      {"text": "Rubber bands", "points": 8, "synonyms": ["rubber bands", "paperclips", "twist ties"]},
+      {"text": "Takeout menus", "points": 8, "synonyms": ["menus", "coupons", "receipts", "sauce packets", "cords", "matches"]}
     ]
   },
   {
     "question": "Name a classic breakfast food.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Eggs", "points": 34, "synonyms": ["eggs", "scrambled", "omelet", "fried eggs"]},
-      {"text": "Bacon/Sausage", "points": 28, "synonyms": ["bacon", "sausage", "ham"]},
-      {"text": "Pancakes/Waffles", "points": 18, "synonyms": ["pancakes", "waffles", "french toast"]},
-      {"text": "Toast/Bagel", "points": 9, "synonyms": ["toast", "bagel", "english muffin", "bread"]},
-      {"text": "Cereal/Oatmeal", "points": 6, "synonyms": ["cereal", "oatmeal", "granola"]},
-      {"text": "Hash browns/Home fries", "points": 5, "synonyms": ["hash browns", "potatoes", "home fries", "grits"]}
+      {"text": "Eggs", "points": 30, "synonyms": ["eggs", "scrambled", "omelet", "fried eggs"]},
+      {"text": "Bacon", "points": 20, "synonyms": ["bacon", "ham"]},
+      {"text": "Pancakes", "points": 14, "synonyms": ["pancakes", "french toast", "flapjacks"]},
+      {"text": "Sausage", "points": 12, "synonyms": ["sausage", "sausage links", "patties"]},
+      {"text": "Waffles", "points": 8, "synonyms": ["waffles", "belgian waffle"]},
+      {"text": "Toast", "points": 6, "synonyms": ["toast", "bagel", "english muffin", "bread"]},
+      {"text": "Cereal", "points": 5, "synonyms": ["cereal", "oatmeal", "granola"]},
+      {"text": "Hash browns", "points": 5, "synonyms": ["hash browns", "potatoes", "home fries", "grits"]}
     ]
   },
   {
     "question": "Name something people do when they get stuck in traffic.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Listen to music/Sing", "points": 34, "synonyms": ["music", "radio", "sing", "podcast", "audiobook"]},
-      {"text": "Check their phone/Text", "points": 24, "synonyms": ["phone", "text", "scroll", "gps", "maps", "waze", "call"]},
-      {"text": "Yell/Curse/Road rage", "points": 18, "synonyms": ["yell", "curse", "swear", "road rage", "honk", "complain"]},
-      {"text": "Eat/Drink", "points": 10, "synonyms": ["eat", "snack", "coffee", "drink"]},
+      {"text": "Listen to music", "points": 32, "synonyms": ["music", "radio", "sing", "podcast", "audiobook"]},
+      {"text": "Check their phone", "points": 24, "synonyms": ["phone", "text", "scroll", "gps", "maps", "waze", "call"]},
+      {"text": "Road rage", "points": 18, "synonyms": ["yell", "curse", "swear", "road rage", "honk", "complain"]},
+      {"text": "Eat a snack", "points": 10, "synonyms": ["eat", "snack", "coffee", "drink"]},
       {"text": "Look at other drivers", "points": 8, "synonyms": ["people watch", "stare", "look around", "change lanes"]},
-      {"text": "Fix hair/Put on makeup", "points": 6, "synonyms": ["makeup", "hair", "mirror", "pick nose", "daydream"]}
+      {"text": "Fix hair", "points": 4, "synonyms": ["hair", "mirror", "pick nose", "daydream"]},
+      {"text": "Put on makeup", "points": 4, "synonyms": ["makeup", "lipstick", "mascara"]}
     ]
   },
   {
     "question": "Name a popular fast-food restaurant.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "McDonald's", "points": 42, "synonyms": ["mcdonalds", "mickey ds"]},
+      {"text": "McDonald's", "points": 40, "synonyms": ["mcdonalds", "mickey ds"]},
       {"text": "Chick-fil-A", "points": 20, "synonyms": ["chickfila", "chick-fil-a", "chick fil a"]},
       {"text": "Wendy's", "points": 12, "synonyms": ["wendys"]},
       {"text": "Burger King", "points": 10, "synonyms": ["burger king", "bk"]},
       {"text": "Taco Bell", "points": 9, "synonyms": ["taco bell"]},
-      {"text": "Subway/KFC", "points": 7, "synonyms": ["subway", "kfc", "popeyes", "chipotle"]}
+      {"text": "Subway", "points": 5, "synonyms": ["subway", "chipotle"]},
+      {"text": "KFC", "points": 4, "synonyms": ["kfc", "popeyes", "fried chicken"]}
     ]
   },
   {
     "question": "Name something you might buy at a hardware store.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Tools/Hammer/Drill", "points": 32, "synonyms": ["tools", "hammer", "drill", "screwdriver", "wrench", "saw"]},
-      {"text": "Paint/Brushes", "points": 24, "synonyms": ["paint", "brushes", "rollers", "primer", "stain"]},
-      {"text": "Nails/Screws", "points": 18, "synonyms": ["nails", "screws", "bolts", "nuts", "hardware"]},
-      {"text": "Lumber/Wood", "points": 12, "synonyms": ["wood", "lumber", "plywood", "2x4"]},
-      {"text": "Lightbulbs/Batteries", "points": 8, "synonyms": ["lightbulbs", "bulbs", "batteries", "extension cord", "tape"]},
-      {"text": "Plants/Garden supplies", "points": 6, "synonyms": ["plants", "soil", "mulch", "flowers", "lawnmower", "hose"]}
+      {"text": "Tools", "points": 30, "synonyms": ["tools", "hammer", "drill", "screwdriver", "wrench", "saw"]},
+      {"text": "Paint", "points": 22, "synonyms": ["paint", "brushes", "rollers", "primer", "stain"]},
+      {"text": "Nails", "points": 14, "synonyms": ["nails", "finishing nails"]},
+      {"text": "Lumber", "points": 12, "synonyms": ["wood", "lumber", "plywood", "2x4"]},
+      {"text": "Lightbulbs", "points": 8, "synonyms": ["lightbulbs", "bulbs", "batteries", "extension cord", "tape"]},
+      {"text": "Screws", "points": 8, "synonyms": ["screws", "bolts", "nuts", "hardware"]},
+      {"text": "Plants", "points": 6, "synonyms": ["plants", "soil", "mulch", "flowers", "lawnmower", "hose"]}
     ]
   },
   {
     "question": "Name a reason someone might cancel plans at the last minute.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Sick/Not feeling well", "points": 38, "synonyms": ["sick", "ill", "headache", "migraine", "stomach", "covid"]},
-      {"text": "Too tired/Lazy", "points": 24, "synonyms": ["tired", "exhausted", "lazy", "dont feel like it", "want to stay home", "introvert"]},
-      {"text": "Work/Stuck at the office", "points": 14, "synonyms": ["work", "boss", "overtime", "meeting", "deadline"]},
-      {"text": "Family/Kid emergency", "points": 10, "synonyms": ["emergency", "family", "kids", "babysitter", "pet"]},
+      {"text": "Feeling sick", "points": 36, "synonyms": ["sick", "ill", "headache", "migraine", "stomach", "covid"]},
+      {"text": "Too tired", "points": 24, "synonyms": ["tired", "exhausted", "lazy", "dont feel like it", "want to stay home", "introvert"]},
+      {"text": "Stuck at work", "points": 14, "synonyms": ["work", "boss", "overtime", "meeting", "deadline"]},
+      {"text": "Family emergency", "points": 10, "synonyms": ["emergency", "family", "kids", "babysitter", "pet"]},
       {"text": "Bad weather", "points": 8, "synonyms": ["weather", "rain", "snow", "storm"]},
-      {"text": "Car trouble/Broke", "points": 6, "synonyms": ["car trouble", "flat tire", "no money", "broke", "traffic", "forgot"]}
+      {"text": "Car trouble", "points": 4, "synonyms": ["car trouble", "flat tire", "traffic"]},
+      {"text": "Broke", "points": 4, "synonyms": ["no money", "broke", "forgot"]}
     ]
   },
   {
     "question": "Name something you might hear at a sports stadium.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Cheering/Booing", "points": 38, "synonyms": ["cheering", "booing", "screaming", "yelling", "crowd", "roar"]},
-      {"text": "Music/Organ/Chants", "points": 20, "synonyms": ["music", "organ", "chants", "defense", "national anthem", "songs"]},
-      {"text": "Vendors yelling (Beer/Peanuts)", "points": 16, "synonyms": ["vendors", "beer", "hot dogs", "peanuts", "popcorn", "cold beer"]},
-      {"text": "Ref's whistle/Buzzer", "points": 12, "synonyms": ["whistle", "buzzer", "horn", "referee"]},
-      {"text": "Announcer/Commentator", "points": 8, "synonyms": ["announcer", "pa", "speaker", "play by play"]},
-      {"text": "Cursing/Trash talk", "points": 6, "synonyms": ["cursing", "swearing", "trash talk", "heckling", "you suck"]}
+      {"text": "Cheering", "points": 32, "synonyms": ["cheering", "screaming", "yelling", "crowd", "roar"]},
+      {"text": "Music", "points": 18, "synonyms": ["music", "organ", "chants", "defense", "national anthem", "songs"]},
+      {"text": "Vendors yelling", "points": 16, "synonyms": ["vendors", "beer", "hot dogs", "peanuts", "popcorn", "cold beer"]},
+      {"text": "Ref's whistle", "points": 12, "synonyms": ["whistle", "buzzer", "horn", "referee"]},
+      {"text": "Announcer", "points": 8, "synonyms": ["announcer", "pa", "speaker", "play by play"]},
+      {"text": "Booing", "points": 8, "synonyms": ["booing", "boos"]},
+      {"text": "Cursing", "points": 6, "synonyms": ["cursing", "swearing", "trash talk", "heckling", "you suck"]}
     ]
   },
   {
     "question": "Name a fruit that is commonly put in a smoothie.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Banana", "points": 34, "synonyms": ["banana", "bananas"]},
-      {"text": "Strawberry", "points": 30, "synonyms": ["strawberry", "strawberries"]},
+      {"text": "Banana", "points": 32, "synonyms": ["banana", "bananas"]},
+      {"text": "Strawberry", "points": 28, "synonyms": ["strawberry", "strawberries"]},
       {"text": "Blueberry", "points": 14, "synonyms": ["blueberry", "blueberries", "berries"]},
       {"text": "Mango", "points": 10, "synonyms": ["mango", "mangoes"]},
       {"text": "Pineapple", "points": 7, "synonyms": ["pineapple"]},
-      {"text": "Raspberry/Peach", "points": 5, "synonyms": ["raspberry", "peach", "apple", "orange", "acai"]}
+      {"text": "Raspberry", "points": 5, "synonyms": ["raspberry", "raspberries", "acai"]},
+      {"text": "Peach", "points": 4, "synonyms": ["peach", "peaches", "apple", "orange"]}
     ]
   },
   {
     "question": "Name something people do to cool down on a hot summer day.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Go swimming/Pool", "points": 38, "synonyms": ["swim", "swimming", "pool", "beach", "ocean", "lake", "sprinkler"]},
-      {"text": "Turn on the AC/Fan", "points": 26, "synonyms": ["ac", "air conditioning", "fan", "stay inside"]},
-      {"text": "Drink cold water/Beverage", "points": 16, "synonyms": ["water", "cold drink", "lemonade", "iced tea", "beer", "iced coffee"]},
-      {"text": "Eat ice cream/Popsicle", "points": 10, "synonyms": ["ice cream", "popsicle", "italian ice", "slushie", "snow cone"]},
+      {"text": "Go swimming", "points": 36, "synonyms": ["swim", "swimming", "pool", "beach", "ocean", "lake", "sprinkler"]},
+      {"text": "Turn on the AC", "points": 24, "synonyms": ["ac", "air conditioning", "stay inside"]},
+      {"text": "Drink cold water", "points": 16, "synonyms": ["water", "cold drink", "lemonade", "iced tea", "beer", "iced coffee"]},
+      {"text": "Eat ice cream", "points": 10, "synonyms": ["ice cream", "popsicle", "italian ice", "slushie", "snow cone"]},
       {"text": "Take a cold shower", "points": 6, "synonyms": ["shower", "cold shower", "bath"]},
-      {"text": "Sit in the shade", "points": 4, "synonyms": ["shade", "tree", "wet towel", "wear shorts"]}
+      {"text": "Sit in the shade", "points": 4, "synonyms": ["shade", "tree", "wet towel", "wear shorts"]},
+      {"text": "Turn on a fan", "points": 4, "synonyms": ["fan", "ceiling fan", "box fan"]}
     ]
   },
   {
     "question": "Name a classic cartoon character.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Mickey Mouse", "points": 32, "synonyms": ["mickey", "mickey mouse", "minnie"]},
-      {"text": "Bugs Bunny", "points": 26, "synonyms": ["bugs", "bugs bunny", "looney tunes"]},
+      {"text": "Mickey Mouse", "points": 30, "synonyms": ["mickey", "mickey mouse", "minnie"]},
+      {"text": "Bugs Bunny", "points": 24, "synonyms": ["bugs", "bugs bunny", "looney tunes"]},
       {"text": "SpongeBob SquarePants", "points": 18, "synonyms": ["spongebob", "patrick"]},
       {"text": "Scooby-Doo", "points": 10, "synonyms": ["scooby", "scooby doo", "shaggy"]},
       {"text": "Tom and Jerry", "points": 8, "synonyms": ["tom", "jerry", "tom and jerry"]},
-      {"text": "Homer Simpson/Donald Duck", "points": 6, "synonyms": ["homer", "bart", "simpsons", "donald duck", "daffy duck", "popeye"]}
+      {"text": "Homer Simpson", "points": 6, "synonyms": ["homer", "bart", "simpsons"]},
+      {"text": "Donald Duck", "points": 4, "synonyms": ["donald duck", "daffy duck", "popeye"]}
     ]
   },
   {
     "question": "Name something you might find in a hotel room besides a bed.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "TV/Remote", "points": 32, "synonyms": ["tv", "television", "remote"]},
-      {"text": "Coffee maker/Mini fridge", "points": 22, "synonyms": ["coffee maker", "fridge", "mini fridge", "microwave", "ice bucket"]},
-      {"text": "Towels/Toiletries", "points": 18, "synonyms": ["towels", "shampoo", "soap", "hair dryer", "robe"]},
-      {"text": "Desk/Lamp/Phone", "points": 12, "synonyms": ["desk", "chair", "lamp", "phone", "alarm clock"]},
-      {"text": "Bible/Notepad", "points": 9, "synonyms": ["bible", "book", "notepad", "pen", "menu"]},
-      {"text": "Iron/Ironing board", "points": 7, "synonyms": ["iron", "ironing board", "safe", "hangers", "closet", "mirror"]}
+      {"text": "TV", "points": 30, "synonyms": ["tv", "television", "remote"]},
+      {"text": "Coffee maker", "points": 18, "synonyms": ["coffee maker", "keurig", "microwave", "ice bucket"]},
+      {"text": "Towels", "points": 16, "synonyms": ["towels", "shampoo", "soap", "hair dryer", "robe"]},
+      {"text": "Desk", "points": 12, "synonyms": ["desk", "chair", "lamp", "phone", "alarm clock"]},
+      {"text": "Mini fridge", "points": 10, "synonyms": ["fridge", "mini fridge", "mini bar"]},
+      {"text": "Bible", "points": 8, "synonyms": ["bible", "book", "notepad", "pen", "menu"]},
+      {"text": "Iron", "points": 6, "synonyms": ["iron", "ironing board", "safe", "hangers", "closet", "mirror"]}
     ]
   },
   {
     "question": "Name a reason someone might stay up past midnight.",
     "category": "Everyday Classics",
     "answers": [
-      {"text": "Watching TV/Bingeing a show", "points": 30, "synonyms": ["tv", "netflix", "movie", "show", "binge"]},
-      {"text": "Partying/Out with friends", "points": 24, "synonyms": ["party", "bar", "club", "friends", "drinking", "new years"]},
+      {"text": "Watching TV", "points": 30, "synonyms": ["tv", "netflix", "movie", "show", "binge"]},
+      {"text": "Partying", "points": 24, "synonyms": ["party", "bar", "club", "friends", "drinking", "new years"]},
       {"text": "Scrolling on their phone", "points": 18, "synonyms": ["phone", "tiktok", "social media", "youtube", "scrolling"]},
       {"text": "Playing video games", "points": 12, "synonyms": ["video games", "gaming", "xbox", "playstation", "pc"]},
-      {"text": "Working/Studying", "points": 10, "synonyms": ["work", "studying", "homework", "cramming", "night shift"]},
-      {"text": "Insomnia/Can't sleep", "points": 6, "synonyms": ["insomnia", "cant sleep", "overthinking", "stress", "baby crying"]}
+      {"text": "Working", "points": 10, "synonyms": ["work", "studying", "homework", "cramming", "night shift"]},
+      {"text": "Insomnia", "points": 6, "synonyms": ["insomnia", "cant sleep", "overthinking", "stress", "baby crying"]}
     ]
   },
   {
@@ -1191,23 +1240,24 @@ const questionBank = [
     "category": "Everyday Classics",
     "answers": [
       {"text": "Say 'Cheese!'", "points": 34, "synonyms": ["cheese", "say cheese", "smile"]},
-      {"text": "Fix their hair/Clothes", "points": 24, "synonyms": ["hair", "fix hair", "clothes", "outfit", "makeup", "glasses"]},
-      {"text": "Squeeze in/Squish together", "points": 18, "synonyms": ["squeeze", "move closer", "huddle", "put arms around", "tall in back"]},
-      {"text": "Pose/Suck in their stomach", "points": 10, "synonyms": ["pose", "suck in", "peace sign", "duck face", "angle"]},
+      {"text": "Fix their hair", "points": 22, "synonyms": ["hair", "fix hair", "makeup", "glasses"]},
+      {"text": "Squeeze together", "points": 18, "synonyms": ["squeeze", "move closer", "huddle", "put arms around", "tall in back"]},
+      {"text": "Strike a pose", "points": 10, "synonyms": ["pose", "suck in", "peace sign", "duck face", "angle"]},
       {"text": "Put down their drinks", "points": 8, "synonyms": ["drinks", "hide drinks", "put down cups", "put away bags"]},
-      {"text": "Ask who is taking it/Timer", "points": 6, "synonyms": ["timer", "countdown", "1 2 3", "ask stranger", "flash"]}
+      {"text": "Set the timer", "points": 4, "synonyms": ["timer", "countdown", "1 2 3", "ask stranger", "flash"]},
+      {"text": "Fix their clothes", "points": 4, "synonyms": ["clothes", "outfit", "shirt"]}
     ]
   },
-// === 101-125: Hypotheticals & Chaos ===
+  // === 101-125: Hypotheticals & Chaos ===
   {
     "question": "Name the first thing people would buy if they won $10 million.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "A house/Mansion", "points": 38, "synonyms": ["house", "mansion", "home", "real estate", "property", "estate", "villa"]},
-      {"text": "A new car/Sports car", "points": 24, "synonyms": ["car", "sports car", "lambo", "ferrari", "truck", "vehicle", "luxury car", "dream car"]},
-      {"text": "Pay off debt/Bills", "points": 16, "synonyms": ["debt", "bills", "student loans", "mortgage", "loans", "credit cards", "pay off debt"]},
-      {"text": "A vacation/Trip", "points": 10, "synonyms": ["vacation", "trip", "travel", "flight", "island", "cruise", "yacht", "jet"]},
-      {"text": "Investments/Stocks", "points": 7, "synonyms": ["stocks", "invest", "investments", "savings", "crypto", "business", "gold"]},
+      {"text": "A house", "points": 38, "synonyms": ["house", "mansion", "home", "real estate", "property", "estate", "villa"]},
+      {"text": "A new car", "points": 24, "synonyms": ["car", "sports car", "lambo", "ferrari", "truck", "vehicle", "luxury car", "dream car"]},
+      {"text": "Pay off debt", "points": 16, "synonyms": ["debt", "bills", "student loans", "mortgage", "loans", "credit cards", "pay off debt"]},
+      {"text": "A vacation", "points": 10, "synonyms": ["vacation", "trip", "travel", "flight", "island", "cruise", "yacht", "jet"]},
+      {"text": "Investments", "points": 7, "synonyms": ["stocks", "invest", "investments", "savings", "crypto", "business", "gold"]},
       {"text": "Gifts for family", "points": 5, "synonyms": ["family", "mom", "parents", "gifts", "charity", "donate", "help family"]}
     ]
   },
@@ -1215,12 +1265,14 @@ const questionBank = [
     "question": "Name something you'd grab first if a zombie apocalypse started right now.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Weapon/Gun/Bat", "points": 36, "synonyms": ["gun", "weapon", "knife", "bat", "baseball bat", "sword", "machete", "axe", "rifle"]},
-      {"text": "Food/Water", "points": 24, "synonyms": ["food", "water", "snacks", "canned food", "supplies", "groceries"]},
-      {"text": "Phone/Charger", "points": 16, "synonyms": ["phone", "cell phone", "charger", "power bank", "radio"]},
-      {"text": "Car keys/Vehicle", "points": 12, "synonyms": ["keys", "car", "truck", "gas", "vehicle"]},
-      {"text": "Family/Pets", "points": 7, "synonyms": ["family", "dog", "cat", "pet", "kids", "partner", "wife", "husband"]},
-      {"text": "First aid kit/Meds", "points": 5, "synonyms": ["first aid", "meds", "medicine", "backpack", "flashlight"]}
+      {"text": "Gun", "points": 26, "synonyms": ["gun", "weapon", "rifle", "pistol", "shotgun", "ammo"]},
+      {"text": "Food", "points": 16, "synonyms": ["food", "snacks", "canned food", "groceries", "supplies"]},
+      {"text": "Water", "points": 14, "synonyms": ["water", "water bottle", "drinks"]},
+      {"text": "Phone", "points": 12, "synonyms": ["phone", "cell phone", "charger", "power bank", "radio"]},
+      {"text": "Car keys", "points": 10, "synonyms": ["keys", "car", "truck", "gas", "vehicle"]},
+      {"text": "Knife", "points": 8, "synonyms": ["knife", "bat", "baseball bat", "sword", "machete", "axe"]},
+      {"text": "Pets", "points": 8, "synonyms": ["dog", "cat", "pet", "pets", "family", "kids"]},
+      {"text": "First aid kit", "points": 6, "synonyms": ["first aid", "meds", "medicine", "backpack", "flashlight"]}
     ]
   },
   {
@@ -1229,7 +1281,7 @@ const questionBank = [
     "answers": [
       {"text": "Invisibility", "points": 35, "synonyms": ["invisible", "invisibility", "turn invisible", "unseen"]},
       {"text": "Mind reading", "points": 25, "synonyms": ["read minds", "mind reading", "telepathy", "thoughts"]},
-      {"text": "Stopping/Controlling time", "points": 18, "synonyms": ["stop time", "freeze time", "time travel", "control time", "pause time"]},
+      {"text": "Stopping time", "points": 18, "synonyms": ["stop time", "freeze time", "time travel", "control time", "pause time"]},
       {"text": "Teleportation", "points": 10, "synonyms": ["teleport", "teleportation", "blink", "instant travel"]},
       {"text": "Mind control", "points": 7, "synonyms": ["mind control", "hypnosis", "persuasion", "control people"]},
       {"text": "X-ray vision", "points": 5, "synonyms": ["x-ray", "xray", "see through walls", "see through clothes"]}
@@ -1239,10 +1291,10 @@ const questionBank = [
     "question": "Name something you'd do if you were invisible for 24 hours.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Rob a bank/Steal money", "points": 34, "synonyms": ["rob a bank", "steal", "money", "cash", "bank", "free stuff", "shoplift"]},
-      {"text": "Spy/Eavesdrop on people", "points": 24, "synonyms": ["spy", "eavesdrop", "listen", "follow", "stalk", "snoop", "secrets"]},
-      {"text": "Sneak onto a plane/Event", "points": 16, "synonyms": ["plane", "travel", "concert", "movie", "vip", "backstage", "area 51", "white house"]},
-      {"text": "Prank/Scare people", "points": 12, "synonyms": ["prank", "scare", "haunt", "ghost", "mess with people", "trip people"]},
+      {"text": "Rob a bank", "points": 34, "synonyms": ["rob a bank", "steal", "money", "cash", "bank", "free stuff", "shoplift"]},
+      {"text": "Spy on people", "points": 24, "synonyms": ["spy", "eavesdrop", "listen", "follow", "stalk", "snoop", "secrets"]},
+      {"text": "Sneak onto a plane", "points": 16, "synonyms": ["plane", "travel", "concert", "movie", "vip", "backstage", "area 51", "white house"]},
+      {"text": "Prank people", "points": 12, "synonyms": ["prank", "scare", "haunt", "ghost", "mess with people", "trip people"]},
       {"text": "Sneak into a celebrity's house", "points": 8, "synonyms": ["celebrity", "mansion", "famous", "crush", "ex"]},
       {"text": "Walk around naked", "points": 6, "synonyms": ["naked", "nude", "no clothes", "streak"]}
     ]
@@ -1251,71 +1303,80 @@ const questionBank = [
     "question": "Name a celebrity or historical figure people would want to have dinner with.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Barack Obama", "points": 28, "synonyms": ["obama", "barack obama", "michelle obama", "president"]},
-      {"text": "Jesus/Religious figure", "points": 22, "synonyms": ["jesus", "god", "buddha", "moses"]},
-      {"text": "Taylor Swift/Beyoncé", "points": 18, "synonyms": ["taylor swift", "beyonce", "rihanna", "drake", "michael jackson", "elvis"]},
-      {"text": "Albert Einstein", "points": 14, "synonyms": ["einstein", "albert einstein", "tesla", "newton", "da vinci"]},
-      {"text": "Michael Jordan/LeBron", "points": 10, "synonyms": ["michael jordan", "jordan", "lebron", "kobe", "tom brady", "muhammad ali"]},
-      {"text": "Marilyn Monroe/MLK Jr.", "points": 8, "synonyms": ["marilyn monroe", "mlk", "martin luther king", "abraham lincoln", "oprah", "keanu reeves"]}
+      {"text": "Barack Obama", "points": 24, "synonyms": ["obama", "barack obama", "michelle obama", "president"]},
+      {"text": "Jesus", "points": 20, "synonyms": ["jesus", "god", "buddha", "moses"]},
+      {"text": "Taylor Swift", "points": 14, "synonyms": ["taylor swift", "swift"]},
+      {"text": "Albert Einstein", "points": 12, "synonyms": ["einstein", "albert einstein", "tesla", "newton", "da vinci"]},
+      {"text": "Beyoncé", "points": 10, "synonyms": ["beyonce", "rihanna", "drake", "michael jackson", "elvis"]},
+      {"text": "Michael Jordan", "points": 8, "synonyms": ["michael jordan", "jordan", "lebron", "kobe", "tom brady", "muhammad ali"]},
+      {"text": "Marilyn Monroe", "points": 6, "synonyms": ["marilyn monroe", "monroe", "oprah", "keanu reeves"]},
+      {"text": "Martin Luther King Jr.", "points": 6, "synonyms": ["mlk", "martin luther king", "abraham lincoln"]}
     ]
   },
   {
     "question": "Name something you'd bring if you were stranded on a deserted island.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Knife/Machete", "points": 32, "synonyms": ["knife", "pocket knife", "machete", "axe", "tools", "swiss army knife"]},
-      {"text": "Lighter/Matches", "points": 24, "synonyms": ["lighter", "matches", "fire", "flint", "fire starter"]},
-      {"text": "Water/Water filter", "points": 18, "synonyms": ["water", "filter", "lifestraw", "water bottle"]},
-      {"text": "Phone/Satellite phone", "points": 12, "synonyms": ["phone", "satellite phone", "radio", "gps", "flare gun"]},
-      {"text": "Boat/Raft", "points": 8, "synonyms": ["boat", "raft", "kayak", "yacht", "helicopter"]},
-      {"text": "Tent/Blanket/Tarp", "points": 6, "synonyms": ["tent", "blanket", "tarp", "rope", "hammock"]}
+      {"text": "Knife", "points": 30, "synonyms": ["knife", "pocket knife", "machete", "axe", "tools", "swiss army knife"]},
+      {"text": "Lighter", "points": 22, "synonyms": ["lighter", "matches", "fire", "flint", "fire starter"]},
+      {"text": "Water", "points": 18, "synonyms": ["water", "filter", "lifestraw", "water bottle"]},
+      {"text": "Phone", "points": 12, "synonyms": ["phone", "satellite phone", "radio", "gps", "flare gun"]},
+      {"text": "Boat", "points": 8, "synonyms": ["boat", "raft", "kayak", "yacht", "helicopter"]},
+      {"text": "Tent", "points": 6, "synonyms": ["tent", "tarp", "shelter", "hammock"]},
+      {"text": "Blanket", "points": 4, "synonyms": ["blanket", "sleeping bag", "rope"]}
     ]
   },
   {
     "question": "Name a rule you'd make if you were President for a day.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "4-day workweek/Extra holiday", "points": 34, "synonyms": ["4 day workweek", "four day", "holiday", "no work", "longer weekend", "day off", "fridays off"]},
-      {"text": "No taxes/Lower taxes", "points": 24, "synonyms": ["no taxes", "taxes", "lower taxes", "free money", "stimulus"]},
-      {"text": "Free healthcare/College", "points": 16, "synonyms": ["healthcare", "free college", "cancel student debt", "education", "free food"]},
-      {"text": "Lower gas/Grocery prices", "points": 12, "synonyms": ["gas prices", "groceries", "inflation", "rent", "cheaper housing"]},
-      {"text": "Free naps/Later start times", "points": 8, "synonyms": ["naps", "sleep", "no daylight saving", "start work later"]},
-      {"text": "Harsher penalties for bad drivers", "points": 6, "synonyms": ["bad drivers", "traffic", "speed limits", "no speed limit"]}
+      {"text": "4-day workweek", "points": 32, "synonyms": ["4 day workweek", "four day", "holiday", "no work", "longer weekend", "day off", "fridays off"]},
+      {"text": "No taxes", "points": 22, "synonyms": ["no taxes", "taxes", "lower taxes", "free money", "stimulus"]},
+      {"text": "Free healthcare", "points": 12, "synonyms": ["healthcare", "free healthcare", "medical"]},
+      {"text": "Lower gas prices", "points": 10, "synonyms": ["gas prices", "cheap gas", "fuel"]},
+      {"text": "Free college", "points": 8, "synonyms": ["free college", "cancel student debt", "education", "student loans"]},
+      {"text": "Lower grocery prices", "points": 6, "synonyms": ["groceries", "inflation", "rent", "cheaper housing", "free food"]},
+      {"text": "Free naps", "points": 5, "synonyms": ["naps", "sleep", "no daylight saving", "start work later"]},
+      {"text": "Harsher penalties for bad drivers", "points": 5, "synonyms": ["bad drivers", "traffic", "speed limits", "no speed limit"]}
     ]
   },
   {
     "question": "Name something people would do if they knew the world was ending tomorrow.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Spend time with family", "points": 36, "synonyms": ["family", "loved ones", "friends", "call mom", "hug", "say goodbye", "i love you"]},
-      {"text": "Eat/Drink everything", "points": 22, "synonyms": ["eat", "drink", "party", "get drunk", "feast", "junk food", "alcohol"]},
+      {"text": "Spend time with family", "points": 34, "synonyms": ["family", "loved ones", "friends", "call mom", "hug", "say goodbye", "i love you"]},
+      {"text": "Party and drink", "points": 18, "synonyms": ["drink", "party", "get drunk", "alcohol"]},
       {"text": "Have sex", "points": 16, "synonyms": ["sex", "hook up", "orgy", "make love", "sleep with crush"]},
       {"text": "Spend all their money", "points": 12, "synonyms": ["spend money", "max out cards", "shopping", "steal", "rob"]},
-      {"text": "Pray/Confess secrets", "points": 8, "synonyms": ["pray", "church", "god", "confess", "secrets", "apologize"]},
-      {"text": "Quit their job/Travel", "points": 6, "synonyms": ["quit job", "skip work", "travel", "bucket list", "skydiving"]}
+      {"text": "Eat everything", "points": 8, "synonyms": ["eat", "feast", "junk food", "buffet"]},
+      {"text": "Pray", "points": 6, "synonyms": ["pray", "church", "god", "confess", "secrets", "apologize"]},
+      {"text": "Travel", "points": 6, "synonyms": ["quit job", "skip work", "travel", "bucket list", "skydiving"]}
     ]
   },
   {
     "question": "Name a place you'd go if you could teleport anywhere right now.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "A tropical beach/Hawaii", "points": 38, "synonyms": ["beach", "hawaii", "caribbean", "bahamas", "maldives", "jamaica", "bora bora", "island"]},
-      {"text": "Italy/Europe", "points": 24, "synonyms": ["italy", "paris", "france", "europe", "greece", "rome", "london", "spain"]},
-      {"text": "Japan/Tokyo", "points": 14, "synonyms": ["japan", "tokyo", "asia", "thailand", "bali"]},
-      {"text": "Home/My bed", "points": 10, "synonyms": ["home", "bed", "couch", "house", "family"]},
-      {"text": "Las Vegas/New York", "points": 8, "synonyms": ["vegas", "las vegas", "new york", "nyc", "miami", "disney"]},
-      {"text": "Inside a bank vault", "points": 6, "synonyms": ["bank", "vault", "bank vault", "area 51"]}
+      {"text": "Hawaii", "points": 30, "synonyms": ["beach", "hawaii", "caribbean", "bahamas", "maldives", "jamaica", "bora bora", "island"]},
+      {"text": "Italy", "points": 18, "synonyms": ["italy", "rome", "europe", "greece", "spain"]},
+      {"text": "Japan", "points": 14, "synonyms": ["japan", "tokyo", "asia", "thailand", "bali"]},
+      {"text": "Home", "points": 10, "synonyms": ["home", "bed", "couch", "house", "family"]},
+      {"text": "Paris", "points": 10, "synonyms": ["paris", "france", "london"]},
+      {"text": "Las Vegas", "points": 8, "synonyms": ["vegas", "las vegas", "miami", "disney"]},
+      {"text": "New York", "points": 5, "synonyms": ["new york", "nyc", "manhattan"]},
+      {"text": "Inside a bank vault", "points": 5, "synonyms": ["bank", "vault", "bank vault", "area 51"]}
     ]
   },
   {
     "question": "Name something you'd tell your 18-year-old self if you had a time machine.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Buy Bitcoin/Invest early", "points": 36, "synonyms": ["bitcoin", "crypto", "invest", "apple", "amazon", "stocks", "lottery numbers", "save money"]},
-      {"text": "Don't date that ex", "points": 24, "synonyms": ["ex", "dump them", "dont date", "stay single", "heartbreak", "red flags"]},
-      {"text": "Stop caring what people think", "points": 16, "synonyms": ["dont care", "confidence", "be yourself", "relax", "enjoy life", "have fun"]},
-      {"text": "Take care of your health/Back", "points": 10, "synonyms": ["health", "work out", "sunscreen", "floss", "sleep", "drink less", "back"]},
-      {"text": "Pick a different major/Career", "points": 8, "synonyms": ["college", "major", "job", "career", "study", "work harder"]},
+      {"text": "Buy Bitcoin", "points": 28, "synonyms": ["bitcoin", "crypto", "btc"]},
+      {"text": "Don't date that ex", "points": 22, "synonyms": ["ex", "dump them", "dont date", "stay single", "heartbreak", "red flags"]},
+      {"text": "Stop caring what people think", "points": 14, "synonyms": ["dont care", "confidence", "be yourself", "relax", "enjoy life", "have fun"]},
+      {"text": "Invest early", "points": 12, "synonyms": ["invest", "apple", "amazon", "stocks", "lottery numbers", "save money"]},
+      {"text": "Take care of your health", "points": 10, "synonyms": ["health", "work out", "sunscreen", "floss", "sleep", "drink less", "back"]},
+      {"text": "Pick a different major", "points": 8, "synonyms": ["college", "major", "job", "career", "study", "work harder"]},
       {"text": "Spend more time with family", "points": 6, "synonyms": ["family", "parents", "grandparents", "travel", "take risks"]}
     ]
   },
@@ -1323,23 +1384,26 @@ const questionBank = [
     "question": "Name an animal you'd least want to be locked in a room with.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Bear", "points": 30, "synonyms": ["bear", "grizzly", "polar bear"]},
-      {"text": "Lion/Tiger", "points": 26, "synonyms": ["lion", "tiger", "panther", "big cat", "leopard"]},
-      {"text": "Venomous snake", "points": 18, "synonyms": ["snake", "cobra", "rattlesnake", "python", "anaconda"]},
-      {"text": "Skunk", "points": 12, "synonyms": ["skunk", "stinky"]},
-      {"text": "Alligator/Crocodile", "points": 8, "synonyms": ["alligator", "gator", "crocodile", "croc", "hippo"]},
-      {"text": "Spider/Swarm of bees", "points": 6, "synonyms": ["spider", "tarantula", "bees", "wasps", "hornet"]}
+      {"text": "Bear", "points": 28, "synonyms": ["bear", "grizzly", "polar bear"]},
+      {"text": "Lion", "points": 18, "synonyms": ["lion", "big cat"]},
+      {"text": "Venomous snake", "points": 16, "synonyms": ["snake", "cobra", "rattlesnake", "python", "anaconda"]},
+      {"text": "Tiger", "points": 12, "synonyms": ["tiger", "panther", "leopard"]},
+      {"text": "Skunk", "points": 10, "synonyms": ["skunk", "stinky"]},
+      {"text": "Alligator", "points": 8, "synonyms": ["alligator", "gator", "crocodile", "croc", "hippo"]},
+      {"text": "Spider", "points": 4, "synonyms": ["spider", "tarantula", "black widow"]},
+      {"text": "Swarm of bees", "points": 4, "synonyms": ["bees", "wasps", "hornet"]}
     ]
   },
   {
     "question": "Name something people would do if they suddenly woke up as a billionaire.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Quit their job", "points": 40, "synonyms": ["quit", "quit job", "resign", "walk out", "retire", "call boss"]},
-      {"text": "Buy a mansion/Island", "points": 22, "synonyms": ["mansion", "house", "island", "private jet", "yacht", "penthouse"]},
+      {"text": "Quit their job", "points": 38, "synonyms": ["quit", "quit job", "resign", "walk out", "retire", "call boss"]},
+      {"text": "Buy a mansion", "points": 20, "synonyms": ["mansion", "house", "penthouse", "private jet", "yacht"]},
       {"text": "Travel the world", "points": 14, "synonyms": ["travel", "vacation", "first class", "fly", "trip"]},
-      {"text": "Take care of family/Friends", "points": 12, "synonyms": ["family", "parents", "friends", "pay off", "give money", "charity"]},
-      {"text": "Hire a chef/Staff", "points": 7, "synonyms": ["chef", "maid", "driver", "assistant", "security", "lawyer", "accountant"]},
+      {"text": "Take care of family", "points": 12, "synonyms": ["family", "parents", "friends", "pay off", "give money", "charity"]},
+      {"text": "Hire a chef", "points": 6, "synonyms": ["chef", "maid", "driver", "assistant", "security", "lawyer", "accountant"]},
+      {"text": "Buy an island", "points": 5, "synonyms": ["island", "private island"]},
       {"text": "Go back to sleep", "points": 5, "synonyms": ["sleep", "nap", "relax", "disappear", "change number"]}
     ]
   },
@@ -1347,71 +1411,74 @@ const questionBank = [
     "question": "Name a skill you'd instantly download into your brain Matrix-style.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Speaking every language", "points": 36, "synonyms": ["languages", "spanish", "french", "fluent", "bilingual", "multilingual"]},
-      {"text": "Martial arts/Kung Fu", "points": 22, "synonyms": ["kung fu", "karate", "martial arts", "fighting", "jiu jitsu", "boxing", "self defense"]},
+      {"text": "Speaking every language", "points": 34, "synonyms": ["languages", "spanish", "french", "fluent", "bilingual", "multilingual"]},
+      {"text": "Martial arts", "points": 22, "synonyms": ["kung fu", "karate", "martial arts", "fighting", "jiu jitsu", "boxing", "self defense"]},
       {"text": "Playing an instrument", "points": 16, "synonyms": ["piano", "guitar", "music", "instrument", "drums", "singing"]},
-      {"text": "Coding/Hacking", "points": 12, "synonyms": ["coding", "programming", "hacking", "computers", "tech", "math", "finance"]},
-      {"text": "Cooking like a master chef", "points": 8, "synonyms": ["cooking", "chef", "baking", "culinary"]},
-      {"text": "Flying a plane/Helicopter", "points": 6, "synonyms": ["fly", "pilot", "plane", "helicopter", "aviation"]}
+      {"text": "Coding", "points": 12, "synonyms": ["coding", "programming", "hacking", "computers", "tech", "math", "finance"]},
+      {"text": "Cooking", "points": 8, "synonyms": ["cooking", "chef", "baking", "culinary"]},
+      {"text": "Flying a plane", "points": 8, "synonyms": ["fly", "pilot", "plane", "helicopter", "aviation"]}
     ]
   },
   {
     "question": "Name something you'd do if you found a briefcase full of cash on the street.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Take it/Run home", "points": 42, "synonyms": ["keep it", "take it", "grab it", "run", "hide it", "mine"]},
+      {"text": "Keep it", "points": 40, "synonyms": ["keep it", "take it", "grab it", "run", "hide it", "mine"]},
       {"text": "Look around for cameras", "points": 24, "synonyms": ["cameras", "prank", "look around", "trap", "check", "paranoia", "cartel"]},
       {"text": "Turn it in to the police", "points": 14, "synonyms": ["police", "cops", "turn it in", "return it", "lost and found"]},
       {"text": "Check for a tracker", "points": 10, "synonyms": ["tracker", "gps", "airtag", "dye pack", "fake money", "counterfeit"]},
-      {"text": "Leave it alone/Walk away", "points": 6, "synonyms": ["leave it", "walk away", "ignore it", "nothing", "dont touch"]},
-      {"text": "Count it/Spend it slowly", "points": 4, "synonyms": ["count it", "spend it", "buy groceries", "split it"]}
+      {"text": "Walk away", "points": 6, "synonyms": ["leave it", "walk away", "ignore it", "nothing", "dont touch"]},
+      {"text": "Count it", "points": 6, "synonyms": ["count it", "spend it", "buy groceries", "split it"]}
     ]
   },
   {
     "question": "Name a movie or TV universe people would love to live in.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Harry Potter", "points": 36, "synonyms": ["harry potter", "hogwarts", "wizarding world", "magic"]},
+      {"text": "Harry Potter", "points": 34, "synonyms": ["harry potter", "hogwarts", "wizarding world", "magic"]},
       {"text": "Star Wars", "points": 22, "synonyms": ["star wars", "jedi", "galaxy"]},
-      {"text": "Marvel/Avengers", "points": 16, "synonyms": ["marvel", "mcu", "avengers", "superheroes", "dc"]},
+      {"text": "Marvel", "points": 16, "synonyms": ["marvel", "mcu", "avengers", "superheroes", "dc"]},
       {"text": "Pokemon", "points": 12, "synonyms": ["pokemon", "anime", "naruto", "dragon ball"]},
       {"text": "Lord of the Rings", "points": 8, "synonyms": ["lord of the rings", "lotr", "middle earth", "shire", "hobbit"]},
-      {"text": "Friends/Disney", "points": 6, "synonyms": ["friends", "disney", "pixar", "disney world"]}
+      {"text": "Disney", "points": 4, "synonyms": ["disney", "pixar", "disney world"]},
+      {"text": "Friends", "points": 4, "synonyms": ["friends", "sitcom", "seinfeld"]}
     ]
   },
   {
     "question": "Name something you'd ask a genie for with your first wish.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Unlimited money/Wealth", "points": 42, "synonyms": ["money", "rich", "billionaire", "wealth", "cash", "unlimited money"]},
+      {"text": "Unlimited money", "points": 40, "synonyms": ["money", "rich", "billionaire", "wealth", "cash", "unlimited money"]},
       {"text": "More wishes", "points": 24, "synonyms": ["more wishes", "infinite wishes", "unlimited wishes", "extra wishes"]},
-      {"text": "Perfect health/Long life", "points": 14, "synonyms": ["health", "immortality", "cure", "healthy", "never get sick", "live forever"]},
+      {"text": "Perfect health", "points": 14, "synonyms": ["health", "immortality", "cure", "healthy", "never get sick", "live forever"]},
       {"text": "World peace", "points": 8, "synonyms": ["world peace", "peace", "end hunger", "no war"]},
-      {"text": "True love/Happiness", "points": 7, "synonyms": ["love", "soulmate", "happiness", "happy", "family"]},
-      {"text": "Superpowers/Good looks", "points": 5, "synonyms": ["superpowers", "fly", "attractive", "skinny", "fit", "youth"]}
+      {"text": "True love", "points": 8, "synonyms": ["love", "soulmate", "happiness", "happy", "family"]},
+      {"text": "Superpowers", "points": 6, "synonyms": ["superpowers", "fly", "attractive", "skinny", "fit", "youth"]}
     ]
   },
   {
     "question": "Name a reason you'd immediately walk out of a haunted house.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Someone touches/Grabs you", "points": 34, "synonyms": ["touched", "grabbed", "hands on me", "chased", "actor"]},
-      {"text": "Chainsaw/Clown", "points": 24, "synonyms": ["chainsaw", "clown", "clowns", "mask", "killer"]},
-      {"text": "Pitch black/Can't see", "points": 16, "synonyms": ["dark", "pitch black", "cant see", "strobe lights", "fog", "tight space"]},
-      {"text": "Real ghost/Cold spot", "points": 12, "synonyms": ["real ghost", "ghost", "spirit", "door slams", "whisper", "haunted"]},
-      {"text": "Too loud/Jump scares", "points": 8, "synonyms": ["jump scare", "loud", "screaming", "heart attack", "scared"]},
-      {"text": "Peed my pants/Crying", "points": 6, "synonyms": ["peed", "pissed", "crying", "panic attack"]}
+      {"text": "Someone touches you", "points": 32, "synonyms": ["touched", "grabbed", "hands on me", "chased", "actor"]},
+      {"text": "Clowns", "points": 18, "synonyms": ["clown", "clowns", "mask"]},
+      {"text": "Pitch black", "points": 16, "synonyms": ["dark", "pitch black", "cant see", "strobe lights", "fog", "tight space"]},
+      {"text": "Real ghost", "points": 12, "synonyms": ["real ghost", "ghost", "spirit", "door slams", "whisper", "haunted"]},
+      {"text": "Chainsaw", "points": 10, "synonyms": ["chainsaw", "killer", "weapon"]},
+      {"text": "Jump scares", "points": 6, "synonyms": ["jump scare", "loud", "screaming", "heart attack", "scared"]},
+      {"text": "Peed my pants", "points": 6, "synonyms": ["peed", "pissed", "crying", "panic attack"]}
     ]
   },
   {
     "question": "Name something people would do if the internet permanently shut down tomorrow.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Panic/Freak out", "points": 32, "synonyms": ["panic", "freak out", "cry", "lose their minds", "riot", "chaos"]},
-      {"text": "Go outside/Touch grass", "points": 24, "synonyms": ["go outside", "walk", "nature", "park", "touch grass", "exercise"]},
-      {"text": "Read books/Board games", "points": 16, "synonyms": ["read", "books", "board games", "cards", "puzzles", "library"]},
+      {"text": "Panic", "points": 30, "synonyms": ["panic", "freak out", "cry", "lose their minds", "riot", "chaos"]},
+      {"text": "Go outside", "points": 22, "synonyms": ["go outside", "walk", "nature", "park", "touch grass", "exercise"]},
       {"text": "Actually talk to people", "points": 14, "synonyms": ["talk", "socialize", "hang out", "visit friends", "call", "conversation"]},
+      {"text": "Read books", "points": 12, "synonyms": ["read", "books", "library"]},
       {"text": "Withdraw cash from the bank", "points": 8, "synonyms": ["bank", "cash", "atm", "money", "stock up", "groceries"]},
+      {"text": "Play board games", "points": 8, "synonyms": ["board games", "cards", "puzzles"]},
       {"text": "Restart the router anyway", "points": 6, "synonyms": ["restart router", "unplug router", "check wifi", "reset modem"]}
     ]
   },
@@ -1419,23 +1486,25 @@ const questionBank = [
     "question": "Name a job you'd never do, even for $1 million a year.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Sewer/Porta-potty cleaner", "points": 30, "synonyms": ["sewer", "porta potty", "poop", "plumber", "janitor", "trash", "garbage"]},
-      {"text": "Skyscraper window washer/Tower climber", "points": 24, "synonyms": ["window washer", "heights", "tower climber", "construction", "roofer"]},
-      {"text": "Deep-sea diver/Miner", "points": 16, "synonyms": ["diver", "underwater", "submarine", "miner", "coal miner", "oil rig"]},
-      {"text": "Surgeon/Mortician", "points": 12, "synonyms": ["surgeon", "doctor", "mortician", "coroner", "embalmer", "crime scene"]},
-      {"text": "Politician/President", "points": 10, "synonyms": ["politician", "president", "cop", "police", "prison guard", "soldier"]},
-      {"text": "Exterminator/Snake handler", "points": 8, "synonyms": ["exterminator", "bugs", "spiders", "snake", "alligator", "pest control"]}
+      {"text": "Sewer cleaner", "points": 28, "synonyms": ["sewer", "porta potty", "poop", "plumber", "janitor", "trash", "garbage"]},
+      {"text": "Skyscraper window washer", "points": 22, "synonyms": ["window washer", "heights", "tower climber", "construction", "roofer"]},
+      {"text": "Deep-sea diver", "points": 14, "synonyms": ["diver", "underwater", "submarine", "oil rig"]},
+      {"text": "Politician", "points": 10, "synonyms": ["politician", "president", "cop", "police", "prison guard", "soldier"]},
+      {"text": "Surgeon", "points": 8, "synonyms": ["surgeon", "doctor"]},
+      {"text": "Mortician", "points": 6, "synonyms": ["mortician", "coroner", "embalmer", "crime scene"]},
+      {"text": "Miner", "points": 6, "synonyms": ["miner", "coal miner", "underground"]},
+      {"text": "Exterminator", "points": 6, "synonyms": ["exterminator", "bugs", "spiders", "snake", "alligator", "pest control"]}
     ]
   },
   {
     "question": "Name something you'd do if you accidentally broke an expensive item in a store.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Walk away/Run out", "points": 38, "synonyms": ["walk away", "run", "leave", "flee", "bolt", "act natural", "pretend it wasnt me"]},
+      {"text": "Walk away", "points": 38, "synonyms": ["walk away", "run", "leave", "flee", "bolt", "act natural", "pretend it wasnt me"]},
       {"text": "Put it back on the shelf", "points": 24, "synonyms": ["put it back", "hide it", "shelf", "fix it", "cover it up"]},
-      {"text": "Tell an employee/Apologize", "points": 18, "synonyms": ["tell someone", "employee", "manager", "apologize", "own up", "honest"]},
+      {"text": "Tell an employee", "points": 18, "synonyms": ["tell someone", "employee", "manager", "apologize", "own up", "honest"]},
       {"text": "Offer to pay for it", "points": 10, "synonyms": ["pay", "buy it", "pay for it"]},
-      {"text": "Blame someone else/Kid", "points": 6, "synonyms": ["blame", "kid", "friend", "was already broken"]},
+      {"text": "Blame someone else", "points": 6, "synonyms": ["blame", "kid", "friend", "was already broken"]},
       {"text": "Freeze in panic", "points": 4, "synonyms": ["freeze", "panic", "cry", "stare", "look around"]}
     ]
   },
@@ -1443,36 +1512,38 @@ const questionBank = [
     "question": "Name a person you'd call first if you got arrested.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Mom/Parents", "points": 38, "synonyms": ["mom", "dad", "parents", "mother", "father"]},
-      {"text": "Spouse/Partner", "points": 24, "synonyms": ["wife", "husband", "fiance", "fiancee", "girlfriend", "boyfriend", "partner"]},
+      {"text": "Mom", "points": 36, "synonyms": ["mom", "dad", "parents", "mother", "father"]},
+      {"text": "Spouse", "points": 24, "synonyms": ["wife", "husband", "fiance", "fiancee", "girlfriend", "boyfriend", "partner"]},
       {"text": "Best friend", "points": 18, "synonyms": ["best friend", "friend", "bro", "homie", "buddy"]},
       {"text": "A lawyer", "points": 10, "synonyms": ["lawyer", "attorney", "saul"]},
-      {"text": "Sibling (Brother/Sister)", "points": 6, "synonyms": ["brother", "sister", "sibling"]},
-      {"text": "Bail bondsman/Boss", "points": 4, "synonyms": ["bail", "bondsman", "boss", "rich uncle", "nobody"]}
+      {"text": "Sibling", "points": 6, "synonyms": ["brother", "sister", "sibling"]},
+      {"text": "Bail bondsman", "points": 6, "synonyms": ["bail", "bondsman", "boss", "rich uncle", "nobody"]}
     ]
   },
   {
     "question": "Name something you'd do if you swapped bodies with your partner for a day.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Check out their body/Naked", "points": 38, "synonyms": ["naked", "mirror", "boobs", "penis", "body", "touch", "pee standing up", "sex"]},
-      {"text": "Read their texts/Phone", "points": 22, "synonyms": ["phone", "texts", "messages", "dms", "search history", "snoop"]},
+      {"text": "Check out their body", "points": 36, "synonyms": ["naked", "mirror", "boobs", "penis", "body", "touch", "pee standing up", "sex"]},
+      {"text": "Read their texts", "points": 22, "synonyms": ["phone", "texts", "messages", "dms", "search history", "snoop"]},
       {"text": "Go to their job", "points": 16, "synonyms": ["work", "job", "office", "coworkers", "boss"]},
-      {"text": "Go shopping/Spend money", "points": 10, "synonyms": ["shop", "spend money", "buy stuff", "clothes", "try on clothes"]},
-      {"text": "Eat whatever they want/Work out", "points": 8, "synonyms": ["eat", "gym", "work out", "lift weights", "sleep"]},
-      {"text": "Talk to their friends/Family", "points": 6, "synonyms": ["friends", "family", "mom", "gossip", "prank"]}
+      {"text": "Go shopping", "points": 10, "synonyms": ["shop", "spend money", "buy stuff", "clothes", "try on clothes"]},
+      {"text": "Work out", "points": 6, "synonyms": ["gym", "work out", "lift weights"]},
+      {"text": "Eat whatever they want", "points": 5, "synonyms": ["eat", "food", "sleep"]},
+      {"text": "Talk to their friends", "points": 5, "synonyms": ["friends", "family", "mom", "gossip", "prank"]}
     ]
   },
   {
     "question": "Name a place you'd hide if you were playing hide-and-seek for $100,000.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "In the woods/Forest", "points": 32, "synonyms": ["woods", "forest", "trees", "bushes", "mountains", "outside"]},
-      {"text": "Attic/Crawlspace", "points": 24, "synonyms": ["attic", "crawlspace", "basement", "ceiling", "vents", "roof"]},
-      {"text": "Closet/Under a bed", "points": 16, "synonyms": ["closet", "under bed", "laundry pile", "cabinet", "pantry"]},
+      {"text": "In the woods", "points": 30, "synonyms": ["woods", "forest", "trees", "bushes", "mountains", "outside"]},
+      {"text": "Attic", "points": 22, "synonyms": ["attic", "crawlspace", "basement", "ceiling", "vents", "roof"]},
+      {"text": "Closet", "points": 14, "synonyms": ["closet", "laundry pile", "cabinet", "pantry"]},
       {"text": "Trunk of a car", "points": 12, "synonyms": ["car", "trunk", "garage", "shed", "dumpster"]},
-      {"text": "A hotel/Another state", "points": 10, "synonyms": ["hotel", "airport", "another city", "another state", "friends house", "walmart"]},
-      {"text": "In plain sight/Disguise", "points": 6, "synonyms": ["disguise", "plain sight", "crowd", "mall", "library"]}
+      {"text": "A hotel", "points": 10, "synonyms": ["hotel", "airport", "another city", "another state", "friends house", "walmart"]},
+      {"text": "Under a bed", "points": 6, "synonyms": ["under bed", "bed"]},
+      {"text": "In plain sight", "points": 6, "synonyms": ["disguise", "plain sight", "crowd", "mall", "library"]}
     ]
   },
   {
@@ -1480,9 +1551,9 @@ const questionBank = [
     "category": "Hypotheticals & Chaos",
     "answers": [
       {"text": "Setting an alarm clock", "points": 36, "synonyms": ["alarm", "waking up early", "alarm clock", "mornings", "6am"]},
-      {"text": "Checking emails/Slack", "points": 22, "synonyms": ["email", "emails", "slack", "teams", "zoom", "meetings", "linkedin"]},
-      {"text": "Commuting/Sitting in traffic", "points": 16, "synonyms": ["traffic", "commute", "driving", "rush hour", "train"]},
-      {"text": "Cleaning/Chores", "points": 12, "synonyms": ["cleaning", "laundry", "dishes", "chores", "cooking", "grocery shopping"]},
+      {"text": "Checking work emails", "points": 22, "synonyms": ["email", "emails", "slack", "teams", "zoom", "meetings", "linkedin"]},
+      {"text": "Sitting in traffic", "points": 16, "synonyms": ["traffic", "commute", "driving", "rush hour", "train"]},
+      {"text": "Cleaning", "points": 12, "synonyms": ["cleaning", "laundry", "dishes", "chores", "cooking", "grocery shopping"]},
       {"text": "Wearing business clothes", "points": 8, "synonyms": ["suits", "ties", "heels", "dress clothes", "uniform", "ironing", "pants"]},
       {"text": "Being nice to annoying people", "points": 6, "synonyms": ["fake nice", "small talk", "customers", "boss", "budgeting"]}
     ]
@@ -1491,62 +1562,66 @@ const questionBank = [
     "question": "Name a wild animal people wish they could keep as a pet.",
     "category": "Hypotheticals & Chaos",
     "answers": [
-      {"text": "Lion/Tiger", "points": 32, "synonyms": ["lion", "tiger", "cheetah", "panther", "big cat", "cub"]},
-      {"text": "Monkey/Chimpanzee", "points": 24, "synonyms": ["monkey", "chimp", "ape", "gorilla", "lemur"]},
-      {"text": "Bear/Panda", "points": 18, "synonyms": ["bear", "panda", "red panda", "koala", "grizzly"]},
-      {"text": "Wolf/Fox", "points": 12, "synonyms": ["wolf", "fox", "coyote"]},
-      {"text": "Raccoon/Otter", "points": 8, "synonyms": ["raccoon", "otter", "squirrel", "capybara", "sloth", "penguin"]},
-      {"text": "Elephant/Dolphin", "points": 6, "synonyms": ["elephant", "dolphin", "giraffe", "kangaroo", "deer", "owl"]}
+      {"text": "Lion", "points": 22, "synonyms": ["lion", "cub", "big cat"]},
+      {"text": "Monkey", "points": 20, "synonyms": ["monkey", "chimp", "ape", "gorilla", "lemur"]},
+      {"text": "Tiger", "points": 14, "synonyms": ["tiger", "cheetah", "panther"]},
+      {"text": "Bear", "points": 12, "synonyms": ["bear", "grizzly", "koala"]},
+      {"text": "Panda", "points": 10, "synonyms": ["panda", "red panda"]},
+      {"text": "Wolf", "points": 8, "synonyms": ["wolf", "fox", "coyote"]},
+      {"text": "Raccoon", "points": 8, "synonyms": ["raccoon", "otter", "squirrel", "capybara", "sloth", "penguin"]},
+      {"text": "Elephant", "points": 6, "synonyms": ["elephant", "dolphin", "giraffe", "kangaroo", "deer", "owl"]}
     ]
   },
-
   // === 126-150: Modern Life & Pet Peeves ===
   {
     "question": "Name something people do on social media that makes you instantly unfollow them.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Constant political rants", "points": 34, "synonyms": ["politics", "political", "rants", "arguing", "opinions", "preaching"]},
-      {"text": "Selling MLM/Scam products", "points": 22, "synonyms": ["mlm", "pyramid scheme", "selling", "spam", "promo", "crypto", "ads"]},
-      {"text": "Posting way too much/Selfies", "points": 16, "synonyms": ["posting too much", "selfies", "spamming", "stories", "attention seeking", "bragging"]},
-      {"text": "Vaguebooking/Fishing for sympathy", "points": 12, "synonyms": ["vague", "drama", "complaining", "crying", "attention", "dm me", "negativity"]},
-      {"text": "Oversharing relationship/Kids", "points": 10, "synonyms": ["kids", "baby", "relationship", "pda", "couple", "tmi", "breakup"]},
-      {"text": "Fake/Staged content", "points": 6, "synonyms": ["fake", "filters", "cringe", "pranks", "influencer", "gym selfies"]}
+      {"text": "Constant political rants", "points": 32, "synonyms": ["politics", "political", "rants", "arguing", "opinions", "preaching"]},
+      {"text": "Selling MLM products", "points": 20, "synonyms": ["mlm", "pyramid scheme", "selling", "spam", "promo", "crypto", "ads"]},
+      {"text": "Posting way too much", "points": 16, "synonyms": ["posting too much", "selfies", "spamming", "stories", "attention seeking", "bragging"]},
+      {"text": "Fishing for sympathy", "points": 12, "synonyms": ["vaguebooking", "vague", "drama", "complaining", "crying", "attention", "dm me", "negativity"]},
+      {"text": "Oversharing their kids", "points": 8, "synonyms": ["kids", "baby", "children", "baby photos"]},
+      {"text": "Oversharing their relationship", "points": 6, "synonyms": ["relationship", "pda", "couple", "tmi", "breakup"]},
+      {"text": "Fake staged content", "points": 6, "synonyms": ["fake", "filters", "cringe", "pranks", "influencer", "gym selfies"]}
     ]
   },
   {
     "question": "Name a reason someone leaves a text message on 'Read.'",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Forgot to reply/Got distracted", "points": 36, "synonyms": ["forgot", "distracted", "replied in my head", "adhd", "later"]},
-      {"text": "Busy/At work/Driving", "points": 24, "synonyms": ["busy", "work", "driving", "meeting", "no time"]},
-      {"text": "Don't want to talk/Ignoring you", "points": 18, "synonyms": ["ignoring", "mad", "annoyed", "dont like you", "ghosting", "avoiding"]},
+      {"text": "Forgot to reply", "points": 34, "synonyms": ["forgot", "distracted", "replied in my head", "adhd", "later"]},
+      {"text": "Busy at work", "points": 24, "synonyms": ["busy", "work", "driving", "meeting", "no time"]},
+      {"text": "Ignoring you", "points": 18, "synonyms": ["ignoring", "mad", "annoyed", "dont like you", "ghosting", "avoiding"]},
       {"text": "Didn't know how to respond", "points": 10, "synonyms": ["nothing to say", "awkward", "end of conversation", "dry text", "thumbs up"]},
-      {"text": "Opened it by accident", "points": 7, "synonyms": ["accident", "pocket", "clicked it", "curious"]},
-      {"text": "Too tired/Low social battery", "points": 5, "synonyms": ["tired", "lazy", "social battery", "asleep", "drained"]}
+      {"text": "Opened it by accident", "points": 8, "synonyms": ["accident", "pocket", "clicked it", "curious"]},
+      {"text": "Too tired", "points": 6, "synonyms": ["tired", "lazy", "social battery", "asleep", "drained"]}
     ]
   },
   {
     "question": "Name something people do on a plane that drives everyone crazy.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Take off their shoes/Socks", "points": 30, "synonyms": ["barefoot", "shoes off", "socks", "stinky feet", "feet"]},
-      {"text": "Recline their seat all the way", "points": 24, "synonyms": ["recline", "lean back", "seat back"]},
-      {"text": "Kick the back of your seat", "points": 18, "synonyms": ["kick", "kicking seat", "bumping seat", "kids kicking"]},
-      {"text": "Play videos/Music without headphones", "points": 12, "synonyms": ["no headphones", "loud", "speaker", "talking loud", "videos"]},
-      {"text": "Hog the armrest/Middle seat", "points": 10, "synonyms": ["armrest", "manspreading", "elbow", "space", "overhead bin"]},
-      {"text": "Stand up immediately/Clap", "points": 6, "synonyms": ["stand up", "rush off", "clap", "clapping"]}
+      {"text": "Take off their shoes", "points": 28, "synonyms": ["barefoot", "shoes off", "socks", "stinky feet", "feet"]},
+      {"text": "Recline their seat all the way", "points": 22, "synonyms": ["recline", "lean back", "seat back"]},
+      {"text": "Kick the back of your seat", "points": 16, "synonyms": ["kick", "kicking seat", "bumping seat", "kids kicking"]},
+      {"text": "Play videos without headphones", "points": 12, "synonyms": ["no headphones", "loud", "speaker", "talking loud", "videos"]},
+      {"text": "Hog the armrest", "points": 10, "synonyms": ["armrest", "manspreading", "elbow", "space", "overhead bin"]},
+      {"text": "Stand up immediately on landing", "points": 6, "synonyms": ["stand up", "rush off", "crowding aisle"]},
+      {"text": "Clap when the plane lands", "points": 6, "synonyms": ["clap", "clapping", "applause"]}
     ]
   },
   {
     "question": "Name a password people use way too often.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "123456", "points": 34, "synonyms": ["1234", "12345", "123456", "12345678", "numbers"]},
-      {"text": "Password", "points": 28, "synonyms": ["password", "password1", "password123"]},
+      {"text": "123456", "points": 32, "synonyms": ["1234", "12345", "123456", "12345678", "numbers"]},
+      {"text": "Password", "points": 26, "synonyms": ["password", "password1", "password123"]},
       {"text": "Their pet's name", "points": 14, "synonyms": ["pet", "dog", "cat", "dogs name"]},
-      {"text": "Their birthday/Kids' names", "points": 12, "synonyms": ["birthday", "dob", "kids", "name", "anniversary", "year"]},
-      {"text": "Qwerty", "points": 7, "synonyms": ["qwerty", "asdf", "abc123", "keyboard"]},
-      {"text": "Iloveyou/Sports team", "points": 5, "synonyms": ["iloveyou", "love", "sports", "team", "welcome", "letmein", "admin"]}
+      {"text": "Their birthday", "points": 10, "synonyms": ["birthday", "dob", "anniversary", "year"]},
+      {"text": "Their kids' names", "points": 8, "synonyms": ["kids", "kids names", "childs name", "family name"]},
+      {"text": "Qwerty", "points": 6, "synonyms": ["qwerty", "asdf", "abc123", "keyboard"]},
+      {"text": "Iloveyou", "points": 4, "synonyms": ["iloveyou", "love", "sports", "team", "welcome", "letmein", "admin"]}
     ]
   },
   {
@@ -1565,60 +1640,63 @@ const questionBank = [
     "question": "Name a habit of a terrible roommate.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Never washing dishes/Messy", "points": 36, "synonyms": ["dishes", "sink", "messy", "dirty", "never cleans", "trash", "slob"]},
+      {"text": "Never washing dishes", "points": 32, "synonyms": ["dishes", "sink", "messy", "dirty", "never cleans", "trash", "slob"]},
       {"text": "Eating your food", "points": 22, "synonyms": ["food", "stealing food", "fridge", "groceries", "eating my stuff"]},
       {"text": "Being loud late at night", "points": 16, "synonyms": ["loud", "noise", "music", "tv", "gaming", "parties", "yelling"]},
-      {"text": "Paying rent/Bills late", "points": 12, "synonyms": ["rent", "bills", "money", "late", "broke", "utilities"]},
-      {"text": "Always having guests/Partner over", "points": 8, "synonyms": ["guests", "boyfriend", "girlfriend", "partner", "people over", "sex"]},
-      {"text": "Hogging the bathroom/No TP", "points": 6, "synonyms": ["bathroom", "toilet paper", "hair", "thermostat", "borrowing clothes"]}
+      {"text": "Paying rent late", "points": 12, "synonyms": ["rent", "bills", "money", "late", "broke", "utilities"]},
+      {"text": "Always having guests over", "points": 10, "synonyms": ["guests", "boyfriend", "girlfriend", "partner", "people over", "sex"]},
+      {"text": "Hogging the bathroom", "points": 8, "synonyms": ["bathroom", "toilet paper", "hair", "thermostat", "borrowing clothes"]}
     ]
   },
   {
     "question": "Name something that immediately gives you the 'ick' in public.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Being rude to servers/Staff", "points": 32, "synonyms": ["rude", "waiter", "server", "cashier", "karen", "yelling", "bad tipper"]},
-      {"text": "Chewing loudly/Mouth open", "points": 22, "synonyms": ["chewing", "eating loud", "mouth open", "smacking", "slurping", "spitting"]},
-      {"text": "Speakerphone/FaceTime in public", "points": 18, "synonyms": ["speakerphone", "facetime", "loud phone", "tiktok loud", "music"]},
-      {"text": "Bad hygiene/Body odor", "points": 12, "synonyms": ["smell", "bo", "stinky", "dirty", "greasy", "bad breath", "picking nose"]},
+      {"text": "Being rude to servers", "points": 30, "synonyms": ["rude", "waiter", "server", "cashier", "karen", "yelling", "bad tipper"]},
+      {"text": "Chewing loudly", "points": 20, "synonyms": ["chewing", "eating loud", "mouth open", "smacking", "slurping", "spitting"]},
+      {"text": "Speakerphone in public", "points": 18, "synonyms": ["speakerphone", "facetime", "loud phone", "tiktok loud", "music"]},
+      {"text": "Bad hygiene", "points": 12, "synonyms": ["smell", "bo", "stinky", "dirty", "greasy", "bad breath", "picking nose"]},
       {"text": "Too much PDA", "points": 10, "synonyms": ["pda", "making out", "kissing", "groping"]},
-      {"text": "Littering/Not returning cart", "points": 6, "synonyms": ["littering", "trash", "shopping cart", "leaving cart"]}
+      {"text": "Littering", "points": 5, "synonyms": ["littering", "trash", "throwing trash"]},
+      {"text": "Not returning a shopping cart", "points": 5, "synonyms": ["shopping cart", "leaving cart", "cart"]}
     ]
   },
   {
     "question": "Name a reason you might give a restaurant a 1-star review.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Terrible/Rude service", "points": 34, "synonyms": ["rude", "bad service", "waiter", "server", "slow", "ignored", "attitude"]},
-      {"text": "Hair/Bug in the food", "points": 26, "synonyms": ["hair", "bug", "roach", "fly", "dirty", "unsanitary"]},
-      {"text": "Cold/Raw/Bad food", "points": 18, "synonyms": ["cold food", "raw", "undercooked", "burnt", "bad food", "food poisoning"]},
+      {"text": "Terrible service", "points": 32, "synonyms": ["rude", "bad service", "waiter", "server", "slow", "ignored", "attitude"]},
+      {"text": "Hair in the food", "points": 18, "synonyms": ["hair", "hair in food"]},
+      {"text": "Cold or raw food", "points": 16, "synonyms": ["cold food", "raw", "undercooked", "burnt", "bad food", "food poisoning"]},
+      {"text": "Bug in the food", "points": 10, "synonyms": ["bug", "roach", "fly", "unsanitary"]},
       {"text": "Way too long of a wait", "points": 10, "synonyms": ["wait", "slow", "hour", "reservation", "wrong order"]},
-      {"text": "Overpriced/Hidden fees", "points": 7, "synonyms": ["expensive", "overpriced", "fees", "rip off", "small portions", "bill"]},
-      {"text": "Dirty bathroom/Tables", "points": 5, "synonyms": ["dirty bathroom", "sticky tables", "smell", "filthy"]}
+      {"text": "Overpriced", "points": 8, "synonyms": ["expensive", "overpriced", "fees", "rip off", "small portions", "bill"]},
+      {"text": "Dirty bathroom", "points": 6, "synonyms": ["dirty bathroom", "sticky tables", "smell", "filthy"]}
     ]
   },
   {
     "question": "Name something people do at the gym that is super annoying.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Not wiping down equipment", "points": 30, "synonyms": ["sweat", "not wiping", "dirty", "hygiene", "clean"]},
-      {"text": "Sitting on a machine scrolling their phone", "points": 26, "synonyms": ["phone", "texting", "hogging", "camping", "sitting", "scrolling"]},
+      {"text": "Not wiping down equipment", "points": 28, "synonyms": ["sweat", "not wiping", "dirty", "hygiene", "clean"]},
+      {"text": "Scrolling on a machine", "points": 24, "synonyms": ["phone", "texting", "hogging", "camping", "sitting", "scrolling"]},
       {"text": "Not re-racking weights", "points": 18, "synonyms": ["weights", "re-rack", "putting away", "dumbbells", "plates", "leaving weights"]},
-      {"text": "Filming themselves/Tripods", "points": 12, "synonyms": ["filming", "camera", "tripod", "tiktok", "influencer", "selfies"]},
-      {"text": "Grunting/Dropping weights loudly", "points": 8, "synonyms": ["grunting", "yelling", "dropping weights", "slamming", "loud"]},
-      {"text": "Staring/Giving unsolicited advice", "points": 6, "synonyms": ["staring", "creepy", "advice", "hitting on", "flirting"]}
+      {"text": "Filming themselves", "points": 12, "synonyms": ["filming", "camera", "tripod", "tiktok", "influencer", "selfies"]},
+      {"text": "Dropping weights loudly", "points": 8, "synonyms": ["grunting", "yelling", "dropping weights", "slamming", "loud"]},
+      {"text": "Staring", "points": 6, "synonyms": ["staring", "creepy", "hitting on", "flirting"]},
+      {"text": "Giving unsolicited advice", "points": 4, "synonyms": ["advice", "unsolicited advice", "correcting form"]}
     ]
   },
   {
     "question": "Name a subscription people forget they are still paying for.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Streaming service (Netflix/Hulu)", "points": 38, "synonyms": ["netflix", "hulu", "disney", "hbo", "max", "paramount", "peacock", "streaming", "apple tv"]},
-      {"text": "Gym membership", "points": 26, "synonyms": ["gym", "planet fitness", "fitness", "peloton"]},
+      {"text": "Streaming service", "points": 36, "synonyms": ["netflix", "hulu", "disney", "hbo", "max", "paramount", "peacock", "streaming", "apple tv"]},
+      {"text": "Gym membership", "points": 24, "synonyms": ["gym", "planet fitness", "fitness", "peloton"]},
       {"text": "Amazon Prime", "points": 14, "synonyms": ["amazon", "prime"]},
-      {"text": "Music app (Spotify/Apple)", "points": 10, "synonyms": ["spotify", "apple music", "pandora", "siriusxm", "audible"]},
-      {"text": "Free trial they forgot to cancel", "points": 7, "synonyms": ["free trial", "trial", "app", "icloud", "storage", "software"]},
-      {"text": "Meal kit/Subscription box", "points": 5, "synonyms": ["hellofresh", "subscription box", "magazine", "newspaper"]}
+      {"text": "Music app", "points": 10, "synonyms": ["spotify", "apple music", "pandora", "siriusxm", "audible"]},
+      {"text": "Free trial they forgot to cancel", "points": 10, "synonyms": ["free trial", "trial", "app", "icloud", "storage", "software"]},
+      {"text": "Meal kit", "points": 6, "synonyms": ["hellofresh", "subscription box", "magazine", "newspaper"]}
     ]
   },
   {
@@ -1628,7 +1706,7 @@ const questionBank = [
       {"text": "Not using a turn signal", "points": 32, "synonyms": ["turn signal", "blinker", "cutting off", "merging", "swerving"]},
       {"text": "Driving slow in the left lane", "points": 26, "synonyms": ["left lane", "slow", "fast lane", "passing lane", "hogging"]},
       {"text": "Tailgating", "points": 18, "synonyms": ["tailgating", "riding bumper", "too close", "high beams"]},
-      {"text": "Texting/Looking at their phone", "points": 12, "synonyms": ["texting", "phone", "distracted", "swerving"]},
+      {"text": "Texting while driving", "points": 12, "synonyms": ["texting", "phone", "distracted", "swerving"]},
       {"text": "Speeding up when you try to pass", "points": 7, "synonyms": ["speeding up", "wont let you merge", "brake checking", "weaving"]},
       {"text": "Cutting in at the last second", "points": 5, "synonyms": ["exit", "last second", "cutting", "shoulder"]}
     ]
@@ -1641,30 +1719,30 @@ const questionBank = [
       {"text": "'My Wi-Fi is acting up'", "points": 26, "synonyms": ["wifi", "internet", "lagging", "frozen", "connection", "glitching"]},
       {"text": "'My camera isn't working'", "points": 16, "synonyms": ["camera", "video", "off camera", "bandwidth"]},
       {"text": "'I have to jump to another call'", "points": 12, "synonyms": ["another call", "hard stop", "meeting", "gotta go", "drop off"]},
-      {"text": "'Sorry, my dog/kid is loud'", "points": 7, "synonyms": ["dog", "barking", "kid", "baby", "delivery", "doorbell", "background"]},
-      {"text": "'Can you repeat that?' (Wasn't listening)", "points": 5, "synonyms": ["repeat", "missed that", "cut out", "zoned out", "multitasking"]}
+      {"text": "'Sorry, my dog is barking'", "points": 7, "synonyms": ["dog", "barking", "kid", "baby", "delivery", "doorbell", "background"]},
+      {"text": "'Can you repeat that?'", "points": 5, "synonyms": ["repeat", "missed that", "cut out", "zoned out", "multitasking"]}
     ]
   },
   {
     "question": "Name something people do at a concert that ruins it for everyone else.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Hold their phone up recording", "points": 34, "synonyms": ["phone", "recording", "filming", "blocking view", "flash", "screen"]},
+      {"text": "Hold their phone up recording", "points": 32, "synonyms": ["phone", "recording", "filming", "blocking view", "flash", "screen"]},
       {"text": "Talk loudly through the songs", "points": 22, "synonyms": ["talking", "chatting", "yelling", "screaming", "singing off key"]},
-      {"text": "Get way too drunk/Spill drinks", "points": 18, "synonyms": ["drunk", "spilling", "beer", "throwing up", "sloppy", "bumping"]},
-      {"text": "Push/Shove to the front", "points": 12, "synonyms": ["pushing", "shoving", "cutting", "crowding", "moshing"]},
-      {"text": "Stand/Sit on someone's shoulders", "points": 8, "synonyms": ["shoulders", "tall", "standing", "signs", "posters", "hats"]},
-      {"text": "Vaping/Smoking in your face", "points": 6, "synonyms": ["vaping", "smoking", "weed", "smoke"]}
+      {"text": "Get way too drunk", "points": 18, "synonyms": ["drunk", "spilling", "beer", "throwing up", "sloppy", "bumping"]},
+      {"text": "Push to the front", "points": 12, "synonyms": ["pushing", "shoving", "cutting", "crowding", "moshing"]},
+      {"text": "Sit on someone's shoulders", "points": 8, "synonyms": ["shoulders", "tall", "standing", "signs", "posters", "hats"]},
+      {"text": "Vaping in your face", "points": 8, "synonyms": ["vaping", "smoking", "weed", "smoke"]}
     ]
   },
   {
     "question": "Name a reason someone might leave a bad tip—or no tip at all.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Rude/Terrible server", "points": 38, "synonyms": ["rude", "bad service", "attitude", "mean", "ignored", "slow"]},
-      {"text": "They're just cheap/Broke", "points": 24, "synonyms": ["cheap", "broke", "stingy", "no money", "bad tipper"]},
-      {"text": "Tip screen for self-service/Counter", "points": 16, "synonyms": ["ipad", "tablet", "counter", "takeout", "self service", "pickup", "tip fatigue"]},
-      {"text": "Food was wrong/Cold", "points": 10, "synonyms": ["wrong order", "cold food", "bad food", "hair", "mess up"]},
+      {"text": "Rude server", "points": 38, "synonyms": ["rude", "bad service", "attitude", "mean", "ignored", "slow"]},
+      {"text": "They're just cheap", "points": 24, "synonyms": ["cheap", "broke", "stingy", "no money", "bad tipper"]},
+      {"text": "Counter self-service tip screen", "points": 16, "synonyms": ["ipad", "tablet", "counter", "takeout", "self service", "pickup", "tip fatigue"]},
+      {"text": "Food was wrong", "points": 10, "synonyms": ["wrong order", "cold food", "bad food", "hair", "mess up"]},
       {"text": "Auto-gratuity already included", "points": 7, "synonyms": ["gratuity", "included", "service charge", "fee"]},
       {"text": "They're from another country", "points": 5, "synonyms": ["tourist", "foreign", "europe", "culture", "forgot"]}
     ]
@@ -1673,24 +1751,26 @@ const questionBank = [
     "question": "Name something people complain about every time they go to the airport.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Long TSA/Security lines", "points": 34, "synonyms": ["tsa", "security", "lines", "taking off shoes", "wait"]},
-      {"text": "Flight delays/Cancellations", "points": 28, "synonyms": ["delays", "delayed", "canceled", "cancelled", "waiting", "late"]},
-      {"text": "Overpriced food and water", "points": 16, "synonyms": ["expensive", "food", "water", "drinks", "prices", "overpriced"]},
-      {"text": "Lost/Delayed luggage", "points": 10, "synonyms": ["luggage", "bags", "baggage", "lost bag", "bag fees"]},
-      {"text": "Cramped seats/No legroom", "points": 7, "synonyms": ["seats", "legroom", "small", "uncomfortable", "crowded"]},
-      {"text": "Other passengers/Parking", "points": 5, "synonyms": ["rude passengers", "parking", "traffic", "gate change"]}
+      {"text": "Long TSA lines", "points": 32, "synonyms": ["tsa", "security", "lines", "taking off shoes", "wait"]},
+      {"text": "Flight delays", "points": 26, "synonyms": ["delays", "delayed", "canceled", "cancelled", "waiting", "late"]},
+      {"text": "Overpriced food", "points": 16, "synonyms": ["expensive", "food", "water", "drinks", "prices", "overpriced"]},
+      {"text": "Lost luggage", "points": 10, "synonyms": ["luggage", "bags", "baggage", "lost bag", "bag fees"]},
+      {"text": "No legroom", "points": 8, "synonyms": ["seats", "legroom", "small", "uncomfortable", "crowded"]},
+      {"text": "Rude passengers", "points": 4, "synonyms": ["rude passengers", "people", "gate change"]},
+      {"text": "Parking", "points": 4, "synonyms": ["parking", "traffic", "shuttle"]}
     ]
   },
   {
     "question": "Name a notification on your phone that instantly stresses you out.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Bank/Low balance/Fraud alert", "points": 32, "synonyms": ["bank", "money", "overdraft", "fraud", "declined", "bill", "charge", "low balance"]},
-      {"text": "'We need to talk' text", "points": 24, "synonyms": ["we need to talk", "partner", "ex", "long text", "call me"]},
-      {"text": "Missed call from Mom/Family", "points": 16, "synonyms": ["mom", "dad", "parents", "missed call", "family", "multiple calls"]},
-      {"text": "Work email/Slack after hours", "points": 14, "synonyms": ["boss", "work", "email", "slack", "teams", "meeting"]},
-      {"text": "Low battery (10% or less)", "points": 8, "synonyms": ["battery", "low battery", "dying", "storage full"]},
-      {"text": "Flight delayed/Package missing", "points": 6, "synonyms": ["flight delayed", "delivery", "ring camera", "amber alert"]}
+      {"text": "Bank fraud alert", "points": 30, "synonyms": ["bank", "money", "overdraft", "fraud", "declined", "bill", "charge", "low balance"]},
+      {"text": "'We need to talk' text", "points": 22, "synonyms": ["we need to talk", "partner", "ex", "long text", "call me"]},
+      {"text": "Missed call from Mom", "points": 16, "synonyms": ["mom", "dad", "parents", "missed call", "family", "multiple calls"]},
+      {"text": "Work email after hours", "points": 14, "synonyms": ["boss", "work", "email", "slack", "teams", "meeting"]},
+      {"text": "Low battery", "points": 8, "synonyms": ["battery", "low battery", "dying", "storage full"]},
+      {"text": "Flight delayed", "points": 6, "synonyms": ["flight delayed", "flight canceled", "airline"]},
+      {"text": "Package missing", "points": 4, "synonyms": ["delivery", "package", "ring camera", "amber alert"]}
     ]
   },
   {
@@ -1698,9 +1778,9 @@ const questionBank = [
     "category": "Modern Life & Pet Peeves",
     "answers": [
       {"text": "Bring a full shopping cart", "points": 34, "synonyms": ["full cart", "too many items", "big cart", "groceries"]},
-      {"text": "Can't find the produce code/Barcode", "points": 24, "synonyms": ["produce", "barcode", "cant scan", "fruit", "veggies", "looking up"]},
-      {"text": "Wait for an employee/Age check", "points": 16, "synonyms": ["employee", "help", "alcohol", "id", "unexpected item", "bagging area", "error"]},
-      {"text": "Take forever to pay/Coupons", "points": 12, "synonyms": ["coupons", "cash", "coins", "digging", "wallet", "card declined"]},
+      {"text": "Can't find the produce code", "points": 24, "synonyms": ["produce", "barcode", "cant scan", "fruit", "veggies", "looking up"]},
+      {"text": "Wait for an employee", "points": 16, "synonyms": ["employee", "help", "alcohol", "id", "unexpected item", "bagging area", "error"]},
+      {"text": "Take forever to pay", "points": 12, "synonyms": ["coupons", "cash", "coins", "digging", "wallet", "card declined"]},
       {"text": "Bag everything super slowly", "points": 8, "synonyms": ["bagging", "slow", "reusable bags", "rearranging"]},
       {"text": "Talk on their phone", "points": 6, "synonyms": ["phone", "texting", "distracted", "kids scanning", "chatting"]}
     ]
@@ -1710,10 +1790,10 @@ const questionBank = [
     "category": "Modern Life & Pet Peeves",
     "answers": [
       {"text": "'Per my last email'", "points": 42, "synonyms": ["per my last email", "as stated", "previous email", "already sent"]},
-      {"text": "'Just circling back/Following up'", "points": 20, "synonyms": ["circling back", "following up", "gentle reminder", "friendly reminder", "bumping"]},
+      {"text": "'Just circling back'", "points": 20, "synonyms": ["circling back", "following up", "gentle reminder", "friendly reminder", "bumping"]},
       {"text": "'Hope this helps!'", "points": 14, "synonyms": ["hope this helps", "let me know if you have questions", "clarify"]},
       {"text": "'Moving forward...'", "points": 10, "synonyms": ["moving forward", "going forward", "in the future", "please note"]},
-      {"text": "'Regards' (instead of Best)", "points": 8, "synonyms": ["regards", "thanks", "best", "no exclamation", "sincerely"]},
+      {"text": "'Regards'", "points": 8, "synonyms": ["regards", "thanks", "best", "no exclamation", "sincerely"]},
       {"text": "'Just to confirm...'", "points": 6, "synonyms": ["confirm", "ccing", "boss", "looping in", "attached again", "not sure if you saw"]}
     ]
   },
@@ -1721,71 +1801,76 @@ const questionBank = [
     "question": "Name something people do in a movie theater that should be illegal.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Talk/Have a full conversation", "points": 34, "synonyms": ["talk", "talking", "whispering", "commentary", "yelling"]},
-      {"text": "Use their phone at full brightness", "points": 28, "synonyms": ["phone", "texting", "bright screen", "ringing", "scrolling", "calls"]},
+      {"text": "Talk during the movie", "points": 32, "synonyms": ["talk", "talking", "whispering", "commentary", "yelling"]},
+      {"text": "Use their phone at full brightness", "points": 26, "synonyms": ["phone", "texting", "bright screen", "ringing", "scrolling", "calls"]},
       {"text": "Kick the back of your chair", "points": 16, "synonyms": ["kick", "kicking", "feet", "seat"]},
-      {"text": "Bring a crying baby/Toddler", "points": 10, "synonyms": ["baby", "kids", "crying", "children"]},
-      {"text": "Chew/Crinkle wrappers loudly", "points": 7, "synonyms": ["chewing", "popcorn", "wrappers", "eating loud", "slurping"]},
-      {"text": "Take off their shoes/Sit in your seat", "points": 5, "synonyms": ["shoes off", "bare feet", "wrong seat", "stolen seat"]}
+      {"text": "Bring a crying baby", "points": 10, "synonyms": ["baby", "kids", "crying", "children"]},
+      {"text": "Chew loudly", "points": 8, "synonyms": ["chewing", "popcorn", "wrappers", "eating loud", "slurping"]},
+      {"text": "Take off their shoes", "points": 4, "synonyms": ["shoes off", "bare feet", "stinky feet"]},
+      {"text": "Sit in your assigned seat", "points": 4, "synonyms": ["wrong seat", "stolen seat", "my seat"]}
     ]
   },
   {
     "question": "Name a reason someone might mute a group chat.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Nonstop notifications/Too active", "points": 38, "synonyms": ["too many texts", "blowing up", "nonstop", "notifications", "buzzing", "spam"]},
-      {"text": "At work/In a meeting", "points": 22, "synonyms": ["work", "meeting", "busy", "class", "studying"]},
-      {"text": "Annoying person/Drama", "points": 16, "synonyms": ["annoying", "drama", "arguing", "fighting", "toxic", "politics"]},
+      {"text": "Nonstop notifications", "points": 38, "synonyms": ["too many texts", "blowing up", "nonstop", "notifications", "buzzing", "spam"]},
+      {"text": "At work", "points": 22, "synonyms": ["work", "meeting", "busy", "class", "studying"]},
+      {"text": "Drama", "points": 16, "synonyms": ["annoying", "drama", "arguing", "fighting", "toxic", "politics"]},
       {"text": "Trying to sleep", "points": 12, "synonyms": ["sleep", "bed", "night", "nap", "late"]},
       {"text": "Topic doesn't involve them", "points": 7, "synonyms": ["dont care", "irrelevant", "not going", "boring", "family"]},
-      {"text": "Too many memes/Liked reactions", "points": 5, "synonyms": ["memes", "gifs", "reactions", "loved an image", "green bubble"]}
+      {"text": "Too many memes", "points": 5, "synonyms": ["memes", "gifs", "reactions", "loved an image", "green bubble"]}
     ]
   },
   {
     "question": "Name something people do at a grocery store that is a major pet peeve.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Block the entire aisle with their cart", "points": 38, "synonyms": ["block aisle", "cart", "standing in the way", "middle of aisle", "chatting"]},
+      {"text": "Block the entire aisle", "points": 36, "synonyms": ["block aisle", "cart", "standing in the way", "middle of aisle", "chatting"]},
       {"text": "Not return their shopping cart", "points": 22, "synonyms": ["shopping cart", "parking lot", "leave cart", "cart return"]},
       {"text": "Walk super slowly", "points": 14, "synonyms": ["slow", "walking slow", "stopping", "cutting off"]},
       {"text": "Leave cold items on random shelves", "points": 12, "synonyms": ["cold items", "meat", "milk", "putting back", "melting", "abandon"]},
       {"text": "Bring 50 items to the express lane", "points": 8, "synonyms": ["express lane", "10 items", "15 items", "too many items", "cutting"]},
-      {"text": "Eat food/Touch all the produce", "points": 6, "synonyms": ["eating", "grapes", "squeezing", "touching", "coughing", "samples"]}
+      {"text": "Eat food before paying", "points": 4, "synonyms": ["eating", "grapes", "samples", "grazing"]},
+      {"text": "Touch all the produce", "points": 4, "synonyms": ["squeezing", "touching", "coughing", "produce"]}
     ]
   },
   {
     "question": "Name an app people open without even thinking about it.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Instagram", "points": 32, "synonyms": ["instagram", "ig", "insta"]},
-      {"text": "TikTok", "points": 26, "synonyms": ["tiktok", "tik tok"]},
+      {"text": "Instagram", "points": 28, "synonyms": ["instagram", "ig", "insta"]},
+      {"text": "TikTok", "points": 24, "synonyms": ["tiktok", "tik tok"]},
       {"text": "YouTube", "points": 14, "synonyms": ["youtube", "yt"]},
-      {"text": "Messages/WhatsApp", "points": 12, "synonyms": ["messages", "texts", "imessage", "whatsapp", "snapchat"]},
-      {"text": "Facebook/X (Twitter)", "points": 10, "synonyms": ["facebook", "fb", "twitter", "x", "reddit"]},
-      {"text": "Email/Weather", "points": 6, "synonyms": ["email", "gmail", "weather", "maps", "spotify"]}
+      {"text": "Messages", "points": 12, "synonyms": ["messages", "texts", "imessage", "whatsapp", "snapchat"]},
+      {"text": "Facebook", "points": 8, "synonyms": ["facebook", "fb"]},
+      {"text": "X (Twitter)", "points": 6, "synonyms": ["twitter", "x", "reddit"]},
+      {"text": "Email", "points": 4, "synonyms": ["email", "gmail", "outlook"]},
+      {"text": "Weather", "points": 4, "synonyms": ["weather", "maps", "spotify"]}
     ]
   },
   {
     "question": "Name something people get way too competitive about.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Board games/Card games", "points": 34, "synonyms": ["monopoly", "uno", "spades", "board games", "cards", "poker", "game night", "family feud"]},
-      {"text": "Sports/Fantasy football", "points": 24, "synonyms": ["sports", "fantasy football", "football", "golf", "bowling", "pickleball", "cornhole"]},
-      {"text": "Video games (Mario Kart/COD)", "points": 16, "synonyms": ["video games", "mario kart", "call of duty", "fifa", "madden", "gaming"]},
-      {"text": "Driving/Merging in traffic", "points": 12, "synonyms": ["driving", "traffic", "merging", "racing", "parking"]},
-      {"text": "Who is more tired/Busy", "points": 8, "synonyms": ["tired", "sleep", "busy", "work", "stress", "suffering"]},
-      {"text": "Trivia/Wordle/Karaoke", "points": 6, "synonyms": ["trivia", "wordle", "bar trivia", "drinking games", "beer pong"]}
+      {"text": "Board games", "points": 26, "synonyms": ["monopoly", "board games", "game night", "family feud"]},
+      {"text": "Sports", "points": 22, "synonyms": ["sports", "fantasy football", "football", "golf", "bowling", "pickleball", "cornhole"]},
+      {"text": "Video games", "points": 16, "synonyms": ["video games", "mario kart", "call of duty", "fifa", "madden", "gaming"]},
+      {"text": "Driving in traffic", "points": 12, "synonyms": ["driving", "traffic", "merging", "racing", "parking"]},
+      {"text": "Card games", "points": 10, "synonyms": ["uno", "spades", "cards", "poker"]},
+      {"text": "Who is more tired", "points": 8, "synonyms": ["tired", "sleep", "busy", "work", "stress", "suffering"]},
+      {"text": "Trivia", "points": 6, "synonyms": ["trivia", "wordle", "bar trivia", "drinking games", "beer pong"]}
     ]
   },
   {
     "question": "Name a reason someone might unfriend a family member on Facebook.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Political posts/Arguments", "points": 44, "synonyms": ["politics", "political", "trump", "biden", "arguing", "rants"]},
-      {"text": "Conspiracy theories/Fake news", "points": 18, "synonyms": ["conspiracy", "fake news", "misinformation", "crazy", "memes"]},
-      {"text": "Family drama/Feud", "points": 16, "synonyms": ["drama", "fight", "feud", "gossip", "toxic", "rude"]},
-      {"text": "Embarrassing comments on your posts", "points": 10, "synonyms": ["comments", "embarrassing", "judging", "nosy", "tmi"]},
-      {"text": "Selling MLM/Spamming", "points": 7, "synonyms": ["mlm", "selling", "spam", "game invites", "candy crush"]},
+      {"text": "Political posts", "points": 44, "synonyms": ["politics", "political", "trump", "biden", "arguing", "rants"]},
+      {"text": "Conspiracy theories", "points": 18, "synonyms": ["conspiracy", "fake news", "misinformation", "crazy", "memes"]},
+      {"text": "Family drama", "points": 16, "synonyms": ["drama", "fight", "feud", "gossip", "toxic", "rude"]},
+      {"text": "Embarrassing comments", "points": 10, "synonyms": ["comments", "embarrassing", "judging", "nosy", "tmi"]},
+      {"text": "Selling MLM products", "points": 7, "synonyms": ["mlm", "selling", "spam", "game invites", "candy crush"]},
       {"text": "Don't actually talk to them", "points": 5, "synonyms": ["dont talk", "distant", "stranger"]}
     ]
   },
@@ -1793,12 +1878,14 @@ const questionBank = [
     "question": "Name something people say 'I'll do it tomorrow' about every single day.",
     "category": "Modern Life & Pet Peeves",
     "answers": [
-      {"text": "Working out/Going to the gym", "points": 34, "synonyms": ["gym", "work out", "exercise", "diet", "run", "lose weight"]},
-      {"text": "Laundry/Folding clothes", "points": 24, "synonyms": ["laundry", "folding", "clothes", "ironing"]},
-      {"text": "Cleaning/Dishes", "points": 16, "synonyms": ["cleaning", "dishes", "vacuuming", "organizing", "chores", "car wash"]},
-      {"text": "Going to bed early", "points": 10, "synonyms": ["sleep", "bed early", "nap"]},
-      {"text": "Calling/Texting someone back", "points": 9, "synonyms": ["call back", "text back", "email", "doctor", "dentist", "appointment"]},
-      {"text": "Taxes/Bills/Studying", "points": 7, "synonyms": ["taxes", "bills", "homework", "studying", "errands", "oil change", "returns"]}
+      {"text": "Going to the gym", "points": 32, "synonyms": ["gym", "work out", "exercise", "diet", "run", "lose weight"]},
+      {"text": "Laundry", "points": 22, "synonyms": ["laundry", "folding", "clothes", "ironing"]},
+      {"text": "Cleaning", "points": 14, "synonyms": ["cleaning", "vacuuming", "organizing", "chores", "car wash"]},
+      {"text": "Washing dishes", "points": 10, "synonyms": ["dishes", "washing dishes", "sink"]},
+      {"text": "Going to bed early", "points": 8, "synonyms": ["sleep", "bed early", "nap"]},
+      {"text": "Calling someone back", "points": 6, "synonyms": ["call back", "text back", "email", "doctor", "dentist", "appointment"]},
+      {"text": "Taxes", "points": 4, "synonyms": ["taxes", "bills", "errands", "oil change", "returns"]},
+      {"text": "Studying", "points": 4, "synonyms": ["homework", "studying", "reading"]}
     ]
   },
 // === 151-175: Christmas & Holidays ===
@@ -1818,23 +1905,25 @@ const questionBank = [
     "question": "Name a gift people secretly hate receiving—and might regift.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Socks/Underwear", "points": 28, "synonyms": ["socks", "underwear", "clothes", "boxers"]},
-      {"text": "Scented candle", "points": 24, "synonyms": ["scented candle", "candle", "candles", "wax"]},
-      {"text": "Fruitcake", "points": 18, "synonyms": ["fruitcake", "fruit cake", "holiday snack"]},
-      {"text": "Cheap lotion/Bath set", "points": 12, "synonyms": ["cheap lotion", "lotion", "soap", "bath set", "body wash", "toiletries"]},
+      {"text": "Socks", "points": 24, "synonyms": ["socks", "fuzzy socks"]},
+      {"text": "Scented candle", "points": 22, "synonyms": ["scented candle", "candle", "candles", "wax"]},
+      {"text": "Fruitcake", "points": 16, "synonyms": ["fruitcake", "fruit cake", "holiday snack"]},
+      {"text": "Cheap lotion", "points": 12, "synonyms": ["cheap lotion", "lotion", "soap", "bath set", "body wash", "toiletries"]},
       {"text": "Coffee mug", "points": 10, "synonyms": ["coffee mug", "mug", "cup", "tumbler", "picture frame"]},
-      {"text": "Ugly sweater/Scarf", "points": 8, "synonyms": ["ugly sweater", "sweater", "scarf", "gloves", "tie", "regift"]}
+      {"text": "Underwear", "points": 6, "synonyms": ["underwear", "boxers", "briefs"]},
+      {"text": "Ugly sweater", "points": 6, "synonyms": ["ugly sweater", "sweater", "tie", "regift"]},
+      {"text": "Scarf", "points": 4, "synonyms": ["scarf", "gloves", "hat"]}
     ]
   },
   {
     "question": "Name something people stress out about the most during the holidays.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Spending money/Budget", "points": 34, "synonyms": ["money", "budget", "bills", "credit card", "debt", "expensive", "afford"]},
-      {"text": "Buying gifts/Shopping", "points": 24, "synonyms": ["shopping", "gifts", "presents", "crowds", "shipping", "wrapping"]},
-      {"text": "Family drama/Relatives", "points": 18, "synonyms": ["family", "relatives", "in laws", "drama", "fighting", "arguing", "politics"]},
-      {"text": "Cooking/Hosting dinner", "points": 10, "synonyms": ["cooking", "hosting", "cleaning", "food", "baking", "guests"]},
-      {"text": "Holiday travel/Traffic", "points": 8, "synonyms": ["travel", "traffic", "airports", "flights", "driving", "weather"]},
+      {"text": "Spending money", "points": 34, "synonyms": ["money", "budget", "bills", "credit card", "debt", "expensive", "afford"]},
+      {"text": "Buying gifts", "points": 24, "synonyms": ["shopping", "gifts", "presents", "crowds", "shipping", "wrapping"]},
+      {"text": "Family drama", "points": 18, "synonyms": ["family", "relatives", "in laws", "drama", "fighting", "arguing", "politics"]},
+      {"text": "Cooking", "points": 10, "synonyms": ["cooking", "hosting", "cleaning", "food", "baking", "guests"]},
+      {"text": "Holiday travel", "points": 8, "synonyms": ["travel", "traffic", "airports", "flights", "driving", "weather"]},
       {"text": "Gaining weight", "points": 6, "synonyms": ["weight", "eating too much", "diet", "calories", "time", "schedule"]}
     ]
   },
@@ -1854,23 +1943,26 @@ const questionBank = [
     "question": "Name something you're almost guaranteed to find in a Christmas stocking.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Candy/Chocolate", "points": 34, "synonyms": ["candy", "chocolate", "candy cane", "hershey", "reeses", "sweets"]},
-      {"text": "Socks", "points": 22, "synonyms": ["socks", "fuzzy socks", "underwear"]},
-      {"text": "Gift cards/Cash", "points": 16, "synonyms": ["gift card", "gift cards", "money", "cash"]},
+      {"text": "Candy", "points": 30, "synonyms": ["candy", "chocolate", "candy cane", "hershey", "reeses", "sweets"]},
+      {"text": "Socks", "points": 20, "synonyms": ["socks", "fuzzy socks", "underwear"]},
+      {"text": "Gift cards", "points": 14, "synonyms": ["gift card", "gift cards", "amazon card"]},
       {"text": "Scratch-off lottery tickets", "points": 12, "synonyms": ["lottery", "scratch offs", "lotto", "tickets"]},
-      {"text": "Chapstick/Mini toiletries", "points": 10, "synonyms": ["chapstick", "lip balm", "lotion", "toothbrush", "deodorant", "makeup", "toiletries"]},
-      {"text": "An orange/Small toys", "points": 6, "synonyms": ["orange", "tangerine", "fruit", "toys", "coal", "mini liquor", "nip", "keychain"]}
+      {"text": "Chapstick", "points": 8, "synonyms": ["chapstick", "lip balm", "lotion", "toothbrush", "deodorant", "makeup", "toiletries"]},
+      {"text": "Cash", "points": 6, "synonyms": ["money", "cash", "bills"]},
+      {"text": "An orange", "points": 6, "synonyms": ["orange", "tangerine", "fruit"]},
+      {"text": "Small toys", "points": 4, "synonyms": ["toys", "coal", "mini liquor", "nip", "keychain"]}
     ]
   },
   {
     "question": "Name something people do at an office holiday party that they regret the next day.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Drink way too much", "points": 40, "synonyms": ["drunk", "drink", "drinking", "open bar", "wasted", "throwing up", "puking", "hangover"]},
-      {"text": "Flirt/Hook up with a coworker", "points": 22, "synonyms": ["flirt", "hook up", "kiss", "make out", "coworker", "sex", "hit on"]},
+      {"text": "Drink way too much", "points": 38, "synonyms": ["drunk", "drink", "drinking", "open bar", "wasted", "throwing up", "puking", "hangover"]},
+      {"text": "Hook up with a coworker", "points": 20, "synonyms": ["flirt", "hook up", "kiss", "make out", "coworker", "sex", "hit on"]},
       {"text": "Say something stupid to the boss", "points": 16, "synonyms": ["boss", "overshare", "talk trash", "gossip", "curse", "insult", "complain", "quit"]},
-      {"text": "Embarrassing dancing/Karaoke", "points": 10, "synonyms": ["dancing", "dance", "karaoke", "singing", "falling", "table"]},
-      {"text": "Start drama/Argue", "points": 7, "synonyms": ["fight", "argue", "drama", "cry", "crying", "scene"]},
+      {"text": "Embarrassing dancing", "points": 10, "synonyms": ["dancing", "dance", "falling", "dancing on table"]},
+      {"text": "Start drama", "points": 6, "synonyms": ["fight", "argue", "drama", "cry", "crying", "scene"]},
+      {"text": "Karaoke", "points": 5, "synonyms": ["karaoke", "singing", "bad singing"]},
       {"text": "Call out sick the next morning", "points": 5, "synonyms": ["call out", "skip work", "late", "photos", "videos", "steal"]}
     ]
   },
@@ -1878,36 +1970,38 @@ const questionBank = [
     "question": "Name a classic holiday drink.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Eggnog", "points": 36, "synonyms": ["eggnog", "egg nog", "nog"]},
-      {"text": "Hot chocolate/Cocoa", "points": 26, "synonyms": ["hot chocolate", "hot cocoa", "cocoa"]},
+      {"text": "Eggnog", "points": 34, "synonyms": ["eggnog", "egg nog", "nog"]},
+      {"text": "Hot chocolate", "points": 24, "synonyms": ["hot chocolate", "hot cocoa", "cocoa"]},
       {"text": "Apple cider", "points": 14, "synonyms": ["cider", "apple cider", "hot cider"]},
-      {"text": "Mulled/Spiced wine", "points": 10, "synonyms": ["wine", "mulled wine", "spiced wine", "red wine", "sangria"]},
-      {"text": "Peppermint mocha/Latte", "points": 8, "synonyms": ["peppermint mocha", "coffee", "latte", "pumpkin spice", "starbucks"]},
-      {"text": "Champagne/Coquito", "points": 6, "synonyms": ["champagne", "coquito", "hot toddy", "rum", "whiskey", "punch", "wassail"]}
+      {"text": "Mulled wine", "points": 10, "synonyms": ["wine", "mulled wine", "spiced wine", "red wine", "sangria"]},
+      {"text": "Peppermint mocha", "points": 8, "synonyms": ["peppermint mocha", "coffee", "latte", "pumpkin spice", "starbucks"]},
+      {"text": "Champagne", "points": 6, "synonyms": ["champagne", "prosecco", "sparkling wine"]},
+      {"text": "Coquito", "points": 4, "synonyms": ["coquito", "hot toddy", "rum", "whiskey", "punch", "wassail"]}
     ]
   },
   {
     "question": "Name something that can go wrong when putting up Christmas decorations.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Lights are tangled/Burned out", "points": 36, "synonyms": ["lights", "tangled", "burned out", "broken lights", "bulbs", "wont turn on"]},
+      {"text": "Tangled lights", "points": 36, "synonyms": ["lights", "tangled", "burned out", "broken lights", "bulbs", "wont turn on"]},
       {"text": "Tree falls over", "points": 22, "synonyms": ["tree falls", "tree tips", "christmas tree", "stand", "pine needles"]},
-      {"text": "Falling off a ladder/Roof", "points": 16, "synonyms": ["fall", "ladder", "roof", "hurt", "injury", "electrocuted", "shock"]},
+      {"text": "Falling off a ladder", "points": 16, "synonyms": ["fall", "ladder", "roof", "hurt", "injury", "electrocuted", "shock"]},
       {"text": "Breaking a favorite ornament", "points": 12, "synonyms": ["ornament", "broken", "glass", "shatter", "drop"]},
-      {"text": "Pet destroys/Eats them", "points": 8, "synonyms": ["cat", "dog", "pet", "climbs tree", "chews", "knock over"]},
-      {"text": "Blowing a fuse/Circuit", "points": 6, "synonyms": ["fuse", "breaker", "power out", "fire", "short circuit", "argument", "fight"]}
+      {"text": "Pet destroys them", "points": 8, "synonyms": ["cat", "dog", "pet", "climbs tree", "chews", "knock over"]},
+      {"text": "Blowing a fuse", "points": 6, "synonyms": ["fuse", "breaker", "power out", "fire", "short circuit", "argument", "fight"]}
     ]
   },
   {
     "question": "Name a food or treat people only seem to eat around the holidays.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Gingerbread", "points": 30, "synonyms": ["gingerbread", "gingerbread cookies", "gingerbread house"]},
+      {"text": "Gingerbread", "points": 28, "synonyms": ["gingerbread", "gingerbread cookies", "gingerbread house"]},
       {"text": "Candy canes", "points": 22, "synonyms": ["candy cane", "candy canes", "peppermint", "peppermint bark"]},
-      {"text": "Fruitcake", "points": 18, "synonyms": ["fruitcake", "fruit cake", "panettone"]},
-      {"text": "Honey-baked ham/Prime rib", "points": 12, "synonyms": ["ham", "prime rib", "roast", "turkey", "stuffing", "cranberry sauce"]},
-      {"text": "Sugar cookies/Yule log", "points": 10, "synonyms": ["cookies", "christmas cookies", "sugar cookies", "yule log", "fudge"]},
-      {"text": "Pecan/Pumpkin pie", "points": 8, "synonyms": ["pie", "pumpkin pie", "pecan pie", "chestnuts", "tamales", "latkes"]}
+      {"text": "Fruitcake", "points": 16, "synonyms": ["fruitcake", "fruit cake", "panettone"]},
+      {"text": "Honey-baked ham", "points": 12, "synonyms": ["ham", "prime rib", "roast", "turkey", "stuffing", "cranberry sauce"]},
+      {"text": "Sugar cookies", "points": 10, "synonyms": ["cookies", "christmas cookies", "sugar cookies", "yule log", "fudge"]},
+      {"text": "Pumpkin pie", "points": 7, "synonyms": ["pumpkin pie", "pie"]},
+      {"text": "Pecan pie", "points": 5, "synonyms": ["pecan pie", "chestnuts", "tamales", "latkes"]}
     ]
   },
   {
@@ -1917,7 +2011,7 @@ const questionBank = [
       {"text": "He's always watching (Naughty list)", "points": 34, "synonyms": ["watching", "naughty list", "nice list", "elf on the shelf", "sees you", "be good"]},
       {"text": "You'll get coal if you're bad", "points": 24, "synonyms": ["coal", "lump of coal", "no presents", "bad"]},
       {"text": "He comes down the chimney", "points": 16, "synonyms": ["chimney", "fireplace", "magic key"]},
-      {"text": "He eats the cookies/Reindeer eat carrots", "points": 12, "synonyms": ["cookies", "milk", "carrots", "reindeer", "eats"]},
+      {"text": "He eats the cookies", "points": 12, "synonyms": ["cookies", "milk", "carrots", "reindeer", "eats"]},
       {"text": "He visits every house in one night", "points": 8, "synonyms": ["one night", "flying reindeer", "sleigh", "north pole", "elves", "fast"]},
       {"text": "Mall Santa is his 'helper'", "points": 6, "synonyms": ["mall santa", "helper", "real santa", "he made the toys", "go to sleep"]}
     ]
@@ -1928,9 +2022,9 @@ const questionBank = [
     "answers": [
       {"text": "Big-city girl moves to a small town", "points": 32, "synonyms": ["small town", "big city", "moves home", "hometown", "city girl"]},
       {"text": "Snowfall at the exact right moment", "points": 24, "synonyms": ["snow", "snowing", "fake snow", "blizzard", "white christmas"]},
-      {"text": "Saving a local bakery/Tree farm", "points": 18, "synonyms": ["bakery", "tree farm", "inn", "small business", "saving the town", "festival"]},
-      {"text": "A handsome single dad/Lumberjack", "points": 12, "synonyms": ["single dad", "widower", "lumberjack", "flannel", "prince", "childhood crush"]},
-      {"text": "Hot cocoa/Tree decorating montage", "points": 8, "synonyms": ["hot cocoa", "hot chocolate", "decorating", "baking cookies", "ice skating"]},
+      {"text": "Saving a local bakery", "points": 18, "synonyms": ["bakery", "tree farm", "inn", "small business", "saving the town", "festival"]},
+      {"text": "A handsome single dad", "points": 12, "synonyms": ["single dad", "widower", "lumberjack", "flannel", "prince", "childhood crush"]},
+      {"text": "Tree decorating montage", "points": 8, "synonyms": ["hot cocoa", "hot chocolate", "decorating", "baking cookies", "ice skating"]},
       {"text": "A misunderstanding right before the kiss", "points": 6, "synonyms": ["kiss", "misunderstanding", "breakup", "mistletoe", "happy ending", "workaholic boyfriend"]}
     ]
   },
@@ -1941,9 +2035,9 @@ const questionBank = [
       {"text": "Cookies", "points": 44, "synonyms": ["cookies", "chocolate chip", "sugar cookies"]},
       {"text": "Milk", "points": 32, "synonyms": ["milk", "glass of milk", "almond milk"]},
       {"text": "Carrots (for the reindeer)", "points": 12, "synonyms": ["carrots", "reindeer food", "apples", "celery", "oats"]},
-      {"text": "Beer/Whiskey/Alcohol", "points": 6, "synonyms": ["beer", "whiskey", "bourbon", "brandy", "wine", "eggnog", "shot"]},
-      {"text": "A thank-you note/Wish list", "points": 4, "synonyms": ["note", "letter", "card", "list", "drawing"]},
-      {"text": "Mince pies/Candy", "points": 2, "synonyms": ["pie", "candy", "brownies", "cake", "water"]}
+      {"text": "Alcohol", "points": 6, "synonyms": ["beer", "whiskey", "bourbon", "brandy", "wine", "eggnog", "shot"]},
+      {"text": "A thank-you note", "points": 4, "synonyms": ["note", "letter", "card", "list", "drawing"]},
+      {"text": "Mince pies", "points": 2, "synonyms": ["pie", "candy", "brownies", "cake", "water"]}
     ]
   },
   {
@@ -1951,11 +2045,11 @@ const questionBank = [
     "category": "Christmas & Holidays",
     "answers": [
       {"text": "Wrapping last-minute presents", "points": 36, "synonyms": ["wrapping", "wrap gifts", "presents", "gifts", "tape"]},
-      {"text": "Putting out Santa's gifts/Eating the cookies", "points": 24, "synonyms": ["santa", "playing santa", "stuffing stockings", "eating cookies", "elf on the shelf"]},
+      {"text": "Putting out Santa's gifts", "points": 24, "synonyms": ["santa", "playing santa", "stuffing stockings", "eating cookies", "elf on the shelf"]},
       {"text": "Assembling kids' toys", "points": 16, "synonyms": ["assembling", "building toys", "bike", "dollhouse", "instructions", "batteries"]},
-      {"text": "Midnight Mass/Church service", "points": 10, "synonyms": ["church", "midnight mass", "mass", "service", "candlelight"]},
+      {"text": "Midnight Mass", "points": 10, "synonyms": ["church", "midnight mass", "mass", "service", "candlelight"]},
       {"text": "Too excited to sleep", "points": 8, "synonyms": ["excited", "cant sleep", "kids", "waiting for santa"]},
-      {"text": "Drinking/Hanging out with family", "points": 6, "synonyms": ["drinking", "family", "movies", "games", "talking", "party"]}
+      {"text": "Hanging out with family", "points": 6, "synonyms": ["drinking", "family", "movies", "games", "talking", "party"]}
     ]
   },
   {
@@ -1965,7 +2059,7 @@ const questionBank = [
       {"text": "'Happy New Year!'", "points": 38, "synonyms": ["happy new year", "new year"]},
       {"text": "'I'm never drinking again'", "points": 24, "synonyms": ["never drinking again", "hungover", "hangover", "headache", "too much to drink"]},
       {"text": "'New year, new me'", "points": 16, "synonyms": ["new year new me", "new me", "fresh start", "resolutions", "gym"]},
-      {"text": "'I haven't showered/seen you since last year'", "points": 10, "synonyms": ["since last year", "dad joke", "last year"]},
+      {"text": "'I haven't seen you since last year'", "points": 10, "synonyms": ["since last year", "dad joke", "last year"]},
       {"text": "'I can't believe it's already [New Year]'", "points": 7, "synonyms": ["went by fast", "already", "time flies", "2027"]},
       {"text": "'What day is it?'", "points": 5, "synonyms": ["what day is it", "date", "confused", "sleepy", "tired"]}
     ]
@@ -1974,12 +2068,14 @@ const questionBank = [
     "question": "Name a classic White Elephant or Secret Santa gift everyone fights over.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Alcohol/Bottle of liquor or wine", "points": 34, "synonyms": ["alcohol", "wine", "liquor", "tequila", "whiskey", "booze", "beer"]},
-      {"text": "Gift cards/Cash", "points": 24, "synonyms": ["gift card", "gift cards", "cash", "money", "amazon", "starbucks"]},
-      {"text": "Cozy blanket/Heated throw", "points": 16, "synonyms": ["blanket", "throw", "heated blanket", "snuggie", "robe"]},
-      {"text": "Tech gadget/Speaker/AirTag", "points": 12, "synonyms": ["speaker", "bluetooth", "airtag", "charger", "headphones", "tech", "gadget"]},
-      {"text": "Coffee maker/Air fryer/Mug warmer", "points": 8, "synonyms": ["coffee", "air fryer", "mug warmer", "yeti", "stanley", "tumbler"]},
-      {"text": "Lottery scratch-offs/Board game", "points": 6, "synonyms": ["lottery", "scratch offs", "board game", "card game", "candles", "funny gag gift"]}
+      {"text": "Alcohol", "points": 30, "synonyms": ["alcohol", "wine", "liquor", "tequila", "whiskey", "booze", "beer"]},
+      {"text": "Gift cards", "points": 18, "synonyms": ["gift card", "gift cards", "amazon", "starbucks"]},
+      {"text": "Cozy blanket", "points": 14, "synonyms": ["blanket", "throw", "heated blanket", "snuggie", "robe"]},
+      {"text": "Bluetooth speaker", "points": 12, "synonyms": ["speaker", "bluetooth", "airtag", "charger", "headphones", "tech", "gadget"]},
+      {"text": "Cash", "points": 10, "synonyms": ["cash", "money", "bills"]},
+      {"text": "Coffee maker", "points": 6, "synonyms": ["coffee", "air fryer", "mug warmer", "yeti", "stanley", "tumbler"]},
+      {"text": "Lottery scratch-offs", "points": 6, "synonyms": ["lottery", "scratch offs", "lotto"]},
+      {"text": "Board game", "points": 4, "synonyms": ["board game", "card game", "candles", "funny gag gift"]}
     ]
   },
   {
@@ -1987,10 +2083,10 @@ const questionBank = [
     "category": "Christmas & Holidays",
     "answers": [
       {"text": "Shop online from the couch", "points": 36, "synonyms": ["online shopping", "amazon", "cyber monday", "laptop", "phone", "couch"]},
-      {"text": "Wake up early/Wait in long lines", "points": 24, "synonyms": ["wake up early", "lines", "camp out", "crowds", "mall", "walmart", "target", "best buy"]},
-      {"text": "Fight over TVs/Deals", "points": 16, "synonyms": ["fight", "argue", "tv", "deals", "trample", "chaos", "brawl"]},
+      {"text": "Wait in long lines", "points": 24, "synonyms": ["wake up early", "lines", "camp out", "crowds", "mall", "walmart", "target", "best buy"]},
+      {"text": "Fight over deals", "points": 16, "synonyms": ["fight", "argue", "tv", "deals", "trample", "chaos", "brawl"]},
       {"text": "Eat Thanksgiving leftovers", "points": 12, "synonyms": ["leftovers", "eat", "turkey", "sandwich"]},
-      {"text": "Sleep in/Stay home", "points": 7, "synonyms": ["sleep", "stay home", "avoid crowds", "relax"]},
+      {"text": "Sleep in", "points": 7, "synonyms": ["sleep", "stay home", "avoid crowds", "relax"]},
       {"text": "Put up Christmas decorations", "points": 5, "synonyms": ["decorate", "christmas tree", "lights", "music"]}
     ]
   },
@@ -2000,19 +2096,19 @@ const questionBank = [
     "answers": [
       {"text": "Watching the ball drop", "points": 36, "synonyms": ["ball drop", "times square", "countdown", "tv", "ryan seacrest"]},
       {"text": "Kissing someone at midnight", "points": 24, "synonyms": ["kiss", "kissing", "midnight kiss", "smooch"]},
-      {"text": "Drinking champagne/Toasting", "points": 18, "synonyms": ["champagne", "toast", "drinking", "popping bottles", "prosecco"]},
-      {"text": "Setting off fireworks/Noisemakers", "points": 10, "synonyms": ["fireworks", "sparklers", "noisemakers", "confetti", "pots and pans"]},
-      {"text": "Going to a party/Bar", "points": 7, "synonyms": ["party", "club", "bar", "dressing up", "sparkly outfit"]},
-      {"text": "Eating lucky foods (Black-eyed peas/Grapes)", "points": 5, "synonyms": ["grapes", "black eyed peas", "cabbage", "pork", "12 grapes", "auld lang syne"]}
+      {"text": "Drinking champagne", "points": 18, "synonyms": ["champagne", "toast", "drinking", "popping bottles", "prosecco"]},
+      {"text": "Setting off fireworks", "points": 10, "synonyms": ["fireworks", "sparklers", "noisemakers", "confetti", "pots and pans"]},
+      {"text": "Going to a party", "points": 7, "synonyms": ["party", "club", "bar", "dressing up", "sparkly outfit"]},
+      {"text": "Eating lucky foods", "points": 5, "synonyms": ["grapes", "black eyed peas", "cabbage", "pork", "12 grapes", "auld lang syne"]}
     ]
   },
   {
     "question": "Name a reason someone might still have their Christmas tree up in February.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Pure laziness/Procrastination", "points": 44, "synonyms": ["laziness", "lazy", "procrastinating", "too much work", "dont feel like it"]},
-      {"text": "They love the cozy lights/Vibe", "points": 24, "synonyms": ["cozy lights", "lights", "cozy", "vibe", "mood lighting", "pretty"]},
-      {"text": "Too busy/Traveling", "points": 12, "synonyms": ["too busy", "busy", "no time", "traveling", "work", "forgot"]},
+      {"text": "Pure laziness", "points": 44, "synonyms": ["laziness", "lazy", "procrastinating", "too much work", "dont feel like it"]},
+      {"text": "They love the cozy lights", "points": 24, "synonyms": ["cozy lights", "lights", "cozy", "vibe", "mood lighting", "pretty"]},
+      {"text": "Too busy", "points": 12, "synonyms": ["too busy", "busy", "no time", "traveling", "work", "forgot"]},
       {"text": "Nowhere to store it", "points": 10, "synonyms": ["nowhere to store", "storage", "no box", "basement", "attic", "heavy"]},
       {"text": "Waiting for someone else to do it", "points": 10, "synonyms": ["someone else", "spouse", "husband", "wife", "roommate", "partner"]}
     ]
@@ -2021,24 +2117,25 @@ const questionBank = [
     "question": "Name something that gets kids super hyped up during Christmas.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Opening presents/Toys", "points": 42, "synonyms": ["presents", "gifts", "toys", "opening gifts", "santa"]},
-      {"text": "Candy/Cookies/Sugar", "points": 24, "synonyms": ["sugar", "candy", "cookies", "chocolate", "hot cocoa", "gingerbread"]},
-      {"text": "Snow/Snow days", "points": 14, "synonyms": ["snow", "sledding", "snowman", "snowball fight", "snow day"]},
-      {"text": "No school/Winter break", "points": 10, "synonyms": ["no school", "winter break", "vacation", "staying up late"]},
+      {"text": "Opening presents", "points": 42, "synonyms": ["presents", "gifts", "toys", "opening gifts", "santa"]},
+      {"text": "Candy and cookies", "points": 24, "synonyms": ["sugar", "candy", "cookies", "chocolate", "hot cocoa", "gingerbread"]},
+      {"text": "Snow", "points": 14, "synonyms": ["snow", "sledding", "snowman", "snowball fight", "snow day"]},
+      {"text": "No school", "points": 10, "synonyms": ["no school", "winter break", "vacation", "staying up late"]},
       {"text": "Elf on the Shelf", "points": 6, "synonyms": ["elf", "elf on the shelf", "advent calendar"]},
-      {"text": "Christmas lights/Seeing Santa", "points": 4, "synonyms": ["lights", "mall santa", "cousins", "family", "music"]}
+      {"text": "Seeing Santa", "points": 4, "synonyms": ["lights", "mall santa", "cousins", "family", "music"]}
     ]
   },
   {
     "question": "Name a classic Thanksgiving side dish.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Mashed potatoes (and gravy)", "points": 36, "synonyms": ["mashed potatoes", "potatoes", "gravy"]},
-      {"text": "Stuffing/Dressing", "points": 26, "synonyms": ["stuffing", "dressing"]},
+      {"text": "Mashed potatoes (and gravy)", "points": 34, "synonyms": ["mashed potatoes", "potatoes", "gravy"]},
+      {"text": "Stuffing", "points": 24, "synonyms": ["stuffing", "dressing"]},
       {"text": "Mac and cheese", "points": 14, "synonyms": ["mac and cheese", "macaroni", "baked mac"]},
       {"text": "Green bean casserole", "points": 10, "synonyms": ["green beans", "green bean casserole", "veggies"]},
-      {"text": "Sweet potatoes/Yams", "points": 8, "synonyms": ["sweet potatoes", "yams", "marshmallows", "sweet potato casserole"]},
-      {"text": "Cranberry sauce/Dinner rolls", "points": 6, "synonyms": ["cranberry", "cranberry sauce", "rolls", "biscuits", "corn", "cornbread"]}
+      {"text": "Sweet potatoes", "points": 8, "synonyms": ["sweet potatoes", "yams", "marshmallows", "sweet potato casserole"]},
+      {"text": "Cranberry sauce", "points": 5, "synonyms": ["cranberry", "cranberry sauce"]},
+      {"text": "Dinner rolls", "points": 5, "synonyms": ["rolls", "biscuits", "corn", "cornbread"]}
     ]
   },
   {
@@ -2048,9 +2145,9 @@ const questionBank = [
       {"text": "Christmas lights on houses", "points": 42, "synonyms": ["lights", "christmas lights", "icicle lights", "lit up houses"]},
       {"text": "Inflatable yard decorations", "points": 22, "synonyms": ["inflatables", "blow ups", "giant santa", "snowman", "reindeer"]},
       {"text": "Wreaths on front doors", "points": 14, "synonyms": ["wreath", "wreaths", "garland", "bows"]},
-      {"text": "Amazon/Delivery trucks nonstop", "points": 10, "synonyms": ["amazon", "ups", "fedex", "delivery", "boxes", "packages"]},
+      {"text": "Delivery trucks nonstop", "points": 10, "synonyms": ["amazon", "ups", "fedex", "delivery", "boxes", "packages"]},
       {"text": "Christmas trees in front windows", "points": 7, "synonyms": ["trees", "christmas tree", "window", "nativity"]},
-      {"text": "Cars with reindeer antlers/Red noses", "points": 5, "synonyms": ["antlers", "car", "red nose", "snowmen", "carolers"]}
+      {"text": "Cars with reindeer antlers", "points": 5, "synonyms": ["antlers", "car", "red nose", "snowmen", "carolers"]}
     ]
   },
   {
@@ -2058,10 +2155,10 @@ const questionBank = [
     "category": "Christmas & Holidays",
     "answers": [
       {"text": "Missing a loved one who passed away", "points": 34, "synonyms": ["missing someone", "grief", "passed away", "deceased", "empty chair", "memories"]},
-      {"text": "Family fight/Drama", "points": 24, "synonyms": ["fight", "family", "drama", "arguing", "in laws", "yelling"]},
-      {"text": "Overwhelmed/Stressed out", "points": 18, "synonyms": ["stress", "overwhelmed", "tired", "cooking", "hosting", "burnout"]},
+      {"text": "Family fight", "points": 24, "synonyms": ["fight", "family", "drama", "arguing", "in laws", "yelling"]},
+      {"text": "Stressed out", "points": 18, "synonyms": ["stress", "overwhelmed", "tired", "cooking", "hosting", "burnout"]},
       {"text": "Touched by a thoughtful gift", "points": 10, "synonyms": ["happy tears", "thoughtful gift", "sweet gift", "surprise", "proposal"]},
-      {"text": "Being lonely/Away from home", "points": 8, "synonyms": ["lonely", "alone", "homesick", "breakup", "single"]},
+      {"text": "Being lonely", "points": 8, "synonyms": ["lonely", "alone", "homesick", "breakup", "single"]},
       {"text": "Looking at their bank account", "points": 6, "synonyms": ["broke", "money", "bank account", "credit card", "bills", "sad movie"]}
     ]
   },
@@ -2069,36 +2166,40 @@ const questionBank = [
     "question": "Name something people wear on Christmas morning.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Matching family pajamas", "points": 44, "synonyms": ["pajamas", "pjs", "matching pajamas", "onesie", "flannel"]},
-      {"text": "Slippers/Fuzzy socks", "points": 22, "synonyms": ["slippers", "socks", "fuzzy socks", "house shoes"]},
+      {"text": "Matching family pajamas", "points": 40, "synonyms": ["pajamas", "pjs", "matching pajamas", "onesie", "flannel"]},
+      {"text": "Slippers", "points": 18, "synonyms": ["slippers", "house shoes"]},
       {"text": "Bathrobe", "points": 14, "synonyms": ["robe", "bathrobe"]},
       {"text": "Ugly Christmas sweater", "points": 10, "synonyms": ["ugly sweater", "sweater", "christmas shirt"]},
-      {"text": "Santa hat/Reindeer antlers", "points": 6, "synonyms": ["santa hat", "antlers", "headband", "hat"]},
-      {"text": "Sweatpants/Hoodie", "points": 4, "synonyms": ["sweatpants", "sweats", "hoodie", "loungewear", "bedhead"]}
+      {"text": "Fuzzy socks", "points": 8, "synonyms": ["socks", "fuzzy socks"]},
+      {"text": "Santa hat", "points": 6, "synonyms": ["santa hat", "antlers", "headband", "hat"]},
+      {"text": "Sweatpants", "points": 4, "synonyms": ["sweatpants", "sweats", "hoodie", "loungewear", "bedhead"]}
     ]
   },
   {
     "question": "Name an item people always run out of while wrapping Christmas gifts.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Scotch tape", "points": 44, "synonyms": ["tape", "scotch tape", "clear tape"]},
-      {"text": "Wrapping paper", "points": 28, "synonyms": ["wrapping paper", "paper", "gift wrap"]},
-      {"text": "Gift tags/Labels", "points": 12, "synonyms": ["tags", "labels", "to and from", "stickers", "cards"]},
-      {"text": "Gift bags/Tissue paper", "points": 8, "synonyms": ["gift bags", "bags", "tissue paper", "boxes"]},
-      {"text": "Bows/Ribbon", "points": 5, "synonyms": ["bows", "ribbon", "bow"]},
-      {"text": "Patience/Scissors", "points": 3, "synonyms": ["patience", "scissors", "time", "pens"]}
+      {"text": "Scotch tape", "points": 40, "synonyms": ["tape", "scotch tape", "clear tape"]},
+      {"text": "Wrapping paper", "points": 24, "synonyms": ["wrapping paper", "paper", "gift wrap"]},
+      {"text": "Gift tags", "points": 12, "synonyms": ["tags", "labels", "to and from", "stickers", "cards"]},
+      {"text": "Gift bags", "points": 7, "synonyms": ["gift bags", "bags", "boxes"]},
+      {"text": "Tissue paper", "points": 6, "synonyms": ["tissue paper", "tissue"]},
+      {"text": "Bows", "points": 4, "synonyms": ["bows", "bow"]},
+      {"text": "Ribbon", "points": 4, "synonyms": ["ribbon", "string"]},
+      {"text": "Patience", "points": 3, "synonyms": ["patience", "scissors", "time", "pens"]}
     ]
   },
   {
     "question": "Name something adults secretly hope to get for Christmas.",
     "category": "Christmas & Holidays",
     "answers": [
-      {"text": "Cash/Gift cards", "points": 38, "synonyms": ["cash", "money", "gift cards", "visa card", "check"]},
-      {"text": "Paid bills/Rent/Debt relief", "points": 20, "synonyms": ["bills paid", "rent", "mortgage", "debt", "student loans", "car payment"]},
-      {"text": "A vacation/Weekend getaway", "points": 14, "synonyms": ["vacation", "trip", "flight", "hotel", "cruise", "spa day"]},
-      {"text": "Sleep/Peace and quiet", "points": 12, "synonyms": ["sleep", "nap", "peace and quiet", "time off", "alone time", "babysitter"]},
-      {"text": "Nice tech/Electronics", "points": 9, "synonyms": ["tech", "tv", "headphones", "airpods", "ipad", "ps5", "switch"]},
-      {"text": "Good alcohol/Coffee maker", "points": 7, "synonyms": ["alcohol", "wine", "whiskey", "espresso", "coffee", "socks", "kitchen gadget"]}
+      {"text": "Cash", "points": 28, "synonyms": ["cash", "money", "check"]},
+      {"text": "Gift cards", "points": 18, "synonyms": ["gift card", "gift cards", "visa card"]},
+      {"text": "Paid bills", "points": 16, "synonyms": ["bills paid", "rent", "mortgage", "debt", "student loans", "car payment"]},
+      {"text": "A vacation", "points": 14, "synonyms": ["vacation", "trip", "flight", "hotel", "cruise", "spa day"]},
+      {"text": "Peace and quiet", "points": 10, "synonyms": ["sleep", "nap", "peace and quiet", "time off", "alone time", "babysitter"]},
+      {"text": "Electronics", "points": 8, "synonyms": ["tech", "tv", "headphones", "airpods", "ipad", "ps5", "switch"]},
+      {"text": "Good alcohol", "points": 6, "synonyms": ["alcohol", "wine", "whiskey", "espresso", "coffee", "socks", "kitchen gadget"]}
     ]
   }
 ];
