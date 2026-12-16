@@ -1067,6 +1067,14 @@
       color: #fff;
     }
 
+    .cheat-rank {
+      display: inline-block;
+      min-width: 26px;
+      color: #38bdf8;
+      font-weight: 700;
+      margin-right: 4px;
+    }
+
     .cheat-syns {
       font-size: 10.5px;
       font-weight: 600;
@@ -2188,6 +2196,17 @@
     let isMuted = false;
     let masterVolume = 0.5;
 
+    // --- HELPER: FORMAT SYNONYMS (CAPITALIZE FIRST LETTER) ---
+    function formatSynonymsList(ans) {
+      return (ans.synonyms || ans.keywords || [])
+        .map(s => {
+          const trimmed = String(s).trim();
+          return trimmed ? trimmed.charAt(0).toUpperCase() + trimmed.slice(1) : '';
+        })
+        .filter(Boolean)
+        .join(', ');
+    }
+
     // --- AUTO-ESCALATING MULTIPLIER ---
     function getDefaultRoundMultiplier(roundIdx, totalRounds) {
       if (totalRounds <= 2) return 1;
@@ -2218,10 +2237,10 @@
       const drawer = document.getElementById('qaPeekDrawer');
       if (!drawer) return;
       drawer.innerHTML = currentAnswers.map((ans, idx) => {
-        const syns = (ans.synonyms || ans.keywords || []).join(', ');
+        const syns = formatSynonymsList(ans);
         return `
           <div class="qa-peek-row">
-            <div class="qa-peek-main">#${idx + 1} ${ans.text} <span>(${ans.points} pts)</span></div>
+            <div class="qa-peek-main"><span class="cheat-rank">#${idx + 1}</span>${ans.text} <span>(${ans.points} pts)</span></div>
             <div class="qa-peek-syns">Synonyms: ${syns || '(none)'}</div>
           </div>
         `;
@@ -3385,10 +3404,10 @@
         const btn = document.createElement('button');
         btn.className = `cheat-btn ${ans.revealed ? 'revealed' : ''}`;
         btn.disabled = !!ans.revealed;
-        const syns = (ans.synonyms || ans.keywords || []).join(', ');
+        const syns = formatSynonymsList(ans);
         btn.innerHTML = `
           <span class="cheat-info">
-            <span class="cheat-text">#${idx + 1} ${ans.text}</span>
+            <span class="cheat-text"><span class="cheat-rank">#${idx + 1}</span>${ans.text}</span>
             ${syns ? `<span class="cheat-syns">${syns}</span>` : ''}
           </span>
           <span class="cheat-pts">${ans.points}</span>
