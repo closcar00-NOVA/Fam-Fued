@@ -1,4 +1,4 @@
-// Complete 175-question bank (1-50 Adult, 51-100 Everyday Classics, 101-125 Hypotheticals & Chaos, 126-150 Modern Life & Pet Peeves, 151-175 Christmas & Holidays)
+// Complete 262-question bank (1-50 Adult, 51-100 Everyday Classics, 101-125 Hypotheticals & Chaos, 126-150 Modern Life & Pet Peeves, 151-175 Christmas & Holidays, 176-262 Real Family Feud)
 const questionBank = [
 {
     "question": "Name a reason someone might secretly check their partner's phone.",
@@ -2200,6 +2200,1052 @@ const questionBank = [
       {"text": "Peace and quiet", "points": 10, "synonyms": ["sleep", "nap", "peace and quiet", "time off", "alone time", "babysitter"]},
       {"text": "Electronics", "points": 8, "synonyms": ["tech", "tv", "headphones", "airpods", "ipad", "ps5", "switch"]},
       {"text": "Good alcohol", "points": 6, "synonyms": ["alcohol", "wine", "whiskey", "espresso", "coffee", "socks", "kitchen gadget"]}
+    ]
+  },
+// === 176-217: Real Family Feud (Batch 1 of 2) ===
+  {
+    "question": "Name an occupation that would never drive a small car.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Bus driver", "points": 37, "synonyms": ["bus driver", "school bus", "city bus"]},
+      {"text": "Trucker", "points": 36, "synonyms": ["trucker", "truck driver", "semi driver", "big rig"]},
+      {"text": "Limo driver", "points": 14, "synonyms": ["limo driver", "chauffeur", "limousine"]},
+      {"text": "Firefighter", "points": 5, "synonyms": ["fireman", "firefighter", "fire truck"]},
+      {"text": "Postal worker", "points": 4, "synonyms": ["postal delivery", "mailman", "mail carrier", "usps", "ups"]},
+      {"text": "Construction worker", "points": 4, "synonyms": ["construction", "contractor", "builder", "pickup truck"]}
+    ]
+  },
+  {
+    "question": "Name a skill that a person's resume might claim they're better at than they really are.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Typing", "points": 32, "synonyms": ["typing", "wpm", "computer skills", "excel"]},
+      {"text": "Working hard", "points": 26, "synonyms": ["working hard", "hard worker", "work ethic", "multitasking"]},
+      {"text": "Communication", "points": 23, "synonyms": ["communication", "public speaking", "people skills", "writing"]},
+      {"text": "Sales", "points": 7, "synonyms": ["sales", "selling", "marketing"]},
+      {"text": "Customer service", "points": 6, "synonyms": ["customer service", "helping customers", "support"]},
+      {"text": "Foreign language", "points": 6, "synonyms": ["foreign language", "spanish", "french", "bilingual", "languages"]}
+    ]
+  },
+  {
+    "question": "Name a Christmas show that is on TV every year.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Rudolph the Red-Nosed Reindeer", "points": 33, "synonyms": ["rudolph", "red nosed reindeer"]},
+      {"text": "A Christmas Story", "points": 20, "synonyms": ["christmas story", "ralphie", "bb gun"]},
+      {"text": "Frosty the Snowman", "points": 16, "synonyms": ["frosty", "snowman"]},
+      {"text": "How the Grinch Stole Christmas", "points": 14, "synonyms": ["grinch", "the grinch"]},
+      {"text": "It's a Wonderful Life", "points": 13, "synonyms": ["wonderful life", "a wonderful life", "george bailey"]},
+      {"text": "Home Alone", "points": 4, "synonyms": ["home alone", "kevin"]}
+    ]
+  },
+  {
+    "question": "Name something specific a student might do in order to become the teacher's pet.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Bring an apple", "points": 46, "synonyms": ["apple", "bring an apple", "give gifts", "snacks"]},
+      {"text": "Get good grades", "points": 23, "synonyms": ["good grades", "study", "straight as", "homework"]},
+      {"text": "Brown-nose", "points": 11, "synonyms": ["brown nose", "suck up", "compliment", "flatter"]},
+      {"text": "Do extra credit work", "points": 10, "synonyms": ["extra credit", "stay after class", "volunteer"]},
+      {"text": "Raise their hand often", "points": 5, "synonyms": ["raise hand", "answer questions", "participate"]},
+      {"text": "Sit in front", "points": 5, "synonyms": ["sit in front", "front row", "pay attention"]}
+    ]
+  },
+  {
+    "question": "What time is the earliest you're willing to get up on a Saturday?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "10:00 AM", "points": 36, "synonyms": ["10", "10am", "ten", "10 oclock"]},
+      {"text": "8:00 AM", "points": 34, "synonyms": ["8", "8am", "eight", "8 oclock"]},
+      {"text": "9:00 AM", "points": 14, "synonyms": ["9", "9am", "nine", "9 oclock"]},
+      {"text": "11:00 AM", "points": 7, "synonyms": ["11", "11am", "eleven", "11 oclock"]},
+      {"text": "Noon", "points": 5, "synonyms": ["noon", "12", "12pm", "twelve"]},
+      {"text": "7:00 AM", "points": 4, "synonyms": ["7", "7am", "seven", "7 oclock"]}
+    ]
+  },
+  {
+    "question": "At what place would you not want to be seated next to someone with an annoying laugh?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Movie theater", "points": 40, "synonyms": ["movies", "movie theater", "cinema"]},
+      {"text": "Airplane", "points": 28, "synonyms": ["airplane", "plane", "flight"]},
+      {"text": "Church", "points": 14, "synonyms": ["church", "funeral", "service"]},
+      {"text": "Comedy club", "points": 8, "synonyms": ["comedy club", "comedy show", "standup"]},
+      {"text": "Restaurant", "points": 5, "synonyms": ["restaurant", "dinner", "cafe"]},
+      {"text": "Bus", "points": 5, "synonyms": ["bus", "train", "subway"]}
+    ]
+  },
+  {
+    "question": "Name something a child might carry along everywhere.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Blanket", "points": 28, "synonyms": ["blanket", "blankie", "security blanket"]},
+      {"text": "Toy", "points": 27, "synonyms": ["toy", "action figure", "truck", "stuffed animal"]},
+      {"text": "Teddy bear", "points": 22, "synonyms": ["teddy bear", "bear", "teddy"]},
+      {"text": "Doll", "points": 15, "synonyms": ["doll", "barbie", "baby doll"]},
+      {"text": "Bottle", "points": 5, "synonyms": ["bottle", "sippy cup", "milk"]},
+      {"text": "Pacifier", "points": 3, "synonyms": ["pacifier", "binky", "paci"]}
+    ]
+  },
+  {
+    "question": "Which former President would look funny wearing a dress?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "George W. Bush", "points": 36, "synonyms": ["george bush", "bush", "george w bush"]},
+      {"text": "Bill Clinton", "points": 24, "synonyms": ["bill clinton", "william clinton", "clinton"]},
+      {"text": "Abraham Lincoln", "points": 20, "synonyms": ["abe lincoln", "lincoln", "abraham lincoln"]},
+      {"text": "Richard Nixon", "points": 12, "synonyms": ["nixon", "richard nixon"]},
+      {"text": "George Washington", "points": 5, "synonyms": ["washington", "george washington"]},
+      {"text": "Ronald Reagan", "points": 3, "synonyms": ["reagan", "ronald reagan"]}
+    ]
+  },
+  {
+    "question": "What kind of gift would you get somebody who spends a lot of time at the beach?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Beach towel", "points": 46, "synonyms": ["towel", "beach towel"]},
+      {"text": "Bathing suit", "points": 18, "synonyms": ["bathing suit", "swimsuit", "bikini", "swim trunks"]},
+      {"text": "Sunscreen", "points": 10, "synonyms": ["sunscreen", "sunblock", "tanning lotion", "spf"]},
+      {"text": "Umbrella", "points": 10, "synonyms": ["umbrella", "beach umbrella", "shade"]},
+      {"text": "Sunglasses", "points": 9, "synonyms": ["sunglasses", "shades"]},
+      {"text": "Beach chair", "points": 7, "synonyms": ["beach chair", "chair", "lounge chair"]}
+    ]
+  },
+  {
+    "question": "Name something millionaires might shop for just for fun.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Cars", "points": 72, "synonyms": ["cars", "sports car", "luxury car", "ferrari", "lambo"]},
+      {"text": "Clothes", "points": 10, "synonyms": ["clothes", "designer clothes", "shoes", "handbags"]},
+      {"text": "Houses", "points": 9, "synonyms": ["houses", "mansions", "real estate", "vacation home"]},
+      {"text": "Jewelry", "points": 3, "synonyms": ["jewelry", "diamonds", "watches", "rolex"]},
+      {"text": "Plane", "points": 3, "synonyms": ["plane", "private jet", "jet"]},
+      {"text": "Boat", "points": 3, "synonyms": ["boat", "yacht"]}
+    ]
+  },
+  {
+    "question": "Name an item stores probably have a hard time selling after Christmas.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Christmas trees", "points": 43, "synonyms": ["trees", "christmas tree", "fake tree"]},
+      {"text": "Ornaments", "points": 22, "synonyms": ["ornaments", "decorations", "tinsel"]},
+      {"text": "Toys", "points": 13, "synonyms": ["toys", "games", "gifts"]},
+      {"text": "Christmas lights", "points": 9, "synonyms": ["lights", "christmas lights", "string lights"]},
+      {"text": "Wrapping paper", "points": 8, "synonyms": ["wrapping paper", "gift wrap", "bows", "gift bags"]},
+      {"text": "Christmas cards", "points": 5, "synonyms": ["christmas cards", "cards", "holiday cards"]}
+    ]
+  },
+  {
+    "question": "Name something you do in front of a mirror you wouldn't want anyone to see.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Pop a zit", "points": 29, "synonyms": ["pop a zit", "pop pimples", "pimple", "zit", "pick face"]},
+      {"text": "Look at your body", "points": 19, "synonyms": ["look at body", "flex", "check out body", "admire self"]},
+      {"text": "Dance", "points": 16, "synonyms": ["dance", "dancing", "sing", "lip sync"]},
+      {"text": "Undress", "points": 12, "synonyms": ["undress", "naked", "strip", "change clothes"]},
+      {"text": "Pluck eyebrows", "points": 12, "synonyms": ["pluck eyebrows", "eyebrows", "tweezing"]},
+      {"text": "Clip nose hairs", "points": 12, "synonyms": ["nose hairs", "trim nose hair", "pick nose"]}
+    ]
+  },
+  {
+    "question": "Name something that you can tell is fake in a cheesy movie.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Blood", "points": 52, "synonyms": ["blood", "fake blood", "gore", "ketchup"]},
+      {"text": "Love scenes", "points": 14, "synonyms": ["love scenes", "kissing", "romance", "sex scenes"]},
+      {"text": "Scenery", "points": 13, "synonyms": ["scenery", "background", "green screen", "sets", "props"]},
+      {"text": "Acting", "points": 10, "synonyms": ["acting", "crying", "accents", "dialogue"]},
+      {"text": "Monsters", "points": 6, "synonyms": ["monsters", "aliens", "costumes", "cgi", "special effects"]},
+      {"text": "Fight scenes", "points": 5, "synonyms": ["fight scenes", "fighting", "punches", "stunts"]}
+    ]
+  },
+  {
+    "question": "Name something you're likely to find at a fall harvest fair.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Pumpkins", "points": 40, "synonyms": ["pumpkins", "jack o lantern", "gourds"]},
+      {"text": "Corn", "points": 21, "synonyms": ["corn", "corn maze", "kettle corn", "corn stalks"]},
+      {"text": "Leaves", "points": 19, "synonyms": ["leaves", "fall leaves", "autumn leaves"]},
+      {"text": "Apples", "points": 12, "synonyms": ["apples", "apple cider", "caramel apples"]},
+      {"text": "People", "points": 5, "synonyms": ["people", "crowds", "families", "farmers"]},
+      {"text": "Hay rides", "points": 3, "synonyms": ["hay rides", "hayride", "tractor", "hay"]}
+    ]
+  },
+  {
+    "question": "Name a fear parents have for their child when she moves out of the house.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Money", "points": 36, "synonyms": ["money", "broke", "bills", "rent", "finances"]},
+      {"text": "Drugs", "points": 23, "synonyms": ["drugs", "alcohol", "partying", "bad crowd"]},
+      {"text": "Death", "points": 14, "synonyms": ["death", "dying", "accident", "murder"]},
+      {"text": "Safety", "points": 12, "synonyms": ["safety", "getting hurt", "crime", "danger", "robbery"]},
+      {"text": "Coming back", "points": 10, "synonyms": ["coming back", "moving back", "failing"]},
+      {"text": "Being lonely", "points": 5, "synonyms": ["lonely", "homesick", "alone", "sad"]}
+    ]
+  },
+  {
+    "question": "When sitting close to a date, what clue might they give that they like you?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Holds your hand", "points": 29, "synonyms": ["holds hand", "holding hands", "touch hand"]},
+      {"text": "Kisses you", "points": 25, "synonyms": ["kiss", "kisses you", "kissing", "peck"]},
+      {"text": "Smiling", "points": 21, "synonyms": ["smiling", "smile", "laughing", "giggling"]},
+      {"text": "Puts arm around you", "points": 13, "synonyms": ["arm around you", "hug", "cuddle"]},
+      {"text": "Moves closer", "points": 7, "synonyms": ["move closer", "lean in", "scoot closer"]},
+      {"text": "Looking at you", "points": 5, "synonyms": ["looking at you", "eye contact", "staring"]}
+    ]
+  },
+  {
+    "question": "Name an instance when you fake a smile.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Having a photo taken", "points": 37, "synonyms": ["photo", "picture", "camera", "cheese"]},
+      {"text": "Hearing a bad joke", "points": 19, "synonyms": ["bad joke", "unfunny joke", "joke"]},
+      {"text": "Job interview", "points": 14, "synonyms": ["job interview", "interview", "boss", "work"]},
+      {"text": "When you're upset", "points": 13, "synonyms": ["upset", "sad", "mad", "angry", "bad mood"]},
+      {"text": "Meeting new people", "points": 13, "synonyms": ["meeting people", "strangers", "in laws", "greeting"]},
+      {"text": "When you're nervous", "points": 4, "synonyms": ["nervous", "awkward", "uncomfortable"]}
+    ]
+  },
+  {
+    "question": "Name a sign you're at a really cheap birthday party.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "No cake", "points": 37, "synonyms": ["no cake", "cupcakes", "cheap cake"]},
+      {"text": "No food", "points": 28, "synonyms": ["no food", "bad food", "no snacks", "water only"]},
+      {"text": "No decorations", "points": 12, "synonyms": ["no decorations", "no balloons", "no streamers"]},
+      {"text": "No party favors", "points": 10, "synonyms": ["no favors", "no goodie bags", "no gifts"]},
+      {"text": "No presents", "points": 8, "synonyms": ["no presents", "cheap gifts"]},
+      {"text": "No cards", "points": 5, "synonyms": ["no cards", "no invitations"]}
+    ]
+  },
+  {
+    "question": "Name something that young children memorize.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "The alphabet", "points": 66, "synonyms": ["alphabet", "abcs", "abc"]},
+      {"text": "How to spell their name", "points": 14, "synonyms": ["spell name", "their name", "name"]},
+      {"text": "Phone number", "points": 9, "synonyms": ["phone number", "911", "parents number"]},
+      {"text": "Home address", "points": 4, "synonyms": ["address", "where they live"]},
+      {"text": "Nursery rhymes", "points": 4, "synonyms": ["nursery rhymes", "songs", "poems", "lullabies"]},
+      {"text": "Pledge of Allegiance", "points": 3, "synonyms": ["pledge of allegiance", "pledge", "prayers"]}
+    ]
+  },
+  {
+    "question": "Name something a hobo does to pass his time while ridin' the rails.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Sleep", "points": 36, "synonyms": ["sleep", "nap", "rest"]},
+      {"text": "Sing", "points": 26, "synonyms": ["sing", "singing", "play harmonica", "play guitar", "whistle"]},
+      {"text": "Drink alcohol", "points": 21, "synonyms": ["drink", "alcohol", "booze", "whiskey", "beer"]},
+      {"text": "Eat", "points": 8, "synonyms": ["eat", "beans", "food", "cook"]},
+      {"text": "Talk", "points": 6, "synonyms": ["talk", "tell stories", "chat"]},
+      {"text": "Read", "points": 3, "synonyms": ["read", "newspaper", "book"]}
+    ]
+  },
+  {
+    "question": "Other than acting, name a profession that celebrity actors might take up.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Singing", "points": 63, "synonyms": ["singing", "singer", "musician", "music"]},
+      {"text": "Directing", "points": 11, "synonyms": ["directing", "director", "producing", "producer"]},
+      {"text": "Modeling", "points": 10, "synonyms": ["modeling", "model"]},
+      {"text": "Fashion design", "points": 10, "synonyms": ["fashion", "fashion design", "clothing line", "designer"]},
+      {"text": "Politics", "points": 3, "synonyms": ["politics", "politician", "governor", "mayor"]},
+      {"text": "Spokesperson", "points": 3, "synonyms": ["spokesperson", "commercials", "endorsements", "advertising"]}
+    ]
+  },
+  {
+    "question": "What might a rock star do at a concert hall that prevents him from getting hired again?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Trash the place", "points": 33, "synonyms": ["trash the place", "destroy", "break things", "smash guitar", "vandalize"]},
+      {"text": "Drink too much", "points": 31, "synonyms": ["drink too much", "get drunk", "wasted", "pass out", "drugs"]},
+      {"text": "Swear", "points": 20, "synonyms": ["swear", "curse", "cuss", "profanity"]},
+      {"text": "Strip", "points": 7, "synonyms": ["strip", "get naked", "flash", "nudity"]},
+      {"text": "Not show up", "points": 5, "synonyms": ["not show up", "no show", "cancel", "late"]},
+      {"text": "Start a fire", "points": 4, "synonyms": ["start a fire", "fire", "pyrotechnics", "burn"]}
+    ]
+  },
+  {
+    "question": "Name something you should never wear as the guest at someone's wedding.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "White dress", "points": 32, "synonyms": ["white dress", "white", "wedding dress"]},
+      {"text": "All black", "points": 28, "synonyms": ["all black", "black", "funeral clothes"]},
+      {"text": "Shorts", "points": 17, "synonyms": ["shorts", "cutoffs"]},
+      {"text": "Jeans", "points": 14, "synonyms": ["jeans", "denim"]},
+      {"text": "Cap", "points": 6, "synonyms": ["cap", "hat", "baseball cap"]},
+      {"text": "T-shirt", "points": 3, "synonyms": ["t-shirt", "tshirt", "tee", "tank top"]}
+    ]
+  },
+  {
+    "question": "Name something men in fairy tales fight against that real men don't.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Dragon", "points": 47, "synonyms": ["dragon", "dragons"]},
+      {"text": "Ogre", "points": 24, "synonyms": ["ogre", "ogres", "shrek", "giant"]},
+      {"text": "Witch", "points": 13, "synonyms": ["witch", "witches", "wizard"]},
+      {"text": "Monster", "points": 8, "synonyms": ["monster", "monsters"]},
+      {"text": "Beast", "points": 5, "synonyms": ["beast", "beasts"]},
+      {"text": "Troll", "points": 3, "synonyms": ["troll", "trolls", "goblin"]}
+    ]
+  },
+  {
+    "question": "Name a movie or TV show that has the word 'Diary' or 'Diaries' in the title.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Diary of a Mad Black Woman", "points": 30, "synonyms": ["mad black woman", "diary of a mad black woman", "madea"]},
+      {"text": "The Diary of Anne Frank", "points": 27, "synonyms": ["anne frank", "diary of anne frank"]},
+      {"text": "The Princess Diaries", "points": 20, "synonyms": ["princess diaries", "the princess diaries"]},
+      {"text": "Bridget Jones's Diary", "points": 9, "synonyms": ["bridget jones", "bridget joness diary"]},
+      {"text": "Diary of a Wimpy Kid", "points": 8, "synonyms": ["wimpy kid", "diary of a wimpy kid"]},
+      {"text": "The Vampire Diaries", "points": 6, "synonyms": ["vampire diaries", "the vampire diaries"]}
+    ]
+  },
+  {
+    "question": "We asked 100 married people: After how many dates did you know your partner was the one?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "3", "points": 24, "synonyms": ["3", "three", "third"]},
+      {"text": "5", "points": 21, "synonyms": ["5", "five", "fifth"]},
+      {"text": "1", "points": 18, "synonyms": ["1", "one", "first"]},
+      {"text": "2", "points": 17, "synonyms": ["2", "two", "second"]},
+      {"text": "10", "points": 15, "synonyms": ["10", "ten", "tenth"]},
+      {"text": "4", "points": 5, "synonyms": ["4", "four", "fourth"]}
+    ]
+  },
+  {
+    "question": "Name a job where it would be okay to yell at work.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Construction worker", "points": 44, "synonyms": ["construction", "contractor", "foreman"]},
+      {"text": "Sports coach", "points": 32, "synonyms": ["sports", "coach", "referee", "umpire", "trainer"]},
+      {"text": "Teacher", "points": 8, "synonyms": ["teacher", "principal", "gym teacher"]},
+      {"text": "Police officer", "points": 6, "synonyms": ["police", "cop", "drill sergeant", "military"]},
+      {"text": "Stockbroker", "points": 6, "synonyms": ["stock broker", "stockbroker", "wall street", "trader"]},
+      {"text": "Auctioneer", "points": 4, "synonyms": ["auctioneer", "vendor"]}
+    ]
+  },
+  {
+    "question": "Name a sport in which participants use a specific kind of headwear.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Football", "points": 39, "synonyms": ["football", "football helmet"]},
+      {"text": "Hockey", "points": 20, "synonyms": ["hockey", "ice hockey"]},
+      {"text": "Baseball", "points": 20, "synonyms": ["baseball", "softball", "batting helmet"]},
+      {"text": "Swimming", "points": 11, "synonyms": ["swimming", "swim cap", "water polo"]},
+      {"text": "Wrestling", "points": 5, "synonyms": ["wrestling", "headgear"]},
+      {"text": "Boxing", "points": 5, "synonyms": ["boxing", "boxer"]}
+    ]
+  },
+  {
+    "question": "What do people do that could get them kicked out of a museum?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Touch the art", "points": 37, "synonyms": ["touch the art", "touch", "touching"]},
+      {"text": "Run", "points": 17, "synonyms": ["run", "running", "horseplay"]},
+      {"text": "Steal", "points": 16, "synonyms": ["steal", "stealing", "theft"]},
+      {"text": "Yell", "points": 13, "synonyms": ["yell", "loud", "screaming", "talking loud"]},
+      {"text": "Bring food in", "points": 11, "synonyms": ["food", "eat", "drink", "snacks"]},
+      {"text": "Break something", "points": 6, "synonyms": ["break something", "vandalize", "damage", "flash photography"]}
+    ]
+  },
+  {
+    "question": "Name something that often has magical powers in fairy tales.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Wand", "points": 35, "synonyms": ["wand", "magic wand"]},
+      {"text": "Witch", "points": 25, "synonyms": ["witch", "evil queen"]},
+      {"text": "Fairy godmother", "points": 19, "synonyms": ["fairy godmother", "fairy"]},
+      {"text": "Wizard", "points": 13, "synonyms": ["wizard", "sorcerer", "merlin"]},
+      {"text": "Fairy dust", "points": 4, "synonyms": ["fairy dust", "pixie dust", "magic dust"]},
+      {"text": "Broom", "points": 4, "synonyms": ["broom", "broomstick", "mirror", "lamp"]}
+    ]
+  },
+  {
+    "question": "Name something that it's hard to do while listening to music.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Read", "points": 31, "synonyms": ["read", "reading", "book"]},
+      {"text": "Have a conversation", "points": 28, "synonyms": ["conversation", "talk", "talking", "listen to someone"]},
+      {"text": "Watch TV", "points": 19, "synonyms": ["watch tv", "tv", "watch a movie"]},
+      {"text": "Study", "points": 12, "synonyms": ["study", "studying", "homework"]},
+      {"text": "Fall asleep", "points": 7, "synonyms": ["sleep", "fall asleep", "nap"]},
+      {"text": "Concentrate", "points": 3, "synonyms": ["concentrate", "focus", "think"]}
+    ]
+  },
+  {
+    "question": "Name an expression that ends with the word 'House.'",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Full house", "points": 27, "synonyms": ["full house", "fullhouse"]},
+      {"text": "White House", "points": 27, "synonyms": ["white house", "whitehouse"]},
+      {"text": "Brick house", "points": 16, "synonyms": ["brick house", "brickhouse"]},
+      {"text": "Outhouse", "points": 14, "synonyms": ["outhouse", "out house"]},
+      {"text": "Open house", "points": 9, "synonyms": ["open house", "openhouse"]},
+      {"text": "Crack house", "points": 7, "synonyms": ["crack house", "crackhouse", "dog house"]}
+    ]
+  },
+  {
+    "question": "Aside from animals, name something people hunt for.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Bargains", "points": 40, "synonyms": ["bargains", "deals", "sales", "coupons"]},
+      {"text": "Treasure", "points": 17, "synonyms": ["treasure", "gold", "buried treasure"]},
+      {"text": "Easter eggs", "points": 15, "synonyms": ["easter eggs", "eggs"]},
+      {"text": "Lost keys", "points": 12, "synonyms": ["keys", "lost keys", "missing items"]},
+      {"text": "A job", "points": 9, "synonyms": ["job", "work", "house", "apartment"]},
+      {"text": "Dates", "points": 7, "synonyms": ["dates", "love", "boyfriend", "girlfriend", "partner"]}
+    ]
+  },
+  {
+    "question": "Name something a celebrity hopes won't happen while on stage to accept an award.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Fall", "points": 48, "synonyms": ["fall", "trip", "stumble"]},
+      {"text": "Forget their speech", "points": 25, "synonyms": ["forget speech", "forget names", "blank out"]},
+      {"text": "Lose their voice", "points": 12, "synonyms": ["lose voice", "voice cracks", "choke up"]},
+      {"text": "Faint", "points": 7, "synonyms": ["faint", "pass out"]},
+      {"text": "Cry", "points": 5, "synonyms": ["cry", "crying", "sob"]},
+      {"text": "Drop the award", "points": 3, "synonyms": ["drop award", "break award", "wardrobe malfunction"]}
+    ]
+  },
+  {
+    "question": "Name something you do in a booth.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Kiss", "points": 21, "synonyms": ["kiss", "kissing", "make out"]},
+      {"text": "Talk on the phone", "points": 20, "synonyms": ["phone", "talk on phone", "phone booth", "call"]},
+      {"text": "Have a picture taken", "points": 19, "synonyms": ["picture", "photo", "photo booth"]},
+      {"text": "Vote", "points": 18, "synonyms": ["vote", "voting", "voting booth"]},
+      {"text": "Sell tickets", "points": 15, "synonyms": ["sell tickets", "tickets", "pay toll", "toll booth"]},
+      {"text": "Eat", "points": 7, "synonyms": ["eat", "dinner", "restaurant"]}
+    ]
+  },
+  {
+    "question": "Name something you often feel sleepy while doing.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Reading", "points": 49, "synonyms": ["reading", "read", "book"]},
+      {"text": "Driving", "points": 28, "synonyms": ["driving", "drive", "road trip"]},
+      {"text": "Watching TV", "points": 10, "synonyms": ["watching tv", "tv", "movie"]},
+      {"text": "Working", "points": 6, "synonyms": ["working", "work", "meetings", "desk"]},
+      {"text": "Homework", "points": 4, "synonyms": ["homework", "studying", "class"]},
+      {"text": "Eating", "points": 3, "synonyms": ["eating", "after eating", "big meal"]}
+    ]
+  },
+  {
+    "question": "Name a reason your bathroom is better than an outhouse.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Running water", "points": 26, "synonyms": ["running water", "water", "sink", "shower"]},
+      {"text": "Cleaner", "points": 22, "synonyms": ["cleaner", "clean", "no bugs", "sanitary"]},
+      {"text": "It's inside", "points": 17, "synonyms": ["inside", "indoors", "closer"]},
+      {"text": "No smell", "points": 13, "synonyms": ["no smell", "smells better", "less stink"]},
+      {"text": "Heated", "points": 13, "synonyms": ["heated", "warm", "ac", "air conditioning"]},
+      {"text": "Flush toilet", "points": 9, "synonyms": ["flush toilet", "flushes", "plumbing"]}
+    ]
+  },
+  {
+    "question": "Name a job where employees must get tired arms.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Construction worker", "points": 32, "synonyms": ["construction", "carpenter", "builder"]},
+      {"text": "Movers", "points": 26, "synonyms": ["movers", "moving", "lifting"]},
+      {"text": "Parcel delivery", "points": 20, "synonyms": ["parcel delivery", "ups", "fedex", "delivery driver", "mailman"]},
+      {"text": "Hairdresser", "points": 13, "synonyms": ["hairdresser", "barber", "hair stylist"]},
+      {"text": "Traffic cop", "points": 5, "synonyms": ["traffic cop", "crossing guard", "police"]},
+      {"text": "Food server", "points": 4, "synonyms": ["food server", "waiter", "waitress", "server"]}
+    ]
+  },
+  {
+    "question": "Name a specific food that someone with high cholesterol might give up.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Eggs", "points": 37, "synonyms": ["eggs", "egg yolks"]},
+      {"text": "Butter", "points": 15, "synonyms": ["butter", "margarine", "dairy"]},
+      {"text": "Bacon", "points": 15, "synonyms": ["bacon", "pork", "sausage"]},
+      {"text": "Fried chicken", "points": 12, "synonyms": ["fried chicken", "fried food", "fast food"]},
+      {"text": "Pizza", "points": 11, "synonyms": ["pizza", "cheese"]},
+      {"text": "French fries", "points": 10, "synonyms": ["french fries", "fries", "red meat", "steak"]}
+    ]
+  },
+  {
+    "question": "Name a way you might be able to tell your baby is really an alien.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Strange appearance", "points": 32, "synonyms": ["strange appearance", "green skin", "looks weird", "big head"]},
+      {"text": "Weird eyes", "points": 30, "synonyms": ["weird eyes", "big eyes", "black eyes", "three eyes"]},
+      {"text": "Large ears", "points": 12, "synonyms": ["large ears", "pointy ears", "big ears"]},
+      {"text": "Antennas", "points": 10, "synonyms": ["antennas", "antennae"]},
+      {"text": "Strange speech", "points": 10, "synonyms": ["speech", "talking early", "weird noises", "alien language"]},
+      {"text": "He can fly", "points": 6, "synonyms": ["fly", "flying", "floats", "levitates"]}
+    ]
+  },
+  {
+    "question": "What might somebody do that would annoy fellow theater-goers at a play?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Talk loudly", "points": 82, "synonyms": ["talk loudly", "talking", "whispering", "chatting"]},
+      {"text": "Use their phone", "points": 6, "synonyms": ["phone", "use phone", "ringing", "texting"]},
+      {"text": "Cough", "points": 3, "synonyms": ["cough", "coughing", "sneeze"]},
+      {"text": "Laugh loudly", "points": 3, "synonyms": ["laugh", "laughing", "annoying laugh"]},
+      {"text": "Snore", "points": 3, "synonyms": ["snore", "snoring", "sleeping"]},
+      {"text": "Heckle", "points": 3, "synonyms": ["heckle", "yell", "boo", "eating"]}
+    ]
+  },
+  {
+    "question": "Name a popular pickup line.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Do I know you?", "points": 36, "synonyms": ["do i know you", "havent we met"]},
+      {"text": "Hey baby", "points": 30, "synonyms": ["hey baby", "hey gorgeous", "hey sexy"]},
+      {"text": "What's your sign?", "points": 13, "synonyms": ["whats your sign", "your sign", "astrology"]},
+      {"text": "Did it hurt when you fell from heaven?", "points": 10, "synonyms": ["fell from heaven", "angel", "heaven"]},
+      {"text": "Do you come here often?", "points": 7, "synonyms": ["come here often", "here often"]},
+      {"text": "How you doin'?", "points": 4, "synonyms": ["how you doing", "how you doin", "buy you a drink"]}
+    ]
+  },
+// === 218-262: Real Family Feud (Batch 2 of 2) ===
+  {
+    "question": "Name a food that's baked in the oven, but can't be cooked in the microwave.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Cake", "points": 47, "synonyms": ["cake", "cupcakes", "brownies"]},
+      {"text": "Chicken", "points": 15, "synonyms": ["chicken", "turkey", "poultry"]},
+      {"text": "Bread", "points": 14, "synonyms": ["bread", "biscuits", "rolls", "loaf"]},
+      {"text": "Cookies", "points": 12, "synonyms": ["cookies", "chocolate chip cookies"]},
+      {"text": "Pie", "points": 8, "synonyms": ["pie", "apple pie", "pumpkin pie"]},
+      {"text": "Roast", "points": 4, "synonyms": ["roast", "pot roast", "beef", "ham"]}
+    ]
+  },
+  {
+    "question": "Name something about a teddy bear that's different from a real bear.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Huggable", "points": 31, "synonyms": ["huggable", "cuddly", "cute", "friendly"]},
+      {"text": "Stuffed", "points": 20, "synonyms": ["stuffed", "cotton", "fake", "not alive", "toy"]},
+      {"text": "Smaller", "points": 17, "synonyms": ["smaller", "small", "tiny", "size"]},
+      {"text": "Softer", "points": 13, "synonyms": ["softer", "soft", "plush", "fluffy"]},
+      {"text": "No teeth", "points": 11, "synonyms": ["no teeth", "no claws", "doesnt bite"]},
+      {"text": "Safe", "points": 8, "synonyms": ["safe", "harmless", "wont eat you", "gentle"]}
+    ]
+  },
+  {
+    "question": "In the store, name a product that you might choose because it's soft.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Toilet paper", "points": 36, "synonyms": ["toilet paper", "tp", "charmin", "tissue"]},
+      {"text": "Bread", "points": 24, "synonyms": ["bread", "rolls", "buns", "loaf"]},
+      {"text": "Pillow", "points": 18, "synonyms": ["pillow", "pillows", "cushion"]},
+      {"text": "Blanket", "points": 15, "synonyms": ["blanket", "throw", "comforter", "sheets"]},
+      {"text": "Towel", "points": 4, "synonyms": ["towel", "bath towel", "washcloth"]},
+      {"text": "Shirt", "points": 3, "synonyms": ["shirt", "sweater", "clothes", "socks"]}
+    ]
+  },
+  {
+    "question": "Besides swimming, name something people do to stay cool in the summer.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Cold drinks", "points": 27, "synonyms": ["cold drinks", "water", "lemonade", "iced tea", "soda", "beer"]},
+      {"text": "Eat ice cream", "points": 19, "synonyms": ["ice cream", "popsicle", "snow cone", "slushie"]},
+      {"text": "Use a fan", "points": 18, "synonyms": ["fan", "use a fan", "ceiling fan"]},
+      {"text": "Cold shower", "points": 15, "synonyms": ["cold shower", "shower", "bath", "sprinkler"]},
+      {"text": "Air conditioning", "points": 15, "synonyms": ["ac", "air conditioning", "stay inside"]},
+      {"text": "Sit in the shade", "points": 6, "synonyms": ["shade", "sit in shade", "tree", "umbrella"]}
+    ]
+  },
+  {
+    "question": "Name something that you would wear to a wedding in the desert.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Sandals", "points": 38, "synonyms": ["sandals", "flip flops", "open toe shoes"]},
+      {"text": "Bathing suit", "points": 24, "synonyms": ["bathing suit", "swimsuit", "bikini"]},
+      {"text": "Sundress", "points": 16, "synonyms": ["sundress", "sun dress", "light dress", "dress"]},
+      {"text": "Sun hat", "points": 11, "synonyms": ["sun hat", "hat", "sunglasses"]},
+      {"text": "Shorts", "points": 8, "synonyms": ["shorts", "khakis", "linen"]},
+      {"text": "Sunscreen", "points": 3, "synonyms": ["sunscreen", "sunblock", "spf"]}
+    ]
+  },
+  {
+    "question": "Name something romantic you hope to still do with your partner when you're 80.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Kiss", "points": 31, "synonyms": ["kiss", "kissing", "make out", "smooch"]},
+      {"text": "Hold hands", "points": 27, "synonyms": ["hold hands", "holding hands", "cuddle"]},
+      {"text": "Intimacy", "points": 22, "synonyms": ["intimacy", "sex", "make love", "sleep together"]},
+      {"text": "Dance", "points": 9, "synonyms": ["dance", "dancing", "slow dance"]},
+      {"text": "Go on dates", "points": 6, "synonyms": ["dates", "go on dates", "dinner", "travel"]},
+      {"text": "Take walks", "points": 5, "synonyms": ["walks", "take walks", "walk on the beach"]}
+    ]
+  },
+  {
+    "question": "Tell me a situation that makes just about everyone nervous.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Wedding", "points": 28, "synonyms": ["wedding", "getting married", "proposing"]},
+      {"text": "Dating", "points": 22, "synonyms": ["dating", "first date", "blind date"]},
+      {"text": "Job interview", "points": 17, "synonyms": ["job interview", "interview", "new job"]},
+      {"text": "Doctor appointment", "points": 14, "synonyms": ["doctor", "doctor appt", "dentist", "surgery"]},
+      {"text": "Public speaking", "points": 13, "synonyms": ["public speaking", "speech", "presentation", "stage fright"]},
+      {"text": "Taking a test", "points": 6, "synonyms": ["test", "taking a test", "exam", "driving test"]}
+    ]
+  },
+  {
+    "question": "Name something that's fake on WWF wrestling.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Blood", "points": 42, "synonyms": ["blood", "fake blood", "bleeding"]},
+      {"text": "Wrestling", "points": 35, "synonyms": ["wrestling", "fighting", "punches", "kicks", "matches"]},
+      {"text": "Bodies", "points": 10, "synonyms": ["bodies", "muscles", "steroids", "implants"]},
+      {"text": "Names", "points": 7, "synonyms": ["names", "stage names", "personas", "storylines"]},
+      {"text": "Injuries", "points": 3, "synonyms": ["injuries", "pain", "getting hurt"]},
+      {"text": "Tan", "points": 3, "synonyms": ["tan", "spray tan", "hair"]}
+    ]
+  },
+  {
+    "question": "Name something that tastes better with salt on it.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "French fries", "points": 32, "synonyms": ["french fries", "fries", "potatoes"]},
+      {"text": "Eggs", "points": 23, "synonyms": ["eggs", "hard boiled eggs", "scrambled eggs"]},
+      {"text": "Potato chips", "points": 13, "synonyms": ["potato chips", "chips", "popcorn", "pretzels"]},
+      {"text": "Corn on the cob", "points": 11, "synonyms": ["corn", "corn on the cob"]},
+      {"text": "Meat", "points": 11, "synonyms": ["meat", "steak", "chicken", "burgers"]},
+      {"text": "Tomatoes", "points": 10, "synonyms": ["tomatoes", "watermelon", "vegetables"]}
+    ]
+  },
+  {
+    "question": "Name a reason you may not be able to get home for the holidays.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Sick", "points": 33, "synonyms": ["sick", "ill", "flu", "hospital"]},
+      {"text": "Work", "points": 27, "synonyms": ["work", "job", "cant get off work", "military"]},
+      {"text": "Broke", "points": 23, "synonyms": ["broke", "no money", "expensive", "cant afford"]},
+      {"text": "Far away", "points": 8, "synonyms": ["far away", "distance", "live far", "bad weather", "flight canceled"]},
+      {"text": "Car problems", "points": 5, "synonyms": ["car problems", "car broke down", "no car"]},
+      {"text": "Too much homework", "points": 4, "synonyms": ["homework", "school", "exams", "finals"]}
+    ]
+  },
+  {
+    "question": "Name something a kid might use to slide down the stairs.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Pillow", "points": 30, "synonyms": ["pillow", "cushion"]},
+      {"text": "Cardboard box", "points": 23, "synonyms": ["cardboard box", "box", "cardboard"]},
+      {"text": "Blanket", "points": 22, "synonyms": ["blanket", "sleeping bag", "sheet"]},
+      {"text": "Their behind", "points": 9, "synonyms": ["behind", "butt", "bottom", "rear end"]},
+      {"text": "Mattress", "points": 8, "synonyms": ["mattress", "air mattress", "sled"]},
+      {"text": "Towel", "points": 8, "synonyms": ["towel", "laundry basket", "tray"]}
+    ]
+  },
+  {
+    "question": "Name something many people buy with a credit card instead of cash.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Clothes", "points": 31, "synonyms": ["clothes", "shoes", "shopping"]},
+      {"text": "Car", "points": 23, "synonyms": ["car", "vehicle", "truck"]},
+      {"text": "Gas", "points": 19, "synonyms": ["gas", "fuel", "gasoline"]},
+      {"text": "Food", "points": 16, "synonyms": ["food", "groceries", "dinner", "restaurant"]},
+      {"text": "Furniture", "points": 7, "synonyms": ["furniture", "couch", "mattress", "appliances"]},
+      {"text": "TV", "points": 4, "synonyms": ["tv", "electronics", "computer", "plane tickets"]}
+    ]
+  },
+  {
+    "question": "Name a food that some people prefer to eat burnt.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Toast", "points": 40, "synonyms": ["toast", "bread", "bagel"]},
+      {"text": "Marshmallow", "points": 19, "synonyms": ["marshmallow", "marshmallows", "smores"]},
+      {"text": "Popcorn", "points": 13, "synonyms": ["popcorn"]},
+      {"text": "Steak", "points": 12, "synonyms": ["steak", "meat", "burger", "well done"]},
+      {"text": "Bacon", "points": 10, "synonyms": ["bacon", "crispy bacon"]},
+      {"text": "Hot dogs", "points": 6, "synonyms": ["hot dogs", "hot dog", "sausage", "pizza"]}
+    ]
+  },
+  {
+    "question": "Name an activity people commonly take up after retirement.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Golf", "points": 49, "synonyms": ["golf", "golfing"]},
+      {"text": "Gardening", "points": 18, "synonyms": ["gardening", "garden", "yard work"]},
+      {"text": "Traveling", "points": 17, "synonyms": ["traveling", "travel", "cruises", "rv"]},
+      {"text": "Fishing", "points": 10, "synonyms": ["fishing", "boating", "hunting"]},
+      {"text": "Playing an instrument", "points": 3, "synonyms": ["instrument", "piano", "guitar", "music"]},
+      {"text": "Knitting", "points": 3, "synonyms": ["knitting", "crochet", "sewing", "crafts"]}
+    ]
+  },
+  {
+    "question": "At a party where you don't know anyone, how might you pass the time?",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Drink", "points": 43, "synonyms": ["drink", "drinking", "bar", "alcohol"]},
+      {"text": "Dance", "points": 23, "synonyms": ["dance", "dancing"]},
+      {"text": "Eat", "points": 21, "synonyms": ["eat", "eating", "food", "snacks", "buffet"]},
+      {"text": "Watch TV", "points": 7, "synonyms": ["watch tv", "tv", "phone", "people watch"]},
+      {"text": "Introduce yourself", "points": 3, "synonyms": ["introduce yourself", "mingle", "talk", "meet people"]},
+      {"text": "Listen to music", "points": 3, "synonyms": ["listen to music", "music"]}
+    ]
+  },
+  {
+    "question": "Name something that both a dental office and a spa might have.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Chair", "points": 30, "synonyms": ["chair", "chairs", "recliner"]},
+      {"text": "Water", "points": 30, "synonyms": ["water", "fountain", "sink"]},
+      {"text": "Magazines", "points": 14, "synonyms": ["magazines", "books", "reading material"]},
+      {"text": "Towels", "points": 9, "synonyms": ["towels", "hot towels", "bibs"]},
+      {"text": "Waiting room", "points": 9, "synonyms": ["waiting room", "lobby", "receptionist"]},
+      {"text": "Music", "points": 8, "synonyms": ["music", "relaxing music", "radio"]}
+    ]
+  },
+  {
+    "question": "Name a football bowl game.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Super Bowl", "points": 51, "synonyms": ["super bowl", "superbowl"]},
+      {"text": "Rose Bowl", "points": 26, "synonyms": ["rose bowl"]},
+      {"text": "Sugar Bowl", "points": 12, "synonyms": ["sugar bowl"]},
+      {"text": "Cotton Bowl", "points": 5, "synonyms": ["cotton bowl"]},
+      {"text": "Orange Bowl", "points": 4, "synonyms": ["orange bowl"]},
+      {"text": "Peach Bowl", "points": 2, "synonyms": ["peach bowl", "fiesta bowl", "pro bowl"]}
+    ]
+  },
+  {
+    "question": "Name something a hotel guest calls the front desk to ask about.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Room service", "points": 33, "synonyms": ["room service", "food", "restaurant"]},
+      {"text": "Getting more towels", "points": 27, "synonyms": ["towels", "more towels", "pillows", "blankets", "toiletries"]},
+      {"text": "Wake-up call", "points": 24, "synonyms": ["wake up call", "wakeup call", "alarm"]},
+      {"text": "Check-out time", "points": 9, "synonyms": ["check out time", "checkout", "late checkout"]},
+      {"text": "Noise", "points": 4, "synonyms": ["noise", "loud neighbors", "complaint"]},
+      {"text": "Phone message", "points": 3, "synonyms": ["phone message", "messages", "wifi", "pool hours"]}
+    ]
+  },
+  {
+    "question": "Name something that may be found washed up on the beach.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Seashells", "points": 24, "synonyms": ["seashells", "sea shells", "shells", "starfish"]},
+      {"text": "Seaweed", "points": 24, "synonyms": ["seaweed", "kelp", "algae"]},
+      {"text": "Bottle", "points": 19, "synonyms": ["bottle", "message in a bottle", "glass"]},
+      {"text": "Whale", "points": 16, "synonyms": ["whale", "fish", "dead fish", "jellyfish", "shark"]},
+      {"text": "Garbage", "points": 11, "synonyms": ["garbage", "trash", "plastic", "driftwood"]},
+      {"text": "Shoes", "points": 6, "synonyms": ["shoes", "flip flops", "sandals", "clothes"]}
+    ]
+  },
+  {
+    "question": "Name a U.S. state whose residents say 'Y'all.'",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Texas", "points": 52, "synonyms": ["texas", "tx"]},
+      {"text": "Georgia", "points": 15, "synonyms": ["georgia", "ga"]},
+      {"text": "Alabama", "points": 12, "synonyms": ["alabama", "al"]},
+      {"text": "Kentucky", "points": 9, "synonyms": ["kentucky", "ky"]},
+      {"text": "Tennessee", "points": 6, "synonyms": ["tennessee", "tn"]},
+      {"text": "South Carolina", "points": 6, "synonyms": ["south carolina", "sc", "north carolina", "mississippi"]}
+    ]
+  },
+  {
+    "question": "Name something you'll find on the breakfast menu no matter what kind of restaurant you're at.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Eggs", "points": 37, "synonyms": ["eggs", "omelet", "scrambled eggs"]},
+      {"text": "Coffee", "points": 32, "synonyms": ["coffee", "tea"]},
+      {"text": "Pancakes", "points": 17, "synonyms": ["pancakes", "waffles", "french toast"]},
+      {"text": "Bacon", "points": 6, "synonyms": ["bacon", "sausage", "ham"]},
+      {"text": "Juice", "points": 4, "synonyms": ["juice", "orange juice", "oj"]},
+      {"text": "Toast", "points": 4, "synonyms": ["toast", "bread", "bagel"]}
+    ]
+  },
+  {
+    "question": "Name a gift that's great to give to children if you don't live with them.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Drum", "points": 31, "synonyms": ["drum", "drums", "drum set"]},
+      {"text": "Candy", "points": 23, "synonyms": ["candy", "sugar", "sweets", "chocolate"]},
+      {"text": "Dog", "points": 16, "synonyms": ["dog", "puppy", "pet", "cat"]},
+      {"text": "Horn", "points": 12, "synonyms": ["horn", "whistle", "trumpet", "kazoo", "noisemaker"]},
+      {"text": "Guitar", "points": 11, "synonyms": ["guitar", "piano", "instrument", "loud toy"]},
+      {"text": "Toy gun", "points": 7, "synonyms": ["toy gun", "nerf gun", "water gun", "slime"]}
+    ]
+  },
+  {
+    "question": "Name an organization that's only for females.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "MADD", "points": 21, "synonyms": ["madd", "mothers against drunk driving"]},
+      {"text": "Sorority", "points": 21, "synonyms": ["sorority", "sororities"]},
+      {"text": "WNBA", "points": 19, "synonyms": ["wnba", "lpga"]},
+      {"text": "NOW", "points": 17, "synonyms": ["now", "national organization for women"]},
+      {"text": "Girl Scouts", "points": 16, "synonyms": ["girl scouts", "brownies"]},
+      {"text": "WIC Program", "points": 6, "synonyms": ["wic", "wic program", "ywca", "curves"]}
+    ]
+  },
+  {
+    "question": "Name a profession where you might be fired if you lost your voice.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Singer", "points": 56, "synonyms": ["singer", "musician", "vocalist"]},
+      {"text": "Radio host", "points": 16, "synonyms": ["radio host", "dj", "announcer", "news anchor"]},
+      {"text": "Teacher", "points": 11, "synonyms": ["teacher", "professor", "coach"]},
+      {"text": "Receptionist", "points": 9, "synonyms": ["receptionist", "operator", "customer service"]},
+      {"text": "Telemarketer", "points": 5, "synonyms": ["telemarketer", "salesperson", "call center"]},
+      {"text": "Actor", "points": 3, "synonyms": ["actor", "actress", "auctioneer", "voice actor"]}
+    ]
+  },
+  {
+    "question": "Name something you shouldn't squeeze too tightly.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Baby", "points": 24, "synonyms": ["baby", "child", "puppy", "pet"]},
+      {"text": "Vegetables", "points": 22, "synonyms": ["vegetables", "tomatoes", "fruit", "produce"]},
+      {"text": "Eggs", "points": 16, "synonyms": ["eggs", "egg"]},
+      {"text": "Balloon", "points": 14, "synonyms": ["balloon", "water balloon"]},
+      {"text": "Charmin tissue", "points": 12, "synonyms": ["charmin", "toilet paper", "tissue"]},
+      {"text": "Bread", "points": 12, "synonyms": ["bread", "toothpaste", "juice box"]}
+    ]
+  },
+  {
+    "question": "Name the part of the wedding that the bride and groom might do more out of tradition than choice.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Vows", "points": 37, "synonyms": ["vows", "wedding vows", "obey"]},
+      {"text": "Kiss on command", "points": 24, "synonyms": ["kiss", "kiss on command", "clinking glasses"]},
+      {"text": "Dance", "points": 18, "synonyms": ["dance", "first dance", "father daughter dance"]},
+      {"text": "Cut the cake", "points": 10, "synonyms": ["cut the cake", "cake", "smash cake"]},
+      {"text": "Throw the bouquet", "points": 6, "synonyms": ["bouquet", "throw bouquet", "garter"]},
+      {"text": "Bridal song", "points": 5, "synonyms": ["bridal song", "wedding march", "walk down aisle"]}
+    ]
+  },
+  {
+    "question": "Name something you see or hear that reminds you of an ex.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Song", "points": 63, "synonyms": ["song", "music", "radio"]},
+      {"text": "Voice", "points": 13, "synonyms": ["voice", "laugh", "cologne", "perfume"]},
+      {"text": "Photo", "points": 9, "synonyms": ["photo", "picture", "pictures"]},
+      {"text": "Movie", "points": 6, "synonyms": ["movie", "tv show", "restaurant"]},
+      {"text": "Name", "points": 6, "synonyms": ["name", "their name"]},
+      {"text": "Car", "points": 3, "synonyms": ["car", "truck", "vehicle"]}
+    ]
+  },
+  {
+    "question": "Name something made with ginger.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Cookies", "points": 61, "synonyms": ["cookies", "gingerbread", "gingersnaps"]},
+      {"text": "Ginger ale", "points": 13, "synonyms": ["ginger ale", "soda", "ginger beer"]},
+      {"text": "Pumpkin pie", "points": 11, "synonyms": ["pumpkin pie", "pie"]},
+      {"text": "Tea", "points": 7, "synonyms": ["tea", "ginger tea"]},
+      {"text": "Ginger chicken", "points": 6, "synonyms": ["ginger chicken", "stir fry", "sushi", "asian food"]},
+      {"text": "Carrot cake", "points": 2, "synonyms": ["carrot cake", "cake", "spice cake"]}
+    ]
+  },
+  {
+    "question": "Name something a person with extra long arms would be good at.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Sports", "points": 53, "synonyms": ["sports", "basketball", "boxing", "swimming"]},
+      {"text": "Reaching", "points": 27, "synonyms": ["reaching", "grabbing things", "high shelves"]},
+      {"text": "Hugging", "points": 6, "synonyms": ["hugging", "hugs", "group hug"]},
+      {"text": "Rock climbing", "points": 6, "synonyms": ["rock climbing", "climbing", "climbing trees"]},
+      {"text": "Painting ceilings", "points": 5, "synonyms": ["painting", "paint ceilings", "washing windows"]},
+      {"text": "Changing lightbulbs", "points": 3, "synonyms": ["lightbulbs", "change lightbulbs", "dusting"]}
+    ]
+  },
+  {
+    "question": "Name something a kid would do after school to make an extra buck.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Mow lawns", "points": 51, "synonyms": ["mow lawns", "cut grass", "yard work", "rake leaves"]},
+      {"text": "Babysit", "points": 18, "synonyms": ["babysit", "babysitting", "walk dogs"]},
+      {"text": "Paper route", "points": 10, "synonyms": ["paper route", "deliver newspapers"]},
+      {"text": "Sell lemonade", "points": 8, "synonyms": ["lemonade", "lemonade stand", "sell candy"]},
+      {"text": "Wash cars", "points": 8, "synonyms": ["wash cars", "car wash"]},
+      {"text": "Chores", "points": 5, "synonyms": ["chores", "clean", "dishes", "shovel snow"]}
+    ]
+  },
+  {
+    "question": "Complete this sentence: I'd never date someone who had bad ___.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Breath", "points": 43, "synonyms": ["breath", "bad breath", "teeth"]},
+      {"text": "Hair", "points": 28, "synonyms": ["hair", "haircut"]},
+      {"text": "Manners", "points": 12, "synonyms": ["manners", "etiquette", "rude"]},
+      {"text": "Attitude", "points": 8, "synonyms": ["attitude", "temper", "personality"]},
+      {"text": "Hygiene", "points": 5, "synonyms": ["hygiene", "body odor", "bo", "smell"]},
+      {"text": "Credit", "points": 4, "synonyms": ["credit", "finances", "habits", "reputation"]}
+    ]
+  },
+  {
+    "question": "Name someone the groom might not want at his bachelor party.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Bride", "points": 36, "synonyms": ["bride", "fiancee", "wife"]},
+      {"text": "Ex", "points": 21, "synonyms": ["ex", "ex girlfriend", "old flame"]},
+      {"text": "Dancer", "points": 16, "synonyms": ["dancer", "stripper"]},
+      {"text": "Mom", "points": 14, "synonyms": ["mom", "mother", "mother in law"]},
+      {"text": "Dad", "points": 7, "synonyms": ["dad", "father", "priest", "pastor"]},
+      {"text": "Father-in-law", "points": 6, "synonyms": ["father in law", "in laws", "her dad", "boss"]}
+    ]
+  },
+  {
+    "question": "Name something you'd like to have in your backyard.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Pool", "points": 64, "synonyms": ["pool", "swimming pool", "hot tub"]},
+      {"text": "Garden", "points": 13, "synonyms": ["garden", "flowers", "trees"]},
+      {"text": "Swingset", "points": 10, "synonyms": ["swingset", "swing", "playground", "trampoline"]},
+      {"text": "Grill", "points": 6, "synonyms": ["grill", "bbq", "fire pit", "patio", "deck"]},
+      {"text": "Fence", "points": 4, "synonyms": ["fence", "privacy fence", "shed"]},
+      {"text": "Fountain", "points": 3, "synonyms": ["fountain", "pond", "gazebo"]}
+    ]
+  },
+  {
+    "question": "Tell me something you only do when you're sick.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Nap", "points": 38, "synonyms": ["nap", "sleep", "stay in bed", "rest"]},
+      {"text": "Vomit", "points": 34, "synonyms": ["vomit", "throw up", "puke", "cough", "blow nose"]},
+      {"text": "Take medicine", "points": 14, "synonyms": ["medicine", "take medicine", "cough syrup", "nyquil", "pills"]},
+      {"text": "Eat soup", "points": 8, "synonyms": ["soup", "chicken soup", "eat soup", "tea"]},
+      {"text": "Stay home from work", "points": 3, "synonyms": ["stay home", "call in sick", "skip work", "miss school"]},
+      {"text": "Go to the doctor", "points": 3, "synonyms": ["doctor", "go to doctor", "hospital", "take temperature"]}
+    ]
+  },
+  {
+    "question": "Name a form of technology that some people refuse to use.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Computer", "points": 34, "synonyms": ["computer", "laptop", "internet", "email"]},
+      {"text": "Cell phone", "points": 28, "synonyms": ["cell phone", "smartphone", "phone", "texting"]},
+      {"text": "TV", "points": 18, "synonyms": ["tv", "television", "cable"]},
+      {"text": "Microwave", "points": 9, "synonyms": ["microwave", "dishwasher"]},
+      {"text": "Car", "points": 7, "synonyms": ["car", "self checkout", "atm"]},
+      {"text": "GPS", "points": 4, "synonyms": ["gps", "navigation", "maps", "smartwatch"]}
+    ]
+  },
+  {
+    "question": "Name something that probably drops in sales in the winter.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Swimsuit", "points": 38, "synonyms": ["swimsuit", "bathing suit", "bikini"]},
+      {"text": "Summer clothing", "points": 19, "synonyms": ["summer clothes", "shorts", "sandals", "flip flops", "sunglasses"]},
+      {"text": "Pool equipment", "points": 17, "synonyms": ["pool", "pool supplies", "pool toys", "sunscreen"]},
+      {"text": "Lawn care", "points": 14, "synonyms": ["lawn care", "lawnmower", "gardening", "grill"]},
+      {"text": "Ice cream", "points": 7, "synonyms": ["ice cream", "popsicles", "lemonade"]},
+      {"text": "Air conditioner", "points": 5, "synonyms": ["air conditioner", "ac", "fan"]}
+    ]
+  },
+  {
+    "question": "Name something a telemarketer probably hates about their job.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "People hanging up", "points": 55, "synonyms": ["hanging up", "hang ups", "click"]},
+      {"text": "Rude people", "points": 24, "synonyms": ["rude people", "yelling", "cursing", "mean customers"]},
+      {"text": "Getting rejected", "points": 13, "synonyms": ["rejection", "hearing no", "no sales"]},
+      {"text": "Making phone calls", "points": 4, "synonyms": ["phone calls", "talking all day", "calling"]},
+      {"text": "Asking questions", "points": 2, "synonyms": ["asking questions", "reading script", "script"]},
+      {"text": "Boring", "points": 2, "synonyms": ["boring", "low pay", "hours"]}
+    ]
+  },
+  {
+    "question": "Name something a husband might forget to take to the hospital when his wife is having a baby.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Suitcase", "points": 46, "synonyms": ["suitcase", "overnight bag", "hospital bag", "luggage"]},
+      {"text": "His wife", "points": 20, "synonyms": ["wife", "her", "his wife"]},
+      {"text": "Extra clothes", "points": 19, "synonyms": ["clothes", "extra clothes", "pajamas", "shoes"]},
+      {"text": "Baby bag", "points": 6, "synonyms": ["baby bag", "diaper bag", "diapers", "camera"]},
+      {"text": "Flowers", "points": 5, "synonyms": ["flowers", "wallet", "phone", "charger"]},
+      {"text": "Car seat", "points": 4, "synonyms": ["car seat", "stroller", "blanket"]}
+    ]
+  },
+  {
+    "question": "Name an occupation in which one spends his day cutting.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Barber", "points": 42, "synonyms": ["barber", "hairdresser", "hair stylist"]},
+      {"text": "Butcher", "points": 27, "synonyms": ["butcher", "chef", "cook"]},
+      {"text": "Gardener", "points": 13, "synonyms": ["gardener", "landscaper", "lawn care", "florist"]},
+      {"text": "Tailor", "points": 10, "synonyms": ["tailor", "seamstress", "fashion designer"]},
+      {"text": "Lumberjack", "points": 5, "synonyms": ["lumberjack", "logger", "tree trimmer"]},
+      {"text": "Carpenter", "points": 3, "synonyms": ["carpenter", "construction", "surgeon"]}
+    ]
+  },
+  {
+    "question": "When you're stressed out, name the part of your body where you feel it most.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Head", "points": 42, "synonyms": ["head", "headache", "temples", "mind"]},
+      {"text": "Neck", "points": 24, "synonyms": ["neck", "stiff neck"]},
+      {"text": "Back", "points": 19, "synonyms": ["back", "lower back", "spine"]},
+      {"text": "Shoulders", "points": 11, "synonyms": ["shoulders", "upper back"]},
+      {"text": "Feet", "points": 2, "synonyms": ["feet", "legs", "stomach"]},
+      {"text": "Chest", "points": 2, "synonyms": ["chest", "heart"]}
+    ]
+  },
+  {
+    "question": "Name something you'd be surprised to hear a six-month-old baby has already learned how to do.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Walk", "points": 60, "synonyms": ["walk", "walking", "stand", "run"]},
+      {"text": "Talk", "points": 21, "synonyms": ["talk", "talking", "speak", "full sentences"]},
+      {"text": "Read", "points": 6, "synonyms": ["read", "reading", "write"]},
+      {"text": "Eat on their own", "points": 6, "synonyms": ["eat", "feed themselves", "use a spoon", "potty train"]},
+      {"text": "Hold a bottle", "points": 4, "synonyms": ["hold bottle", "drink from cup"]},
+      {"text": "Crawl", "points": 3, "synonyms": ["crawl", "crawling", "swim"]}
+    ]
+  },
+  {
+    "question": "Name something babies and puppies have in common.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Cute", "points": 38, "synonyms": ["cute", "adorable", "small", "soft"]},
+      {"text": "Drooling", "points": 19, "synonyms": ["drooling", "drool", "slobber", "spit up"]},
+      {"text": "Need attention", "points": 15, "synonyms": ["need attention", "needy", "high maintenance"]},
+      {"text": "Playful", "points": 10, "synonyms": ["playful", "chew things", "curious"]},
+      {"text": "Sleep a lot", "points": 9, "synonyms": ["sleep", "sleep a lot", "nap"]},
+      {"text": "Cry", "points": 9, "synonyms": ["cry", "crying", "whine", "poop", "messy"]}
+    ]
+  },
+  {
+    "question": "Name an animal that travels in groups.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Birds", "points": 38, "synonyms": ["birds", "geese", "ducks", "flock"]},
+      {"text": "Wolves", "points": 19, "synonyms": ["wolves", "wolf", "dogs", "pack"]},
+      {"text": "Fish", "points": 17, "synonyms": ["fish", "dolphins", "whales", "school"]},
+      {"text": "Lions", "points": 13, "synonyms": ["lions", "pride"]},
+      {"text": "Elephants", "points": 9, "synonyms": ["elephants", "elephant", "cattle", "cows", "buffalo"]},
+      {"text": "Deer", "points": 4, "synonyms": ["deer", "antelopes", "zebras", "monkeys"]}
+    ]
+  },
+  {
+    "question": "Name something people might do with a rental car that they wouldn't do with their own car.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Speed", "points": 44, "synonyms": ["speed", "speeding", "drive fast", "race"]},
+      {"text": "Not clean it", "points": 16, "synonyms": ["not clean it", "leave trash", "make a mess", "eat in it"]},
+      {"text": "Travel far", "points": 14, "synonyms": ["travel far", "road trip", "put miles on it", "off road"]},
+      {"text": "Smoke in it", "points": 10, "synonyms": ["smoke", "smoke in it", "vape"]},
+      {"text": "Crash it", "points": 8, "synonyms": ["crash", "crash it", "hit curbs", "scratch it"]},
+      {"text": "Drive recklessly", "points": 8, "synonyms": ["drive recklessly", "burn rubber", "donuts", "rough driving"]}
+    ]
+  },
+  {
+    "question": "Name the job you wouldn't want to have if you worked at the circus.",
+    "category": "Real Family Feud",
+    "answers": [
+      {"text": "Janitor", "points": 59, "synonyms": ["janitor", "poop scooper", "cleaner", "clean cages"]},
+      {"text": "Clown", "points": 14, "synonyms": ["clown", "jester"]},
+      {"text": "Lion tamer", "points": 13, "synonyms": ["lion tamer", "tiger tamer", "animal trainer"]},
+      {"text": "Human cannonball", "points": 7, "synonyms": ["human cannonball", "cannonball", "cannon"]},
+      {"text": "Tightrope walker", "points": 4, "synonyms": ["tightrope", "tightrope walker", "trapeze", "acrobat"]},
+      {"text": "Elephant trainer", "points": 3, "synonyms": ["elephant trainer", "ringmaster", "sword swallower"]}
     ]
   }
 ];
