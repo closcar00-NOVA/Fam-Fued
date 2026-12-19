@@ -670,7 +670,7 @@
       background: var(--glass-bg-strong);
       border: 1.5px solid rgba(254, 209, 65, 0.75);
       border-radius: 10px;
-      padding: 7px 14px;
+      padding: 6px 14px;
       margin-bottom: 7px;
       align-items: center;
       justify-content: space-between;
@@ -681,21 +681,53 @@
 
     .ai-status-bar.show { display: flex; }
 
+    .ai-status-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      text-align: left;
+      min-width: 0;
+      flex: 1;
+    }
+
     .ai-status-text {
       font-size: 12.5px;
       font-weight: 800;
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: #fff;
+      line-height: 1.25;
     }
 
     .ai-status-text strong {
       color: var(--accent-gold);
     }
 
+    .ai-last-guess {
+      display: none;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.25;
+    }
+
+    .ai-last-guess.show { display: block; }
+
+    .ai-last-guess.correct {
+      color: #38bdf8;
+      text-shadow: 0 0 8px rgba(56, 189, 248, 0.45);
+    }
+
+    .ai-last-guess.wrong {
+      color: #ff6b81;
+      text-shadow: 0 0 8px rgba(255, 107, 129, 0.4);
+    }
+
     .play-pass-group {
       display: none;
       gap: 8px;
+      flex-shrink: 0;
     }
 
     .play-pass-group.show { display: flex; }
@@ -2033,9 +2065,12 @@
         </div>
       </div>
 
-      <!-- Solo vs AI Podium & Play/Pass Bar -->
+      <!-- Solo vs AI Podium, Last Guess Line & Play/Pass Bar -->
       <div class="ai-status-bar" id="aiStatusBar">
-        <div class="ai-status-text" id="aiStatusText">FACE-OFF: YOUR TURN!</div>
+        <div class="ai-status-lines">
+          <div class="ai-status-text" id="aiStatusText">FACE-OFF: YOUR TURN!</div>
+          <div class="ai-last-guess" id="aiLastGuess"></div>
+        </div>
         <div class="play-pass-group" id="playPassGroup">
           <button class="pp-btn play" onclick="choosePlayOrPass('play')">Play</button>
           <button class="pp-btn pass" onclick="choosePlayOrPass('pass')">Pass</button>
@@ -2175,6 +2210,7 @@
     let aiTurnIndices = [0, 0];
     let faceoffUserRank = null;
     let aiActionTimeout = null;
+    let aiLastGuessTimeout = null;
 
     // Round State
     let currentStrikes = 0;
@@ -2620,6 +2656,7 @@
       if (!save) return;
 
       clearTimeout(aiActionTimeout);
+      clearAILastGuess();
       initAudio();
       currentSessionId = save.id;
       gameMode = save.gameMode || 'solo';
@@ -3266,6 +3303,7 @@
       }
 
       clearTimeout(aiActionTimeout);
+      clearAILastGuess();
       initAudio();
       currentSessionId = `ff_${Date.now()}`;
       activeQuestionIndices = shuffleQuestionIndices();
@@ -3530,6 +3568,7 @@
 
     function loadQuestion(index) {
       clearTimeout(aiActionTimeout);
+      clearAILastGuess();
       const qData = questionBank[activeQuestionIndices[index]];
       updateBoardCategoryBadge(getQuestionCategory(qData));
       document.getElementById('questionText').innerText = qData.question;
@@ -3598,6 +3637,27 @@
       if (el) el.innerHTML = html;
     }
 
+    function showAILastGuess(who, guessText, isCorrect) {
+      const el = document.getElementById('aiLastGuess');
+      if (!el) return;
+      clearTimeout(aiLastGuessTimeout);
+      const icon = isCorrect ? '✓' : '✕';
+      el.className = `ai-last-guess show ${isCorrect ? 'correct' : 'wrong'}`;
+      el.innerText = `LAST GUESS (${who}): "${guessText}" ${icon}`;
+      aiLastGuessTimeout = setTimeout(() => {
+        el.classList.remove('show');
+      }, 4500);
+    }
+
+    function clearAILastGuess() {
+      const el = document.getElementById('aiLastGuess');
+      clearTimeout(aiLastGuessTimeout);
+      if (el) {
+        el.classList.remove('show', 'correct', 'wrong');
+        el.innerText = '';
+      }
+    }
+
     function setGuessInputEnabled(enabled) {
       const input = document.getElementById('guessInput');
       const btn = document.getElementById('guessBtn');
@@ -3649,9 +3709,11 @@
             aiRank = idx;
             revealTile(idx, currentAnswers[idx].points, true);
             playCorrectSound();
+            showAILastGuess('Alex', currentAnswers[idx].text, true);
           }
         } else {
           playWrongSound();
+          showAILastGuess('Alex', 'Wrong guess', false);
         }
 
         const userWon = (faceoffUserRank !== null) && (aiRank === null || faceoffUserRank < aiRank);
@@ -3733,8 +3795,10 @@
               const idx = pickWeightedAIAnswer();
               revealTile(idx, currentAnswers[idx].points, true);
               playCorrectSound();
+              showAILastGuess('Rivals', currentAnswers[idx].text, true);
               finishAIRound(1, true);
             } else {
+              showAILastGuess('Rivals', 'Missed steal', false);
               triggerAIStealMiss(0);
             }
           }, 1500);
@@ -3765,6 +3829,7 @@
             if (idx !== -1) {
               revealTile(idx, currentAnswers[idx].points, true);
               playCorrectSound();
+              showAILastGuess(memberName, currentAnswers[idx].text, true);
               setAIStatus(`<strong>${memberName}</strong> nailed #${idx + 1}: "${currentAnswers[idx].text}"!`);
               if (revealedTiles === currentAnswers.length) {
                 aiActionTimeout = setTimeout(() => finishAIRound(teamIdx), 800);
@@ -3774,6 +3839,7 @@
               return;
             }
           }
+          showAILastGuess(memberName, 'Wrong guess', false);
           triggerAIMainStrike(memberName);
         }, 1200);
       }
@@ -3996,12 +4062,18 @@
       return -1;
     }
 
+    function formatMatchedUserGuess(rawGuess, matchedText) {
+      if (rawGuess.toLowerCase() === matchedText.toLowerCase()) return matchedText;
+      return `${rawGuess} → ${matchedText}`;
+    }
+
     function submitGuess() {
       if (!roundActive || isAnimatingStrike) return;
       if (gameMode !== 'solo' && gameMode !== 'solo_ai') return;
 
       const inputField = document.getElementById('guessInput');
-      const guess = inputField.value.trim().toLowerCase();
+      const rawGuess = inputField.value.trim();
+      const guess = rawGuess.toLowerCase();
       if (guess.length < 2) return;
 
       const matchIdx = findMatchingAnswerIndex(guess);
@@ -4028,6 +4100,7 @@
           faceoffUserRank = matchIdx;
           revealTile(matchIdx, currentAnswers[matchIdx].points, true);
           playCorrectSound();
+          showAILastGuess('You', formatMatchedUserGuess(rawGuess, currentAnswers[matchIdx].text), true);
           if (matchIdx === 0) {
             promptPlayOrPass();
           } else {
@@ -4036,26 +4109,31 @@
         } else {
           faceoffUserRank = null;
           playWrongSound();
+          showAILastGuess('You', rawGuess, false);
           runFaceoffAI();
         }
       } else if (aiPhase === 'STEAL') {
         if (matchIdx !== -1) {
           revealTile(matchIdx, currentAnswers[matchIdx].points, true);
           playCorrectSound();
+          showAILastGuess('You', formatMatchedUserGuess(rawGuess, currentAnswers[matchIdx].text), true);
           finishAIRound(0, true);
         } else {
+          showAILastGuess('You', rawGuess, false);
           triggerAIStealMiss(1);
         }
       } else if (aiPhase === 'MAIN') {
         if (matchIdx !== -1) {
           revealTile(matchIdx, currentAnswers[matchIdx].points, true);
           playCorrectSound();
+          showAILastGuess('You', formatMatchedUserGuess(rawGuess, currentAnswers[matchIdx].text), true);
           if (revealedTiles === currentAnswers.length) {
             aiActionTimeout = setTimeout(() => finishAIRound(0), 700);
           } else {
             aiActionTimeout = setTimeout(() => runAITurnFlow(), 750);
           }
         } else {
+          showAILastGuess('You', rawGuess, false);
           triggerAIMainStrike('You');
         }
       }
@@ -4336,6 +4414,7 @@
     async function returnToMenuFromGame() {
       clearInterval(roundTimer);
       clearTimeout(aiActionTimeout);
+      clearAILastGuess();
       roundActive = false;
       await saveCurrentGame();
       await loadSavedGames();
@@ -4346,6 +4425,7 @@
     async function returnToMenu() {
       clearInterval(roundTimer);
       clearTimeout(aiActionTimeout);
+      clearAILastGuess();
       isGameOver = false;
       await loadSavedGames();
       document.getElementById('gameOverScreen').classList.remove('show');
